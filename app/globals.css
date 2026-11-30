@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { background: #ffffff; color: #0f172a; font-family: 'Public Sans', system-ui, sans-serif; }
+h1, h2, h3, .font-display { font-family: 'Sora', 'Public Sans', sans-serif; letter-spacing: -0.01em; }
+
+/* Teal compass accents — headings pick up the slate/teal identity, orange stays for CTAs only */
+.grad-text { background: linear-gradient(90deg, #2dd4bf, #0d9488 55%, #34d399); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grad-btn { background: linear-gradient(90deg, #ffc93c, #ffa51f); color: #fff; }
+.grad-btn:hover { filter: brightness(1.12); }
+/* Flat field-guide cards: no shadow, square-ish corners, slate hairline — not the old soft 1rem cards */
+.card { background: #ffffff; border: 1px solid rgba(15,23,42,.12); border-radius: 1.25rem; }
+/* Numbered guide rows (homepage trust / why-us / install features) */
+.guide-row { border-bottom: 1px solid rgba(15,23,42,.1); }
+.guide-row:last-child { border-bottom: 0; }
+
+@keyframes pulseGlow { 0%,100% { box-shadow: 0 0 0 0 rgba(255,165,31,.35); } 50% { box-shadow: 0 0 32px 6px rgba(255,165,31,.28); } }
+.pulse-glow { animation: pulseGlow 3s ease-in-out infinite; }
+
+.article-body h2 { font-size: 1.6rem; margin: 2rem 0 .75rem; color: #0f172a; }
+.article-body h3 { font-size: 1.25rem; margin: 1.5rem 0 .5rem; color: #0f766e; }
+.article-body p { margin: .75rem 0; line-height: 1.75; color: #1e293b; }
+.article-body ul { list-style: disc; padding-left: 1.4rem; margin: .75rem 0; line-height: 1.7; color: #1e293b; }
+.article-body table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { border: 1px solid rgba(15,23,42,.12); padding: .55rem .7rem; text-align: left; }
+.article-body th { background: #f0fdfa; color: #0f766e; }
+@media (prefers-reduced-motion: reduce) {
+  .pulse-glow { animation: none !important; }
+}
