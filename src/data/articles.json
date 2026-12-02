@@ -3548,5 +3548,631 @@
     "a": "Use the port labelled 4K, ARC or HDMI 2.0/2.1, because an older port can limit the signal to HD. Check the TV resolution is set to 3840 by 2160, and set the picture mode to Movie or Cinema for the most accurate colours."
    }
   ]
+ },
+ {
+  "slug": "xtreme-iptv-on-samsung-tv",
+  "title": "Xtreme IPTV on Samsung TV: Install, Log In and Watch on Tizen",
+  "keyword": "xtreme iptv on samsung tv",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on Samsung TV (2026)",
+  "metaDescription": "Set up Xtreme IPTV on a Samsung TV: install a player from the App Store, log in with Xtream Codes, activate IBO Player with your MAC, and fix missing apps.",
+  "image": "/blog-xtreme-guide-21.jpg",
+  "full": true,
+  "date": "2026-12-02",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To get xtreme iptv on samsung tv working, install a player app from the Samsung App Store — IPTV Smarters Pro or IBO Player are the usual picks — then log in with the Xtream Codes details we send you on WhatsApp: server URL, username and password. The whole job takes about 15 minutes on a 2020 or newer set, and you can test it free for 24 hours before paying anything.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A Samsung TV is one of the easiest screens to watch Xtreme IPTV on, once you know which app to install. Samsung does not ship a built-in IPTV player, so the service itself never appears as a Samsung app. What you install instead is a player — a neutral app that reads your login details and shows the channels, films, series and TV guide. The player does the display work; Xtreme IPTV supplies the streams. That split is why the setup feels unfamiliar the first time, and why it goes fast the second time: pick the player, type three login details, and the TV does the rest."
+   },
+   {
+    "type": "p",
+    "text": "Before you open the App Store, gather the three login details: a server URL, a username and a password. They arrive on WhatsApp after you order or start a free trial, so keep the welcome message open on your phone while you work on the TV. You also want the TV on the internet, on Wi-Fi or a cable, and the remote in your hand. Check the model year too, in Settings, then Support, then About This TV. Sets from 2017 onward run Tizen and can install the players named here; older Samsung sets run a different system and often cannot."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on Samsung TV: which player app to install"
+   },
+   {
+    "type": "p",
+    "text": "Most Samsung owners end up with one of three players, and the differences between them are small but real. IPTV Smarters Pro is free, it takes an Xtream Codes login, and its channel list and TV guide look close to a normal TV menu, which suits people who want the TV to feel like a TV. IBO Player is the other common pick: it is a clean, fast player, but it works off a MAC address, so activation means sending us the MAC and the device key the app shows on screen. Smart IPTV is the third option, an older app with a plain interface that some people prefer because it never changes."
+   },
+   {
+    "type": "p",
+    "text": "Which one you choose depends on how you watch. If you want the simplest login, take IPTV Smarters Pro and type your three details straight into it. If you like a tidy interface and do not mind one extra step, IBO Player is a strong choice, and the activation step takes a couple of minutes on WhatsApp. Smart IPTV suits a household that already knows it from an older set. None of the three is wrong, and you can switch players later without losing your subscription, because the subscription lives in your login details, not in the app."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install the player from the Samsung App Store"
+   },
+   {
+    "type": "p",
+    "text": "Press Home on the remote, move to Apps, and open the search box at the top of the screen. Type the player name — IPTV Smarters Pro, IBO Player or Smart IPTV — and pick the right result from the list. Press Install, wait for the download to finish, and open the app from the Apps screen. The whole install takes a minute or two on a normal connection. If the search finds nothing, do not assume the app is gone: check the spelling first, then check whether the TV software is up to date in Settings, then Support, then Software Update."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Press Home, open Apps, and search for IPTV Smarters Pro or IBO Player",
+     "Press Install, then open the app once the download finishes",
+     "Choose the Xtream Codes login and type the server URL, username and password exactly as sent",
+     "Name the playlist Xtreme IPTV so you can spot it later",
+     "Wait while the channels load first, then the films and series, then the TV guide",
+     "Open a news or sports channel and let it play for a minute to confirm the picture and sound"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Log in with Xtream Codes or an M3U playlist"
+   },
+   {
+    "type": "p",
+    "text": "The Xtream Codes login is the route most people should take. Open the player, choose the login labelled Xtream Codes, Player API or Login with Xtream Codes API — the wording changes a little between apps — and type the server URL, the username and the password from your welcome message. Give the playlist any name you like, Xtreme IPTV works well, and press Add User or Log In. The app then pulls the channel list first, then films and series, and the TV guide last, so give it two or three minutes on a first login before deciding anything is wrong."
+   },
+   {
+    "type": "p",
+    "text": "An M3U playlist is the second way in, and it suits people who already have a playlist link from us. Instead of the three Xtream fields you paste one playlist URL, and the player builds the same channel list from it. The picture and the guide end up the same either way, so the choice is about which details you have to hand. If you go the M3U route, our [xtreme iptv m3u playlist setup](/blog/xtreme-iptv-m3u-playlist-setup) guide walks through the link, the EPG address and the common paste errors, including the extra spaces a TV keyboard loves to add."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "IBO Player and the MAC address: how activation works"
+   },
+   {
+    "type": "p",
+    "text": "IBO Player does not take a typed login on the TV. When you open it, the screen shows a MAC address and a device key — two codes that belong to your TV and nothing else. Send both to us on WhatsApp and we link them to your subscription, which takes a couple of minutes. Restart the app after that and the channels appear. Write the two codes down or photograph the screen, because a single wrong digit means the activation lands on the wrong device, and the app will still show its empty start screen."
+   },
+   {
+    "type": "p",
+    "text": "One honest note: IBO Player may ask for a one-time activation fee on the app side, paid inside the app or on the IBO website, and that fee goes to the app maker, not to us. IPTV Smarters Pro has no such fee. The fee catches people out only when they expect everything to be free, so check the app screen before you pay anything, and if the price looks odd, message us on WhatsApp and we will tell you what the app normally charges. Your Xtreme IPTV trial itself costs nothing for 24 hours."
+   },
+   {
+    "type": "trial"
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What to do when the player is missing from the store"
+   },
+   {
+    "type": "p",
+    "text": "The most common reason a player does not appear is the model year. Samsung's App Store shows different apps on different years, and a 2016 or earlier set may not list IPTV Smarters Pro at all. Region plays a part too: the same model can show a different app list in France, Morocco or the United States, because each store is set by the country the TV was sold in. Check the model year first, then run a software update, then search again with the exact name, because an outdated store sometimes hides apps that are really there."
+   },
+   {
+    "type": "p",
+    "text": "If the player is still missing, a Firestick is the fix most people choose. Plug it into a spare HDMI port, install a player on it, and log in with the same three details — your subscription does not care which device uses it. The Firestick route also gives you TiviMate, a player Samsung TVs cannot run, and a remote that is easier to type on. Our [how to install xtreme iptv on firestick](/blog/how-to-install-xtreme-iptv-on-firestick) guide covers that install screen by screen, and the whole detour adds about ten minutes."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Where to get it",
+      "Login",
+      "Best for"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Samsung App Store",
+      "Xtream Codes",
+      "Simplest login, free app"
+     ],
+     [
+      "IBO Player",
+      "Samsung App Store",
+      "MAC + device key",
+      "Clean interface, fast menus"
+     ],
+     [
+      "Smart IPTV",
+      "Samsung App Store",
+      "M3U playlist",
+      "Older sets, plain interface"
+     ],
+     [
+      "TiviMate",
+      "Firestick only",
+      "Xtream Codes",
+      "Best guide and recording"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture, sound and EPG settings worth changing"
+   },
+   {
+    "type": "p",
+    "text": "Once the channels play, a few TV settings make a real difference. Turn off heavy motion smoothing in Settings, then Picture, then Expert Settings — it makes sport look smeared on many Samsung sets, and the Standard or Movie picture mode is usually the honest choice. Check that the TV output is set to 4K in Settings, then General, then External Device Manager, and that the sound goes to the TV speakers or your soundbar, not to a Bluetooth device you forgot about. A 4K stream needs about 25 Mbps on the TV itself, so run a speed test on the TV if the picture softens."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Getting the TV guide to show the right times"
+   },
+   {
+    "type": "p",
+    "text": "A guide that shows every programme two hours late is almost always a time-zone problem, not a broken guide. In Settings, then General, then System Manager, then Time, set the clock to automatic and check the time zone matches where you live. Then open the guide once and wait a minute while it fills in. The guide downloads separately from the channels, so an empty guide next to working channels is normal for the first few minutes. If it stays blank after that, the steps in our [xtreme iptv on smart tv setup](/blog/xtreme-iptv-on-smart-tv-setup) guide cover the EPG address and the reload."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the common Samsung problems"
+   },
+   {
+    "type": "p",
+    "text": "A black screen with sound usually means the picture settings, not the stream: switch the channel, then check the picture mode and the HDMI input if you are watching through a stick. Sound missing on one channel and fine on others points at the channel feed itself, so try the same channel again after a minute. If the whole app freezes, hold the power button on the remote until the TV restarts, then reopen the player. Reinstalling the app is the last step, not the first, because it wipes your login and makes you type everything again."
+   },
+   {
+    "type": "p",
+    "text": "Buffering on a Samsung TV is a network problem nine times out of ten. Move the TV closer to the router, or better, run an Ethernet cable to it — Samsung TVs have a network port on the back, and a cable ends most buffering arguments at once. Close other apps on the TV, and check that nobody is downloading a large file on the same Wi-Fi. If only 4K channels buffer while HD plays fine, your line is short of the 25 Mbps a 4K stream wants, and dropping to the HD version of the same channel is the honest fix."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Samsung TV app or Firestick: an honest comparison"
+   },
+   {
+    "type": "p",
+    "text": "Watching through the Samsung App Store keeps everything in one remote and one menu, and for a living-room TV that is a genuine plus — nothing to plug in, nothing extra to charge. The trade is flexibility: you get the players Samsung allows, and some sets lose apps after a few years. A Firestick costs a little and adds a second remote, but it runs TiviMate, it gets updates longer, and it moves to any TV in the house. For a 2022 or newer Samsung, the built-in app is the easy answer; for a 2017 to 2020 set, the Firestick is often the better long-term buy."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three, $79.99 for six, or $99.99 for a year, with two-device, three-device and four-device yearly plans at $159.99, $224.99 and $269.99. Basic starts at $14.99 a month and $59.99 a year, with multi-device yearly plans at $109.99, $159.99 and $199.99. Before any of that, try it free for 24 hours: message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial, and we send your login details. No card is needed for the trial, and you only pay if you decide to keep it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on a Samsung TV"
+   },
+   {
+    "type": "p",
+    "text": "A Samsung TV from the last few years handles Xtreme IPTV well: the install is short, the players are free or cheap, and the picture on a 4K panel is as good as the stream allows. Older sets need a little more patience, and a missing app in the store is the one problem that can stop the whole job — which is exactly where a Firestick earns its keep. Either way, the trial settles the question in one evening: install the player, watch your usual channels, and judge the service on your own TV rather than on a review. That is the whole point of the free day."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install Xtreme IPTV directly on a Samsung TV?",
+    "a": "Not as a Samsung app, no. You install a player app such as IPTV Smarters Pro or IBO Player from the Samsung App Store, then log in with your Xtreme IPTV details inside it. The player shows the channels; the subscription supplies the streams. The install takes about 15 minutes on a 2020 or newer set."
+   },
+   {
+    "q": "Which player app is best for Xtreme IPTV on Samsung TV?",
+    "a": "IPTV Smarters Pro suits most people: it is free, it takes an Xtream Codes login, and its menus feel like normal TV. IBO Player is faster and tidier, but it needs a MAC address activation and may charge a one-time app fee. Smart IPTV is a plain, older option that still works well on older sets."
+   },
+   {
+    "q": "Why is IPTV Smarters Pro missing from my Samsung App Store?",
+    "a": "Usually because of the model year or the region. Sets from 2016 or earlier often cannot list it, and the store differs by the country the TV was sold in. Update the TV software in Settings, then Support, then Software Update, and search again. If it is still missing, a Firestick with the same login is the usual fix."
+   },
+   {
+    "q": "How do I activate IBO Player for Xtreme IPTV?",
+    "a": "Open IBO Player and note the MAC address and device key on the screen, then send both to us on WhatsApp at +212 604 034 330. We link them to your subscription, which takes a couple of minutes. Restart the app and the channels appear. Note that IBO Player may also ask for a one-time activation fee on the app side."
+   },
+   {
+    "q": "Why does Xtreme IPTV buffer on my Samsung TV?",
+    "a": "Buffering is usually the home network, not the service. A 4K stream needs about 25 Mbps on the TV itself, so test the speed on the TV, not on your phone. An Ethernet cable to the TV fixes most cases, and closing other apps helps too. If only 4K channels buffer, watch the HD version of the same channel."
+   }
+  ]
+ },
+ {
+  "slug": "xtreme-iptv-on-lg-tv",
+  "title": "Xtreme IPTV on LG TV: webOS Setup, Players and SS IPTV",
+  "keyword": "xtreme iptv on lg tv",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on LG TV (2026)",
+  "metaDescription": "Set up Xtreme IPTV on an LG TV: install a player from the LG Content Store, log in with Xtream Codes, use SS IPTV with playlist editor, and fix webOS limits.",
+  "image": "/blog-xtreme-guide-22.jpg",
+  "full": true,
+  "date": "2026-12-02",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To watch xtreme iptv on lg tv, install a player from the LG Content Store — IPTV Smarters Pro or IBO Player for an Xtream Codes login, or SS IPTV for an M3U playlist — then log in with the server URL, username and password we send you on WhatsApp. The setup takes about 15 minutes on a webOS set from the last few years, and you can test it free for 24 hours before paying anything.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "An LG TV runs webOS, LG's own system, and that shapes the whole setup. There is no Xtreme IPTV app in the LG Content Store, and there never will be, because the service is not an app at all — it is a subscription that a player app reads. So the job on an LG TV is the same as on any smart TV: install a player, give it your login details, and let it build your channel list. The players are good ones, the store is easy to search, and once the login is in, the TV behaves like any other television in the house."
+   },
+   {
+    "type": "p",
+    "text": "Gather your login details before you start: a server URL, a username and a password, sent on WhatsApp after you order or start a free trial. Keep the message open on your phone, because typing a server URL with a TV remote is slow work and one wrong character stops the login. Check the webOS version too, in Settings, then General, then About This TV. Sets running webOS 22, 23, 24 or 25 can install the players named here; older versions can still work, but the app list shrinks, and that is where most LG problems begin."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on LG TV: picking a player in the LG Content Store"
+   },
+   {
+    "type": "p",
+    "text": "LG owners usually choose between three players, and the right one depends on how you want to log in. IPTV Smarters Pro is the straightforward pick: it is free, it takes your Xtream Codes details directly, and its menus look like a normal TV guide, which matters when the whole family uses the same set. IBO Player is the tidy alternative, a fast app with a clean channel list, but it works off a MAC address, so activation means sending us the MAC and device key it shows. SS IPTV is the third option, and it is the one LG owners reach for when they have an M3U playlist link."
+   },
+   {
+    "type": "p",
+    "text": "The honest way to choose is to match the player to the details you already have. Got a server URL, a username and a password? Take IPTV Smarters Pro and type them in. Got a playlist link instead? SS IPTV is built for exactly that. Like the look of a minimal interface and happy to send us two codes? IBO Player will suit you. You can change players later without touching your subscription, because the subscription is tied to your login details, not to the app, so the choice is never permanent."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install the player from the LG Content Store"
+   },
+   {
+    "type": "p",
+    "text": "Press Home on the Magic Remote, open the LG Content Store, and use the search icon at the top to type the player name. Pick the right app from the results — check the name and the icon, because copycat apps with similar names do appear — and press Install. The download takes a minute or two, and the app lands on the home screen when it is done. If the search returns nothing, check the spelling first, then check for a software update in Settings, then General, then About This TV, because an old store version sometimes hides apps that are really available."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Press Home, open the LG Content Store, and search for your player by its exact name",
+     "Press Install, then open the app from the home screen",
+     "Pick the Xtream Codes login and type the server URL, username and password exactly as sent",
+     "Name the playlist Xtreme IPTV so it is easy to find later",
+     "Wait for the channels to load first, then films and series, then the TV guide",
+     "Open a channel you know well and let it play for a minute to check picture and sound"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Log in with Xtream Codes on an LG TV"
+   },
+   {
+    "type": "p",
+    "text": "Open the player and choose the login labelled Xtream Codes, Player API or Login with Xtream Codes API — the label changes a little between apps, but the three fields are always the same. Type the server URL first, including the port number after the colon if your welcome message shows one, then the username, then the password. Watch for the TV keyboard adding a capital letter at the start of the password; it does that by default and it breaks the login. Press Add User or Log In, and give the app two or three minutes: channels load first, then films and series, and the TV guide last."
+   },
+   {
+    "type": "p",
+    "text": "If the login fails, stop and read the fields before trying again, because the cause is nearly always a typed detail. The most common mistakes are a missing port number on the server URL, a capital letter the keyboard added, and details copied from an older message after a newer one arrived. Always use the most recent welcome message. If it fails twice, retype slowly, one field at a time, and check each one before you press login. Our [xtreme iptv login guide](/blog/xtreme-iptv-login-guide) lists the error messages and what each one means."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "SS IPTV: the M3U route and the playlist editor"
+   },
+   {
+    "type": "p",
+    "text": "SS IPTV works differently from the other two players, and LG owners like it for a reason: it is free, it has lived on LG TVs for years, and it handles M3U playlists well. Install it from the LG Content Store, open it, and go to Settings, then General, then Get Code. The app shows a short code. On a phone or computer, open ss-iptv.com, go to the playlist editor, type that code, and paste your M3U playlist link into the editor. Save it, go back to the TV, and the playlist appears in SS IPTV ready to open."
+   },
+   {
+    "type": "p",
+    "text": "The editor step is the part people skip, and then the app looks empty. The code from the TV is the link between the editor on your phone and the app on your TV, so it has to match, and the playlist has to be saved before you go back to the TV. If the channels do not appear, check the code again and re-save the playlist. SS IPTV also takes an EPG address in the same editor, which fills the TV guide. The guide takes a few minutes to fill on a first load, so let it work before deciding it failed."
+   },
+   {
+    "type": "trial"
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "webOS version limits on older LG sets"
+   },
+   {
+    "type": "p",
+    "text": "Older LG TVs are where the setup gets awkward. A set running webOS 3, 4 or 5 may still list SS IPTV but not IPTV Smarters Pro, and a set older than that may list neither, because the app makers stop supporting old webOS versions. The TV still works fine as a television; it is only the app store that has moved on. Check your version in Settings, then General, then About This TV, and update the software if the TV offers one — an update sometimes restores apps that a stale store was hiding."
+   },
+   {
+    "type": "p",
+    "text": "If no player will install, the honest answer is a Firestick in a spare HDMI port. It costs little, it runs TiviMate and Smarters Pro, and it takes the same login details, so your subscription carries over untouched. It also means the LG TV only has to be a screen, which is a fine job for an older set. A second option is casting from a phone, but the picture depends on the phone staying awake, and most people give up on it within a week. The Firestick is the fix that lasts."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Where to get it",
+      "Login",
+      "Best for"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "LG Content Store",
+      "Xtream Codes",
+      "Simplest login, free app"
+     ],
+     [
+      "IBO Player",
+      "LG Content Store",
+      "MAC + device key",
+      "Clean interface, fast menus"
+     ],
+     [
+      "SS IPTV",
+      "LG Content Store",
+      "M3U playlist",
+      "Playlist links, older sets"
+     ],
+     [
+      "TiviMate",
+      "Firestick only",
+      "Xtream Codes",
+      "Best guide and recording"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture and sound settings that matter on webOS"
+   },
+   {
+    "type": "p",
+    "text": "LG panels reward a little care with the picture settings. In Settings, then Picture, switch the picture mode to Cinema or Filmmaker Mode for films and sport, and turn off TruMotion or set it low — at full strength it makes football look like it was shot on a phone camera. Check the resolution in Settings, then General, then About This TV, and make sure the sound output in Settings, then Sound points at the TV speakers or your soundbar. A 4K stream needs about 25 Mbps on the TV itself, so if the picture softens, test the speed on the TV rather than on your laptop in another room."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Getting the TV guide times right"
+   },
+   {
+    "type": "p",
+    "text": "A guide that runs two hours early or late is a time-zone problem, not a broken guide. In Settings, then General, then System, then Time, set the clock to automatic and confirm the time zone matches where you live. Then open the guide once and wait while it fills. The guide downloads separately from the channels, so an empty guide beside working channels is normal for the first few minutes. Our [xtreme iptv epg setup](/blog/xtreme-iptv-epg-setup) guide covers the EPG address, the reload, and the time-zone check in full."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the common LG problems"
+   },
+   {
+    "type": "p",
+    "text": "An app that opens and shows nothing usually means the login did not finish: check the three details, restart the app, and let the first sync run without pressing buttons. Sound missing on one channel but fine on others points at that channel's feed, so try it again after a minute. If the whole TV feels slow, close other apps from the home screen, and if the player vanished after a software update, search the Content Store again and reinstall it — updates sometimes remove apps, and reinstalling brings them back with the login to retype."
+   },
+   {
+    "type": "p",
+    "text": "Buffering on an LG TV is a network problem in most cases. The TV sits further from the router than the phone you tested the speed on, and Wi-Fi through two walls is weaker than it looks. An Ethernet cable into the network port on the back of the TV ends most buffering at once, and if a cable is not practical, moving the router closer helps. Close downloads on the same Wi-Fi too. If only 4K channels buffer while HD plays fine, the line is short of the 25 Mbps a 4K stream wants, and the HD version of the same channel is the honest fix."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "LG TV app or Firestick: which is better"
+   },
+   {
+    "type": "p",
+    "text": "Watching through the LG Content Store keeps everything on one remote, and on a 2022 or newer set that is genuinely pleasant — no extra box, no second remote, no HDMI port used. The trade is that LG decides which players exist, and older sets lose apps over time. A Firestick adds a small box and a second remote, but it runs TiviMate, it gets updates for years, and it moves to any TV in the house. For a newer LG, the built-in app wins on simplicity; for a set from 2019 or earlier, the Firestick is often the better long-term buy. Our [xtreme iptv on smart tv setup](/blog/xtreme-iptv-on-smart-tv-setup) guide compares the Samsung and LG routes side by side if you have both brands at home."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three, $79.99 for six, or $99.99 for a year, with two-device, three-device and four-device yearly plans at $159.99, $224.99 and $269.99. Basic starts at $14.99 a month and $59.99 a year, with multi-device yearly plans at $109.99, $159.99 and $199.99. Try it free for 24 hours first: message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial, and we send your login details. No card is needed for the trial, and you only pay if you decide to keep it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on an LG TV"
+   },
+   {
+    "type": "p",
+    "text": "A recent LG TV handles Xtreme IPTV well, and SS IPTV gives LG owners a playlist route that Samsung owners do not have in quite the same form. The setup is short, the players are free or cheap, and a 4K LG panel shows the streams at their best. Older webOS sets are the weak spot, and a missing app in the Content Store is the one fault that can stop the job cold — which is where a Firestick earns its keep. Either way, the trial settles it in one evening: install the player, watch your usual channels, and judge the service on your own TV."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install Xtreme IPTV directly on an LG TV?",
+    "a": "Not as an LG app, no. You install a player app such as IPTV Smarters Pro, IBO Player or SS IPTV from the LG Content Store, then log in with your Xtreme IPTV details inside it. The player shows the channels; the subscription supplies the streams. The install takes about 15 minutes on a recent webOS set."
+   },
+   {
+    "q": "What is SS IPTV and how do I set it up for Xtreme IPTV?",
+    "a": "SS IPTV is a free player app for LG TVs that works with M3U playlists. Install it from the LG Content Store, open Settings, then General, then Get Code, and type that code into the playlist editor at ss-iptv.com on your phone. Paste your playlist link there, save it, and the channels appear in the app on your TV."
+   },
+   {
+    "q": "Why is IPTV Smarters Pro missing from my LG Content Store?",
+    "a": "Usually because of the webOS version or the region. Older webOS versions may not list it, and the store differs by the country the TV was sold in. Check for a software update in Settings, then General, then About This TV, and search again with the exact name. If it stays missing, SS IPTV or a Firestick are the usual fixes."
+   },
+   {
+    "q": "How do I activate IBO Player on an LG TV?",
+    "a": "Open IBO Player and note the MAC address and device key on the screen, then send both to us on WhatsApp at +212 604 034 330. We link them to your subscription, which takes a couple of minutes. Restart the app and the channels appear. Note that IBO Player may also ask for a one-time activation fee on the app side."
+   },
+   {
+    "q": "Why is the TV guide empty or showing the wrong times on my LG TV?",
+    "a": "The guide downloads separately from the channels, so an empty guide beside working channels is normal for the first few minutes. Wrong times are nearly always the time zone: in Settings, then General, then System, then Time, set the clock to automatic and check the zone matches where you live, then open the guide again."
+   }
+  ]
+ },
+ {
+  "slug": "xtreme-iptv-on-nvidia-shield",
+  "title": "Xtreme IPTV on Nvidia Shield: Setup, 4K Settings and Recording",
+  "keyword": "xtreme iptv on nvidia shield",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on Nvidia Shield (2026)",
+  "metaDescription": "Set up Xtreme IPTV on Nvidia Shield TV: install TiviMate or Smarters Pro from Google Play, log in with Xtream Codes, tune 4K and AI upscaling, and record shows.",
+  "image": "/blog-xtreme-guide-23.jpg",
+  "full": true,
+  "date": "2026-12-02",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To run xtreme iptv on nvidia shield, install a player from Google Play — TiviMate or IPTV Smarters Pro are the usual picks — then log in with the Xtream Codes details we send you on WhatsApp: server URL, username and password. No sideloading is needed, the whole setup takes about 15 minutes, and you can test it free for 24 hours before paying anything. The Shield is one of the best boxes for IPTV, because it is fast, it has a wired network port, and its 4K picture settings actually work.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "The Nvidia Shield TV is the box people buy when they are tired of slow smart TVs, and for IPTV it earns that reputation. It runs Android TV, so the Google Play Store is built in, the processor is fast enough that channel lists open at once instead of grinding, and the box has a Gigabit Ethernet port on the back — the single feature that ends most buffering. There are two models, the Shield TV and the Shield TV Pro, and both run Xtreme IPTV the same way. The differences are in storage, USB ports and recording, not in the setup."
+   },
+   {
+    "type": "p",
+    "text": "Gather the three login details before you start: a server URL, a username and a password, sent on WhatsApp after you order or start a free trial. Keep the message open on your phone while you work. Plug the Shield into the TV with HDMI, connect it to the internet — a cable if you can, Wi-Fi if you cannot — and sign in with a Google account so the Play Store works. Check the Shield software is up to date in Settings, then Device Preferences, then About, then System Upgrade, because an old version can hide apps in the store."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on Nvidia Shield: installing the player"
+   },
+   {
+    "type": "p",
+    "text": "Open Google Play on the Shield, search for TiviMate or IPTV Smarters Pro, and press Install. That is the whole install — no Downloader, no unknown-sources toggle, no file from a website. TiviMate is the pick for people who watch a lot of live TV: its guide is the best-looking one on Android TV, it handles favourites and recording well, and it is free to try, with the full version sold as a small yearly add-on inside the app. IPTV Smarters Pro is free and simpler, with a plain channel list and a guide that does the job without fuss."
+   },
+   {
+    "type": "p",
+    "text": "Which player you choose comes down to how you watch. TiviMate suits the person who lives in the TV guide, flips between channels all evening, and wants recordings to just work. Smarters Pro suits the person who opens the app, picks a channel and watches it. Both take the same login, so you can try one for a week and switch to the other without losing anything. A lot of Shield owners end up with both installed and keep the one they reach for most. Our [xtreme iptv on android tv](/blog/xtreme-iptv-on-android-tv) guide covers the same two players on other Android TV boxes."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open Google Play on the Shield and install TiviMate or IPTV Smarters Pro",
+     "Open the player and choose the Xtream Codes login",
+     "Type the server URL, username and password exactly as sent on WhatsApp",
+     "Name the playlist Xtreme IPTV so you can spot it later",
+     "Wait while the channels load first, then films and series, then the TV guide",
+     "Open a sports or news channel and let it play for a minute to check picture and sound"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Log in with Xtream Codes on the Shield"
+   },
+   {
+    "type": "p",
+    "text": "Open the player, choose the login labelled Xtream Codes, Player API or Login with Xtream Codes API, and type the three details from your welcome message. In TiviMate, that means Add Playlist, then Xtream Codes, then the server address, username and password. In Smarters Pro, it means Add User, then Login with Xtream Codes API. Give the playlist the name Xtreme IPTV. Press Add or Log In and give the app two or three minutes: the channel list loads first, films and series second, and the TV guide last, and the guide is always the slow part on a first login."
+   },
+   {
+    "type": "p",
+    "text": "The login fails for small reasons, and the Shield remote makes typing slow, so patience pays. A missing port number at the end of the server URL is the classic mistake — if your welcome message shows :8080 or a similar number, it belongs in the field. A capital letter added by the on-screen keyboard is the second. Use the most recent welcome message, because details from an older one will not work with a newer one. If it fails twice, retype one field at a time and check each before pressing login."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Shield TV vs Shield TV Pro: what actually differs"
+   },
+   {
+    "type": "p",
+    "text": "Both Shields run the same software, the same apps and the same login, so the choice is about hardware. The Shield TV is a small tube-shaped box with 8 GB of storage and no USB ports. The Shield TV Pro is a larger flat box with 16 GB of storage, two USB ports, and support for the same AI upscaling and Dolby features. For watching Xtreme IPTV alone, the tube is enough: the app, the guide and the streams all run the same. The Pro earns its price when you want to record shows, plug in a hard drive, or run a media server beside the TV."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Feature",
+      "Shield TV",
+      "Shield TV Pro"
+     ],
+     [
+      "Storage",
+      "8 GB",
+      "16 GB"
+     ],
+     [
+      "USB ports",
+      "None",
+      "Two USB 3.0 ports"
+     ],
+     [
+      "Recording",
+      "Limited space",
+      "USB drive or network storage"
+     ],
+     [
+      "AI upscaling",
+      "Yes, Enhanced",
+      "Yes, Enhanced"
+     ],
+     [
+      "Ethernet",
+      "Gigabit",
+      "Gigabit"
+     ],
+     [
+      "Best for",
+      "Watching only",
+      "Watching + recording"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "4K settings: AI upscaling, frame rate and sound"
+   },
+   {
+    "type": "p",
+    "text": "The Shield has three settings worth changing, and they are all in Settings, then Device Preferences, then Display & Sound. First, AI upscaling: set it to Enhanced for live TV, because it sharpens HD channels on a 4K screen without the waxy look the higher setting can give. Second, turn on Match Frame Rate, under Advanced Display Settings, so films play at their own frame rate instead of being forced into the TV's. Third, check the resolution is set to 4K at 60 Hz if your TV supports it. Our [xtreme iptv 4k settings guide](/blog/xtreme-iptv-4k-settings-guide) covers each of these in detail."
+   },
+   {
+    "type": "p",
+    "text": "Sound is the setting people forget, and then wonder why the surround speakers stay quiet. In Settings, then Device Preferences, then Display & Sound, then Advanced Sound Settings, set the audio output to Auto and turn on Dolby Audio Processing if your soundbar or receiver supports it. A 4K stream needs about 25 Mbps on the Shield itself, so run a speed test on the box — not on your phone — if the picture softens. With the Gigabit port, a cable to the router is the simplest way to get that speed, and it beats even good Wi-Fi."
+   },
+   {
+    "type": "trial"
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Recording on the Shield: what you need"
+   },
+   {
+    "type": "p",
+    "text": "Recording is where the Pro model pulls ahead, and where TiviMate earns its keep. TiviMate records to the Shield's storage or to a USB drive on the Pro, and it needs the paid version of the app to do it. Plug a USB drive into the Pro, format it as device storage in Settings, then Device Preferences, then Storage, and point TiviMate at it in its recording settings. On the tube-shaped Shield TV, the 8 GB of built-in storage fills fast, so recording is really a Pro feature. Our [xtreme iptv recording setup](/blog/xtreme-iptv-recording-setup) guide walks through the drive, the settings and the timers."
+   },
+   {
+    "type": "p",
+    "text": "Set a recording from the TV guide: open the guide in TiviMate, pick the programme, and choose Record. One-off recordings are simple; a series recording needs the guide data to be solid, so check the guide is full before you trust a weekly timer. Recordings take space fast — an hour of HD is a few gigabytes — so a 128 GB USB drive on the Pro is a sensible minimum. Delete watched recordings from inside TiviMate, not from a file manager, so the app's list stays in step with what is really on the drive."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Shield remote, voice search and shortcuts"
+   },
+   {
+    "type": "p",
+    "text": "The Shield remote is small, backlit and triangular, and it takes a week to get used to. The voice button searches across apps, and it works inside TiviMate for finding channels by name, which beats typing on a TV keyboard. Double-press the Home button to switch between recent apps, and hold it to open the quick settings. If the remote's batteries die often, check the remote settings for the button that wakes the TV — the remote can turn the TV and the Shield on together, which saves a lot of fumbling with two remotes in the dark."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the common Shield problems"
+   },
+   {
+    "type": "p",
+    "text": "An app that freezes on the Shield is usually fixed by clearing its cache in Settings, then Apps, then the app name, then Clear Cache — do not press Clear Data by mistake, because that wipes your login. If a channel plays with no sound, check the audio output setting above, then try another channel, because a silent feed on one channel is a feed problem, not a box problem. If the Shield feels slow after months of use, restart it from Settings, then Device Preferences, then About, then Restart, and let it settle for a minute before opening the player."
+   },
+   {
+    "type": "p",
+    "text": "Buffering on a Shield is a network problem in most cases, and the fix is a cable. Plug the Ethernet cable into the port on the back, and in Settings, then Network & Internet, confirm the box shows a wired connection. If a cable is not practical, put the Shield in the open, not inside a closed TV cabinet, because the metal and wood block Wi-Fi more than people expect. If only 4K channels buffer while HD plays fine, the line is short of the 25 Mbps a 4K stream wants, and the HD version of the same channel is the honest fix."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three, $79.99 for six, or $99.99 for a year, with two-device, three-device and four-device yearly plans at $159.99, $224.99 and $269.99. Basic starts at $14.99 a month and $59.99 a year, with multi-device yearly plans at $109.99, $159.99 and $199.99. Try it free for 24 hours first: message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial, and we send your login details. No card is needed for the trial, and you only pay if you decide to keep it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on the Shield"
+   },
+   {
+    "type": "p",
+    "text": "The Shield TV is the strongest box for Xtreme IPTV if you watch a lot of live TV: the install needs no sideloading, the guide is fast, the wired port ends most buffering, and the 4K settings genuinely improve the picture. The Pro is worth it only if you plan to record, because for watching alone the tube does the same job for less. Either way, the trial settles the question in one evening. Install the player, watch your usual channels, and judge the service on your own TV rather than on a review — that is the whole point of the free day."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need to sideload anything to watch Xtreme IPTV on Nvidia Shield?",
+    "a": "No. The Shield runs Android TV with the Google Play Store built in, so you install TiviMate or IPTV Smarters Pro straight from the store and log in with your Xtream Codes details. No Downloader, no unknown-sources toggle, and no file from a website is needed. The whole setup takes about 15 minutes."
+   },
+   {
+    "q": "Which is better on Shield: TiviMate or IPTV Smarters Pro?",
+    "a": "TiviMate suits people who live in the TV guide: it has the best guide on Android TV, good favourites, and recording that works well, with the full version sold as a small yearly add-on. Smarters Pro is free and simpler, with a plain channel list that does the job. Both take the same login, so you can try both and keep the one you use most."
+   },
+   {
+    "q": "Can I record Xtreme IPTV on the Nvidia Shield?",
+    "a": "Yes, with TiviMate and the paid version of the app. The Shield TV Pro is the better box for it, because its USB ports take a hard drive and its 16 GB of storage gives more room. On the tube-shaped Shield TV, the 8 GB of storage fills fast. Recordings take a few gigabytes per hour of HD, so a 128 GB USB drive is a sensible minimum."
+   },
+   {
+    "q": "What speed do I need for 4K Xtreme IPTV on the Shield?",
+    "a": "About 25 Mbps measured on the Shield itself, not on your phone. The Shield has a Gigabit Ethernet port, and a cable to the router is the simplest way to get that speed reliably. If only 4K channels buffer while HD plays fine, your line is short of 25 Mbps, and watching the HD version of the same channel is the honest fix."
+   },
+   {
+    "q": "Should I buy the Shield TV or the Shield TV Pro for IPTV?",
+    "a": "For watching only, the Shield TV is enough: both models run the same apps, the same login, and the same AI upscaling and frame-rate settings. Buy the Pro if you want to record shows to a USB drive, plug in external storage, or run a media server beside the TV. The Pro has 16 GB of storage and two USB ports; the tube has 8 GB and none."
+   }
+  ]
  }
 ]
