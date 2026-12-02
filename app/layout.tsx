@@ -33,6 +33,10 @@ export const metadata: Metadata = {
   },
   icons: { icon: [{ url: '/favicon.ico' }, { url: '/favicon.png', type: 'image/png' }, { url: '/logo-xtreme-guide.svg', type: 'image/svg+xml' }], apple: '/favicon.png' },
   robots: { index: true, follow: true },
+  other: {
+    'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87',
+    'google-site-verification': 'ax4HakBHUQiXGa-eWySUEQRwnj7SVcSArdokZGX3wZg',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
