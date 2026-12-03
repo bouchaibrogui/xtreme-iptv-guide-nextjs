@@ -4174,5 +4174,828 @@
     "a": "For watching only, the Shield TV is enough: both models run the same apps, the same login, and the same AI upscaling and frame-rate settings. Buy the Pro if you want to record shows to a USB drive, plug in external storage, or run a media server beside the TV. The Pro has 16 GB of storage and two USB ports; the tube has 8 GB and none."
    }
   ]
+ },
+ {
+  "slug": "xtreme-iptv-on-google-tv",
+  "title": "Xtreme IPTV on Google TV: Setup on Chromecast and Google TV TVs",
+  "keyword": "xtreme iptv on google tv",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on Google TV (2026)",
+  "metaDescription": "Set up Xtreme IPTV on Google TV: install TiviMate or IPTV Smarters Pro on Chromecast and Google TV sets, log in with Xtream Codes and fix 4K picture and sound.",
+  "image": "/blog-xtreme-guide-24.jpg",
+  "full": true,
+  "date": "2026-12-03",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To run xtreme iptv on google tv, open Google Play on the TV or Chromecast, install TiviMate or IPTV Smarters Pro, then log in with the Xtream Codes details we send on WhatsApp: server URL, username and password. The whole setup takes about 15 minutes, no sideloading is needed on Google TV, and you can test the service free for 24 hours before paying. Older Chromecast sticks without Google TV cannot install apps, so you cast from your phone instead.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Google TV looks simple from the couch, and that is exactly where people get stuck. The name covers three different things: the Google TV software that runs on new TVs and on the Chromecast with Google TV, the older Android TV software that behaves almost the same, and the old Chromecast sticks that have no screen of their own at all. All three can show Xtreme IPTV, but the steps are not the same, and the wrong guide wastes an evening. A Chromecast with Google TV plugs into the HDMI port and gives you a full home screen with apps. A Sony, TCL or Hisense set with Google TV built in works the same way, with the software already inside the TV. An old Chromecast, the round disc or the first-generation stick, shows nothing on its own and needs your phone to send it the picture."
+   },
+   {
+    "type": "p",
+    "text": "The good news is that the most common case is also the easiest. If your TV or stick runs Google TV, the Play Store sits on the home screen, and both of the players people use for Xtreme IPTV are there to download in under a minute. You do not need a computer, you do not need a USB stick, and you do not need to change any hidden setting. You need three login details, a stable Wi-Fi connection, and about fifteen minutes. The login details come from us on WhatsApp after you order, or with the free trial. Keep them open on your phone while you type them in on the TV, because the on-screen keyboard is slow and one wrong character in the server address is the most common reason a first login fails."
+   },
+   {
+    "type": "p",
+    "text": "This guide walks through each setup in the order people actually meet it: first how to tell which Google TV device you own, then installing TiviMate and IPTV Smarters Pro, then the Xtream Codes login, then the TV guide, the 4K picture settings, and the fixes for the problems that show up most often. The prices at the end are the same as everywhere on this site, and the 24-hour free trial works on Google TV exactly as it does on any other device."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on Google TV: which device do you actually own?"
+   },
+   {
+    "type": "p",
+    "text": "Start by looking at what is plugged into your TV. A Chromecast with Google TV is a small white or coloured oval on a short HDMI cable, with a remote that has a round navigation pad, a Google Assistant button and dedicated YouTube and Netflix buttons. It comes in two versions: the HD model from 2022 and the 4K model from 2020. Both run Google TV, both have the Play Store, and both run TiviMate and IPTV Smarters Pro without trouble. The 4K model is the one to pick if your TV is 4K, because the HD model tops out at 1080p and cannot show a 4K channel at full quality however good the stream is."
+   },
+   {
+    "type": "p",
+    "text": "A Google TV television hides the software inside the set. Sony Bravia models from 2021 onward, TCL sets with the Google TV badge, Hisense U6, U7 and U8 models, and the newer Philips and Xiaomi sets all run it. The giveaway is the home screen: a row of tabs at the top that reads Search, For you, Movies, Shows, Apps and Library, with your profile picture in the top right corner. If your Sony home screen looks like that, you have Google TV. If it shows a plain grid of apps with no top tabs, you probably have Android TV, which is close enough that every step here still works — the Play Store and the same two players are there, and the menus differ only in small details. Our [xtreme iptv on android tv](/blog/xtreme-iptv-on-android-tv) guide covers that older software in full if your set turns out to be Android TV after all."
+   },
+   {
+    "type": "p",
+    "text": "The third case is the old Chromecast: a round black disc, a first or second generation stick, or a Chromecast Ultra. These have no remote and no home screen. You cannot install TiviMate on them, because there is nowhere to install it. What you can do is cast from your phone, and that setup is covered further down this page. The quick test is simple: if the device came with a remote, you have Google TV and you can install apps directly. If it did not, you cast."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Chromecast with Google TV HD or 4K: which one to buy"
+   },
+   {
+    "type": "p",
+    "text": "Both Chromecasts with Google TV do the job, but they are not equal for IPTV. The 4K model, sold since 2020, has a faster chip, 8 GB of storage and a remote with a volume rocker that controls the TV itself. The HD model, sold since 2022, is cheaper, has the same 8 GB of storage and the same remote, but its picture tops out at 1080p and its chip is a little slower when the TV guide is full of channels. For a household that watches mostly sports and films in 4K, the 4K model is worth the price difference. For a bedroom TV that is only 1080p anyway, the HD model saves money and nobody watching will notice."
+   },
+   {
+    "type": "p",
+    "text": "Storage matters more than the adverts suggest. TiviMate with a full channel list and a week of guide data takes around 300 to 500 MB once it has cached the logos and the programme data. IPTV Smarters Pro is lighter, closer to 150 MB. With 8 GB total and the system taking about half, either player fits comfortably, but you should not fill the stick with a dozen other apps first. If the Play Store says there is not enough space, uninstall the games and the apps you never open, then try again. A Chromecast that is nearly full also gets slow, and a slow Chromecast makes the guide stutter when you scroll fast."
+   },
+   {
+    "type": "p",
+    "text": "Setup of the stick itself takes five minutes and you only do it once. Plug it into an HDMI port, plug the power cable into the wall socket rather than the TV's USB port, because the TV port often does not give enough power and the stick will reboot at random moments. Follow the on-screen steps in the Google Home app on your phone, connect it to the same Wi-Fi network your phone uses, and sign in with your Google account. The stick then updates itself, which can take a few minutes on first use. Do the IPTV setup after the update finishes, not during it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Google TV sets from Sony, TCL and Hisense: what changes"
+   },
+   {
+    "type": "p",
+    "text": "On a TV with Google TV built in, nothing needs plugging in. The Play Store is already there, the remote is already paired, and the network is usually wired or Wi-Fi depending on how the TV was first set up. Sony Bravia sets tend to have the most storage, often 16 GB, and their picture processing is strong, which helps 1080p channels look better on a 4K panel. TCL sets are good value and their Google TV software is the same, though the cheaper models have slower chips and take a second longer to open the guide. Hisense U7 and U8 sets sit in the middle, with bright panels that suit sports, and their remotes have a full number pad, which is genuinely handy for jumping straight to a channel number."
+   },
+   {
+    "type": "p",
+    "text": "One setting is worth changing on any Google TV set before you start watching. Open Settings, then Display and Sound, then Advanced display settings, and check that the resolution is set to the highest your TV supports and that the frame rate setting is on automatic if your set offers it. Google TV can switch frame rate to match the channel, which stops the small judder you sometimes see on football. Sony calls this setting Match content frame rate, TCL lists it under Display, and Hisense puts it in Picture settings. If the option is missing, your set does not support it and nothing is lost, but the resolution check still matters: a TV left on 1080p by mistake will never show a 4K channel properly, however good the connection is."
+   },
+   {
+    "type": "p",
+    "text": "Sound is the other thing people set once and forget. If the TV is connected to a soundbar or an AV receiver, set the audio output to Auto or Passthrough in the same Display and Sound menu, and let the receiver do the decoding. If the sound comes from the TV speakers, leave it on PCM or Auto. The wrong setting usually shows up as silence on some channels and sound on others, which looks like a broken stream but is really the TV refusing an audio format it cannot play."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install TiviMate on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player most people choose on Google TV, because its guide is fast, its channel groups are tidy, and it handles a big channel list without slowing down. It is a paid app with a free version that limits you to one playlist, which is enough to test it. Install it from the Play Store: press the Home button, go to Apps, open Google Play, search for TiviMate, and install it. The free version is called TiviMate IPTV Player. Do not install lookalike apps with similar names, there are several, and the real one is published by Armchair Productions."
+   },
+   {
+    "type": "p",
+    "text": "Once installed, open TiviMate and choose Add playlist, then Xtream Codes login. Type the server URL exactly as we sent it, including the http:// or https:// at the start, then the username, then the password. TiviMate asks for a playlist name too, and Xtreme IPTV works fine. It then downloads the channels and the guide, which takes one to three minutes on a full list. Do not press anything while the progress bar is moving. When it finishes, the guide fills in over the next minute, and the channels appear grouped by country and category. If you paid for the premium version, switch it on from inside the app under Settings, then Premium, and the recording and multi-view features switch on. The premium payment is a one-time payment to the app developer, separate from the IPTV subscription itself."
+   },
+   {
+    "type": "p",
+    "text": "TiviMate has a learning curve of about ten minutes. The long-press on a channel opens the options menu, the guide button on the remote opens the full TV guide, and a double press of the up arrow jumps to the previous channel. Spend a few minutes in Settings, then Appearance, and set the guide to show seven days, the channel list to show logos, and the player to use hardware decoding. Those three settings make the biggest difference to how fast the app feels. Once those are set, xtreme iptv on google tv is ready for daily use, and the only thing left is to pick your favourite channels. Our [xtreme iptv 4k settings guide](/blog/xtreme-iptv-4k-settings-guide) goes deeper into picture settings for every device, including the buffer and decoder choices that matter on Google TV."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install IPTV Smarters Pro on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the simpler of the two players, and it is the better pick if you want something that works the moment it opens. Search for it in the Play Store and install it, again checking that the publisher matches the real app, because copycat versions exist. Open it, accept the terms, and choose Login with Xtream Codes API. Type the same three details: server URL, username and password. The app then loads the live channels, the films and the series into separate tabs, and puts a TV guide under the EPG tab at the top."
+   },
+   {
+    "type": "p",
+    "text": "Smarters Pro has one habit that confuses new users: it sometimes opens on the multi-screen view, four small pictures at once, if the last session ended there. Press back once and you are on the normal single-channel view. The app also has a built-in catch-up section, which shows programmes that already aired on channels that support it, and a download section for films if the subscription allows it. The player settings worth changing are under Settings, then Player settings: set the player to the built-in one, turn on hardware decoding, and set the EPG time offset to your local time so the guide shows the right hour. London time works for the UK, Paris time for France, and the offset matters more than people think, because a guide that is one hour out makes every recording land on the wrong programme."
+   },
+   {
+    "type": "p",
+    "text": "Which of the two should you pick? TiviMate wins on the guide, the speed and the way it handles thousands of channels. Smarters Pro wins on simplicity, on the films and series layout, and on being free. Many households run both, TiviMate for live TV and Smarters Pro for films, and there is no rule against it. The subscription allows several players, and the login details work in both at the same time, though watching the same account on too many screens at once depends on the plan you bought, which is covered at the end of this page."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Log in with Xtream Codes on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "The Xtream Codes login is the same in both players, and it is worth doing slowly. The server URL is the address of the panel, something like http://server.example.com:8080, and the port number at the end matters. A missing colon, a missing digit, or a space at the end will all fail with the same unhelpful message about invalid details. Type it on the TV keyboard letter by letter, and check it twice before you press login. If your phone has the details, use the Google TV remote app on your phone to paste the text in, it is far quicker than the on-screen keyboard and it removes the typing errors that cause most first-time failures."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open TiviMate or IPTV Smarters Pro on the Google TV home screen.",
+     "Choose Add playlist, then Xtream Codes login or Login with Xtream Codes API.",
+     "Type the server URL exactly as sent, including http:// and the port number.",
+     "Type the username, then the password, checking each for capital letters and numbers.",
+     "Give the playlist a name such as Xtreme IPTV and press Add or Login.",
+     "Wait for the channels and guide to download, one to three minutes, without pressing anything.",
+     "Open the guide and check that the programme titles match the current time.",
+     "If the login fails, check the server URL first, then the password, then your Wi-Fi."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If the login still fails after three careful tries, the problem is rarely the password. The account may not be active yet, the trial may not have started, or the server address may have changed. Send us a WhatsApp message with a photo of the error on the screen, and we check the account while you wait. Do not keep guessing the password, because repeated wrong logins can lock the account for a short time, and then even the right password fails until the lock clears. Our [xtreme iptv login guide](/blog/xtreme-iptv-login-guide) lists every login error message and what each one means."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Casting Xtreme IPTV to an old Chromecast"
+   },
+   {
+    "type": "p",
+    "text": "An old Chromecast cannot install apps, but it can receive a cast from your phone, and that is a perfectly good way to watch. Install IPTV Smarters Pro or GSE Smart IPTV on your iPhone or Android phone, log in with the same Xtream Codes details, and start a channel. Then tap the cast icon in the player or in the phone's quick settings, choose the Chromecast by its room name, and the picture moves to the TV while your phone becomes the remote. The phone must stay on the same Wi-Fi network as the Chromecast, and it must stay awake enough to keep the stream going, so plug it in if you plan to watch a whole match."
+   },
+   {
+    "type": "p",
+    "text": "Casting has two limits worth knowing. The first is quality: a first-generation Chromecast tops out at 1080p, and a Chromecast Ultra reaches 4K but needs a strong Wi-Fi signal to hold it. The second is control: pausing, skipping and changing channel all happen on the phone, and if the phone rings or the app closes, the cast can drop. For regular watching, a Chromecast with Google TV is a better buy than fighting with casting every evening, and it costs about the same as a takeaway for two. But if the old Chromecast is what you have today, casting works tonight, and that is what matters."
+   },
+   {
+    "type": "p",
+    "text": "One tip makes casting much smoother: set the phone app to play the channel before you cast, not after. Open the channel, wait until the picture is playing on the phone, then tap cast. If you cast first and then browse channels, the Chromecast sits on a black screen while you browse, and people often think it has failed. Also, keep the phone on Wi-Fi rather than mobile data while casting. The phone sends the stream address to the Chromecast, and the Chromecast then fetches the stream itself, but a phone that switches to mobile data mid-cast confuses the connection and the picture freezes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The TV guide on Google TV: EPG setup and time zones"
+   },
+   {
+    "type": "p",
+    "text": "The programme guide is what turns a long channel list into something you can actually use, and on Google TV it needs two things to be right: the EPG source and the time zone. TiviMate downloads the guide automatically from the Xtream Codes server once you log in, and it usually fills in within a few minutes. IPTV Smarters Pro does the same, and shows it under the EPG tab. If the guide is empty after ten minutes, open the app settings and look for the EPG update or refresh option, then run it by hand. A guide that stays empty after a manual refresh usually means the EPG source on the server is down that day, not that your setup is wrong, and it normally comes back on its own."
+   },
+   {
+    "type": "p",
+    "text": "The time zone is the setting that trips people up. Google TV takes its time from the Google account region, and if the account was set up in another country, the guide can sit an hour out. Check it under Settings, then System, then Date and time, and make sure automatic date and time is on and the time zone matches where you live. In TiviMate, there is also a separate EPG time offset under Settings, then EPG, and that should normally stay at zero once the TV time is right. If the guide is one hour out in winter and two hours out in summer, the offset is fighting the daylight saving change, and setting it back to zero fixes it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "4K picture settings on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "A 4K channel only looks 4K if three things line up: the channel itself is 4K, the TV or stick can output 4K, and the connection is fast enough to carry it. The channel side is handled by the subscription, which includes 4K channels in the Premium plan. The device side is the resolution setting in the Google TV display menu, covered earlier. The connection side is the part people skip: a 4K stream needs a steady 25 Mbps or more, and Wi-Fi that drops to 10 Mbps in the evening will make the player drop to a lower quality or buffer. A wired Ethernet connection to the TV, or to the Chromecast with a USB Ethernet adapter, removes the Wi-Fi from the equation entirely and is the single best upgrade for 4K watching."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Setting",
+      "Where to find it",
+      "Best value for IPTV"
+     ],
+     [
+      "Resolution",
+      "Settings, Display and Sound",
+      "4K (3840 x 2160) on a 4K TV"
+     ],
+     [
+      "Frame rate matching",
+      "Settings, Display and Sound",
+      "On, if your TV offers it"
+     ],
+     [
+      "HDR",
+      "Settings, Display and Sound",
+      "Auto, so SDR channels stay normal"
+     ],
+     [
+      "Motion smoothing",
+      "Picture settings on the TV",
+      "Off for films and sport"
+     ],
+     [
+      "Audio output",
+      "Settings, Display and Sound",
+      "Auto or Passthrough"
+     ],
+     [
+      "Player decoding",
+      "In TiviMate or Smarters settings",
+      "Hardware decoding on"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Motion smoothing deserves a word of its own, because it ruins more films than any other setting. Sony calls it Motionflow, TCL calls it Motion Clarity, Hisense calls it MEMC, and all of them add extra frames to make movement look smoother. On sport it can help a little, but on films it makes everything look like a cheap soap opera, and on fast football it creates halos around the players. Turn it off for films, and try it off for sport too, because most people prefer the picture without it once they compare. The setting lives in the TV picture menu, not in Google TV, so you change it with the TV remote rather than the Google TV remote."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the common Google TV problems"
+   },
+   {
+    "type": "p",
+    "text": "Buffering is the most reported problem, and on Google TV it is a network problem far more often than an app problem. The test is simple: open YouTube on the same TV and play a 4K video. If YouTube buffers too, the Wi-Fi is the problem, and no player setting will fix it. Move the router closer, switch the TV to the 5 GHz network if it is close to the router, or use a wired connection. If YouTube plays fine and only IPTV buffers, the fix is in the player: in TiviMate, go to Settings, then Playback, and raise the buffer size, or switch the decoder from hardware to software and back again. In Smarters Pro, the same choice sits under Settings, then Player settings."
+   },
+   {
+    "type": "p",
+    "text": "An app that crashes on opening is usually fixed by clearing its cache. Go to Settings, then Apps, then See all apps, find TiviMate or Smarters Pro, and choose Clear cache. Do not choose Clear data unless you are ready to log in again, because Clear data wipes the login and the playlist. If the app still crashes after clearing the cache, uninstall it and install it again from the Play Store. That takes two minutes and fixes the corrupt files that a cache clear cannot reach. A TV that is slow in every app, not just IPTV, usually needs a restart: hold the power button on the remote and choose Restart, which clears the memory properly, unlike just switching the TV off."
+   },
+   {
+    "type": "p",
+    "text": "Sound with no picture, or picture with no sound, points at the audio format. Some channels use audio formats that a particular TV cannot decode, and the player then plays one and drops the other. In TiviMate, switching the decoder to software fixes most of these, because the software decoder handles more formats. In Smarters Pro, switching the player from the built-in player to the external VLC option, if installed, does the same. If the problem affects only one or two channels and everything else plays fine, it is the channel feed itself, and it is worth reporting to us so the source can be checked."
+   },
+   {
+    "type": "p",
+    "text": "A login that worked yesterday and fails today has a short list of causes. The subscription may have expired overnight, and the trial or the paid plan needs renewing. The password may have been changed, which happens when an account is reset. Or the server address may have changed, which we announce on WhatsApp. Check the expiry first by messaging us, because it is the most common cause and the quickest to fix. If the account is active and the details are right, delete the playlist in the app and add it again from scratch, because a playlist that was half-downloaded during a Wi-Fi drop can sit broken in a way that looks exactly like a wrong password."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months. A twelve-month plan for two devices is $159.99, for three devices $224.99, and for four devices $269.99. Basic costs $14.99 for one month, $24.99 for three, $39.99 for six and $59.99 for twelve, with two devices at $109.99, three at $159.99 and four at $199.99 for twelve months. Premium is the one to pick for Google TV, because it includes the 4K channels, the full sports list and the films in the best quality, while Basic is HD only and suits a second TV or a lighter user."
+   },
+   {
+    "type": "p",
+    "text": "Before paying anything, try it free for 24 hours. Message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial. and we send the login details for the trial. The trial is the full Premium service, not a cut-down version, so test the 4K channels on your TV, test the guide, and test it at the time you normally watch, because evening is when a weak connection shows up. If it works well in the trial, it works well after you pay, because the trial and the paid service run on the same servers."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on Google TV"
+   },
+   {
+    "type": "p",
+    "text": "Google TV is the easiest way to run Xtreme IPTV on a television, and the Chromecast with Google TV 4K is the best value box in the whole setup. Fifteen minutes, two apps to choose from, and a remote that anyone in the house can use. The built-in Google TV sets from Sony, TCL and Hisense are just as good, with the added bonus of no extra box and no extra remote. The old Chromecast still works through casting, but it is a stopgap, not a setup to live with. Whichever one you own, the steps are the same at the core: install the player, type the three login details carefully, and let the guide download before you judge anything. Get those right and the rest is just watching. That is the whole job for xtreme iptv on google tv: the right player, three careful details, and a connection that can hold the picture."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install Xtreme IPTV directly on Google TV?",
+    "a": "Yes. Google TV has the Play Store built in, so you install TiviMate or IPTV Smarters Pro like any other app, then log in with the Xtream Codes details. No sideloading, no USB stick and no computer are needed. Only the old Chromecast sticks without Google TV cannot install apps, and those need casting from a phone instead."
+   },
+   {
+    "q": "Which is better on Google TV: TiviMate or IPTV Smarters Pro?",
+    "a": "TiviMate has the faster guide, tidier channel groups and better handling of very long channel lists, and its premium version adds recording and multi-view. IPTV Smarters Pro is simpler, free, and lays out films and series better. Most people pick TiviMate for live TV and keep Smarters Pro for films. Both use the same login details, so you can try both and keep the one you like."
+   },
+   {
+    "q": "Why is my Google TV guide empty or one hour out?",
+    "a": "An empty guide usually means the EPG download has not finished or the EPG source is down that day, so run a manual EPG refresh in the app settings and wait ten minutes. A guide that is one hour out is a time zone problem: check Settings, then System, then Date and time on the TV, and make sure the time zone matches where you live. In TiviMate, the EPG time offset should normally sit at zero."
+   },
+   {
+    "q": "Can I watch Xtreme IPTV in 4K on Chromecast with Google TV?",
+    "a": "Yes, with the 4K model and a Premium subscription, which includes the 4K channels. The HD model tops out at 1080p. Set the resolution to 4K in the display settings, and make sure the connection holds at least 25 Mbps steadily. A wired Ethernet connection, through a USB adapter on the Chromecast, is the most reliable way to keep 4K smooth in the evening."
+   },
+   {
+    "q": "How do I cast Xtreme IPTV from my phone to an old Chromecast?",
+    "a": "Install IPTV Smarters Pro or GSE Smart IPTV on your phone, log in with your Xtream Codes details, start a channel, then tap the cast icon and choose the Chromecast. The phone and the Chromecast must be on the same Wi-Fi network. Start the channel before you cast, keep the phone on Wi-Fi rather than mobile data, and plug the phone in if you plan to watch for a long time."
+   }
+  ]
+ },
+ {
+  "slug": "xtreme-iptv-on-iphone-ipad",
+  "title": "Xtreme IPTV on iPhone and iPad: Setup, Best Apps and AirPlay",
+  "keyword": "xtreme iptv on iphone",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on iPhone (2026)",
+  "metaDescription": "Set up Xtreme IPTV on iPhone and iPad: the best iOS apps, Xtream Codes and M3U login, AirPlay to Apple TV, picture-in-picture and login fixes plus data tips.",
+  "image": "/blog-xtreme-guide-25.jpg",
+  "full": true,
+  "date": "2026-12-03",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To run xtreme iptv on iphone, install IPTV Smarters Pro or GSE Smart IPTV from the App Store, then log in with the Xtream Codes details we send on WhatsApp: server URL, username and password. The setup takes about ten minutes, no sideloading is needed, and you can test it free for 24 hours. The same login works on iPad, and you can send the picture to an Apple TV with AirPlay or watch in a floating window while you do other things.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "The iPhone is the device people already carry everywhere, which makes it the easiest place to start with Xtreme IPTV and also the one where the setup surprises people most. Apple does not allow the same players you find on a Firestick or an Android box, so the app names are different, the menus are different, and a guide written for Android will send you looking for apps that do not exist on iOS. The good news is that the iPhone setup is shorter than the TV setup. There is no sideloading, no developer mode, and no file to download from a website. Everything happens in the App Store, and the whole thing takes about ten minutes from a standing start."
+   },
+   {
+    "type": "p",
+    "text": "What you need is the same as on any other device: three login details. The server URL, the username and the password arrive on WhatsApp after you order or start the free trial. Keep the WhatsApp chat open while you set the app up, because copying the details from the chat into the app is far quicker than typing them, and one wrong character in the server address is the most common reason a first login fails. The iPhone keyboard is small and the server address is long, so use the copy and paste buttons wherever the app allows it. If the app does not allow pasting into a field, type it slowly and check it twice."
+   },
+   {
+    "type": "p",
+    "text": "This guide covers the two apps that work best on iOS, the two ways to log in, how to send the picture to a TV with AirPlay, how picture-in-picture works, what changes when you switch from Wi-Fi to mobile data, and the fixes for the login errors that show up most often. The iPad is covered alongside the iPhone throughout, because the apps and the steps are the same, and the bigger screen only changes how the guide looks, not how it works."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on iPhone: the apps that actually work"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the first app to try on iPhone. It is free in the App Store, it is made by the same company behind the Android version, and it lays out live channels, films and series in separate tabs that are easy to thumb through on a phone screen. Search for IPTV Smarters Pro in the App Store and check the developer name before you install it, because several copycat apps use almost the same name and icon. The real one has millions of downloads and a long review history. Once it is installed, it asks for no account of its own. You open it, choose the Xtream Codes login, and type the three details. That is the whole setup."
+   },
+   {
+    "type": "p",
+    "text": "GSE Smart IPTV is the second good option, and it suits people who want more control over the player itself. It costs a small one-time fee to remove adverts, though the free version works fine for watching. GSE supports both Xtream Codes and M3U playlists, it has a built-in player with more format options, and it lets you set parental controls per playlist, which matters on a phone a child also uses. Its interface is busier than Smarters Pro, with more menus and more settings, and that puts some people off. If you like to tinker with buffer sizes, audio tracks and subtitle settings, GSE is the better pick. If you want to open the app and watch, Smarters Pro is the better pick."
+   },
+   {
+    "type": "p",
+    "text": "Smarters Player Lite is the third name you will see, and it is worth knowing what it is. It is a lighter version of Smarters Pro from the same developer, with fewer features and a simpler layout. It works with the same login and it is fine on an older iPhone with little free storage. But it drops some of the extras, like the multi-screen view and some of the EPG options, so treat it as a backup rather than a first choice. There are other IPTV apps in the App Store, including some that look polished in their screenshots, but the three above are the ones with a long track record, regular updates, and real support when something breaks. An app that has not been updated in a year is a bad bet, because Apple changes iOS every autumn and an unmaintained player is the first thing to break."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "App",
+      "Price",
+      "Xtream Codes",
+      "M3U",
+      "Best for"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Free",
+      "Yes",
+      "Yes",
+      "Everyday watching"
+     ],
+     [
+      "GSE Smart IPTV",
+      "Free, paid upgrade",
+      "Yes",
+      "Yes",
+      "Tinkerers and controls"
+     ],
+     [
+      "Smarters Player Lite",
+      "Free",
+      "Yes",
+      "Yes",
+      "Older iPhones, low storage"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Once it loads, xtreme iptv on iphone behaves like any other video app, with a guide, a search box and favourites, and the learning curve is about five minutes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install IPTV Smarters Pro on iPhone and iPad"
+   },
+   {
+    "type": "p",
+    "text": "Open the App Store, tap Search at the bottom, and type IPTV Smarters Pro. Tap Get, confirm with Face ID or your passcode, and wait for the download. The app is around 100 MB, so it downloads in under a minute on Wi-Fi and in a couple of minutes on a good mobile connection. Open it and you will see a terms screen, then a choice of login types. Choose Login with Xtream Codes API. The other choices, Load Your Playlist or File and Load Your Playlist or File URL, are for M3U playlists, and they are covered later on this page for people who were sent an M3U link instead of Xtream Codes details."
+   },
+   {
+    "type": "p",
+    "text": "Type the playlist name first, something simple like Xtreme IPTV, then the server URL, the username and the password. The server URL needs the full address, including the http:// or https:// at the front and the port number at the end. If we sent you a URL that ends in :8080 or :25461, that number is part of the address and leaving it off will fail. Tap Add User and the app loads the channels. The first load takes one to three minutes on a full channel list, and the screen shows a progress bar while it works. Leave the app open and the phone awake until it finishes. Locking the phone mid-download can interrupt it, and the app then shows half a channel list until you refresh it."
+   },
+   {
+    "type": "p",
+    "text": "When the load finishes, the home screen shows four sections: Live TV, Movies, Series, and the EPG guide. Tap Live TV and the channel groups appear, usually by country first, then by category such as sport, news, films and documentaries. Tap a channel and it starts playing in the built-in player. On iPad the same screen shows more columns at once, the guide shows more hours side by side, and the whole thing feels closer to a TV. The login, the channels and the settings are identical, so anything you learn on the iPhone works on the iPad without relearning it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "GSE Smart IPTV on iOS: the setup for tinkerers"
+   },
+   {
+    "type": "p",
+    "text": "GSE Smart IPTV starts differently. After installing it from the App Store, open it and tap the menu icon in the top left, then Xtream Codes API. It asks for the same three details, plus a playlist name. GSE has a habit of asking for permission to access the local network, and you should allow it, because without that permission the app cannot find a Chromecast or an Apple TV on the same network for casting. It may also ask for permission to send notifications, which you can safely decline, because the app uses notifications only for its own news."
+   },
+   {
+    "type": "p",
+    "text": "Where GSE earns its place is in the player settings. Open Settings, then Player, and you will find choices for hardware and software decoding, buffer size, audio track selection and subtitle loading. Hardware decoding plays smoother and uses less battery, and it should be your first choice. If a channel plays with sound but a black picture, or a picture but no sound, switching to software decoding fixes it in most cases, because the software decoder handles more formats than the hardware one. The buffer size matters on a weak connection: a larger buffer means the app stores more of the stream before it starts playing, so a short Wi-Fi dip does not freeze the picture. The cost is a longer wait when you change channels, so raise it only if you actually see buffering."
+   },
+   {
+    "type": "p",
+    "text": "GSE also has a proper parental lock. Under Settings, then Parental Control, you can set a PIN and lock whole channel groups, which is useful on a phone or iPad that children use. The PIN is separate from the phone passcode, so set it to something you will remember and write it down. Forgetting the GSE PIN means reinstalling the app to clear it, and reinstalling means logging in again. Our [xtreme iptv parental controls setup](/blog/xtreme-iptv-parental-controls-setup) guide covers locks on every device, including the ones built into the TV apps, if you want the same protection across the whole house."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtream Codes vs M3U login on iPhone"
+   },
+   {
+    "type": "p",
+    "text": "There are two ways into the same subscription, and knowing which one you were sent saves a lot of confusion. Xtream Codes is a login with three fields: a server URL, a username and a password. It is the better way in, because it gives you the channel groups, the programme guide, the films and the series all in one go, and the app can update the list by itself. M3U is a single long web link that points to a playlist file. It gives you the channels, but the guide often arrives separately, the films and series may not load, and the app cannot refresh the list as neatly. If you were sent three details, use Xtream Codes. If you were sent one long link, use M3U."
+   },
+   {
+    "type": "p",
+    "text": "To log in with M3U in Smarters Pro, choose Load Your Playlist or File URL on the login screen, give the playlist a name, and paste the full M3U link into the URL field. In GSE, tap the menu, then Remote Playlists, then the plus button, and paste the link there. The link is very long and it contains your username and password inside it, so never share a screenshot of it and never paste it into a public place. Treat it like a password, because anyone with the link can watch on your account. If the M3U login loads the channels but the guide is empty, the EPG link is missing, and you need the separate EPG address from us. Our [xtreme iptv m3u playlist setup](/blog/xtreme-iptv-m3u-playlist-setup) guide explains the M3U and EPG pair in full, and how to check whether the link you were sent has expired."
+   },
+   {
+    "type": "p",
+    "text": "Some people ask whether they can switch from M3U to Xtream Codes later. Yes, and it takes two minutes. The subscription itself is the same, only the login method changes. Message us on WhatsApp and ask for the Xtream Codes details for your account, then add a new user in the app with those details and delete the old M3U playlist. There is no extra charge and no downtime. Xtream Codes is the better setup for almost everyone, so if you started with M3U because that was what arrived first, switching is worth the two minutes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "AirPlay to Apple TV: watch on the big screen"
+   },
+   {
+    "type": "p",
+    "text": "AirPlay is the iPhone answer to casting, and it works well when the phone and the Apple TV are on the same Wi-Fi network. Start a channel in Smarters Pro or GSE, tap the AirPlay icon in the player controls, and choose your Apple TV by name. The picture moves to the TV within a couple of seconds and the phone becomes the remote. You can lock the phone, and the stream keeps playing on the TV, because the Apple TV takes over the stream itself once AirPlay hands it over. That is the big difference from casting to an old Chromecast, where the phone has to stay involved. With AirPlay to an Apple TV, the phone is free."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Start a channel in Smarters Pro or GSE and wait until it is playing.",
+     "Tap the AirPlay icon in the player controls.",
+     "Choose your Apple TV by name from the list.",
+     "Wait a couple of seconds for the picture to move to the TV.",
+     "Use the phone as the remote, and lock it when you are done choosing."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If the AirPlay icon does not appear, the usual cause is the network. The iPhone and the Apple TV must be on the same Wi-Fi network name, not one on the 2.4 GHz band and the other on 5 GHz with a router that treats them as separate networks. Most home routers join the two bands under one name and AirPlay works fine, but some routers split them, and then the phone cannot see the TV. Put both on the same band and try again. The other cause is an Apple TV that is asleep: wake it with its remote first, then tap AirPlay. An Apple TV in deep sleep sometimes takes ten seconds to appear in the list, so wait before assuming it is broken."
+   },
+   {
+    "type": "p",
+    "text": "Screen mirroring is the fallback when an app does not show the AirPlay button. Open Control Centre on the iPhone, tap Screen Mirroring, and choose the Apple TV. The whole phone screen appears on the TV, including the app. Mirroring uses more battery and the picture is a little softer than direct AirPlay, because the phone is encoding its own screen and sending it over, rather than handing the stream to the TV. It also shows your notifications on the TV, so turn on Do Not Disturb before you mirror if you do not want messages popping up during a match. Our [xtreme iptv on apple tv](/blog/xtreme-iptv-on-apple-tv) guide covers the Apple TV itself, including installing a player directly on it so you do not need the phone at all."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture-in-picture, background play and multitasking"
+   },
+   {
+    "type": "p",
+    "text": "Picture-in-picture is the feature iPhone users ask about most, and it works in both apps, though not in exactly the same way. In Smarters Pro, start a channel, then swipe up to go to the home screen, and the video shrinks into a small floating window in the corner. You can drag it to any corner, pinch it bigger or smaller, and keep using other apps while the match plays. In GSE, the same gesture works, though you may need to enable it first under Settings, then Player, where the option is listed as background playback or picture-in-picture depending on the version."
+   },
+   {
+    "type": "p",
+    "text": "Background audio is the related trick. If you are listening to a news channel or a radio channel, you can lock the phone and the audio keeps playing, because the app hands the audio to iOS like a music app. Video channels stop when the phone locks unless picture-in-picture is running, which is an iOS rule rather than an app limit. On iPad, picture-in-picture is even more useful, because the floating window sits beside a browser or a notes app on a screen big enough for both. Split View works too: open the IPTV app on one side and Safari on the other, though the video window is small and this suits following a score while reading rather than serious watching."
+   },
+   {
+    "type": "p",
+    "text": "Battery life is the real limit on long sessions. An hour of video over Wi-Fi uses roughly 10 to 15 percent of a healthy iPhone battery, and more over mobile data, because the mobile radio works harder. A two-hour match on mobile data can take a third of the battery. Keep a charger nearby for long sessions, and turn the screen brightness down a notch, because the screen is the biggest battery drain of all. Low Power Mode does not hurt the stream, but it can dim the screen and slow background refresh, so it is fine to leave on while watching."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Mobile data vs Wi-Fi: what it costs and when it buffers"
+   },
+   {
+    "type": "p",
+    "text": "Watching on Wi-Fi is free in the sense that it does not touch your mobile plan, and it is also faster and steadier in most homes. Watching on mobile data works anywhere, and that is the point of a phone, but it has a price measured in gigabytes. A standard-definition channel uses about 1 GB per hour, an HD channel about 2 to 3 GB per hour, and a 4K channel, which the iPhone can play on its own screen though the benefit is small, about 7 GB per hour. A two-hour film in HD on mobile data is 4 to 6 GB, which is a big slice of a 20 GB monthly plan. Check the quality setting in the app before a long session on data, and drop it to SD if the plan is tight."
+   },
+   {
+    "type": "p",
+    "text": "Both apps let you set the quality per stream, usually under the player settings or by tapping the quality button while a channel plays. On a phone screen, the difference between SD and HD is visible but not dramatic, because the screen is small. On an iPad, HD is worth it. The smart move is to set the app to ask or to use the automatic setting, and let it drop the quality when the connection weakens, rather than freezing. If the picture freezes on mobile data, the first check is the signal: one bar of 4G will not hold an HD stream, and the app will buffer no matter what you change in the settings. Move near a window, or switch to Wi-Fi, or drop to SD."
+   },
+   {
+    "type": "p",
+    "text": "Data roaming is the expensive trap. Watching IPTV on a foreign mobile network can cost a lot, and the roaming charges arrive weeks later. Before you travel, check your plan's roaming allowance, and download nothing over roaming unless you know the price. In the European Union, roaming is usually included in the plan up to a fair-use limit, but outside the EU it can be charged per megabyte. Wi-Fi in a hotel is the safer choice abroad, and a VPN can help if the hotel network blocks streaming, though that is a separate setup covered in our VPN guide."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing iPhone login errors and playback problems"
+   },
+   {
+    "type": "p",
+    "text": "The most common error on iOS is the login failing with a message about invalid details or a failed connection. The fix list is short and worth working through in order. First, check the server URL for a missing http://, a missing port number, or a space at the end that the paste added. Second, check the username and password for capital letters: iOS autocorrect can capitalise the first letter of a password field, and the keyboard can add a full stop after a double space. Third, check the Wi-Fi: open Safari and load a web page, and if that fails, the app never had a chance. Fourth, check whether the account is active, by messaging us on WhatsApp, because a trial that expired overnight fails with exactly the same message as a wrong password."
+   },
+   {
+    "type": "p",
+    "text": "A channel that loads and then freezes after a few seconds is usually a decoder or a network problem. In Smarters Pro, go to Settings, then Player settings, and switch the decoder from hardware to software, then try the channel again. In GSE, the same switch is under Settings, then Player. If every channel freezes and YouTube also buffers on the same Wi-Fi, the network is the problem, and the app settings will not fix it. Restart the router, or move closer to it, or switch the phone to the 5 GHz network. If only one channel freezes and the rest play fine, the channel feed itself is down, and it is worth reporting so the source can be checked."
+   },
+   {
+    "type": "p",
+    "text": "An app that crashes when it opens is usually fixed by deleting it and installing it again from the App Store. That takes two minutes and clears corrupt files that a simple restart cannot reach. You will need to log in again afterwards, so keep the three details handy. An app that shows channels but no programme guide needs an EPG refresh: in Smarters Pro, go to Settings, then EPG, and tap refresh, or delete the user and add it again, which forces a full reload. A guide that is one hour out is a time zone problem, and the fix is in the phone settings under General, then Date and Time, where automatic time zone should be on."
+   },
+   {
+    "type": "p",
+    "text": "Storage warnings appear on iPhones with little free space, because the apps cache the guide and the channel logos. If the phone has less than 1 GB free, the guide may not download fully and the app will feel slow. Free space by deleting unused apps or old videos, or by clearing the cache inside the IPTV app if it offers the option. iOS also offloads unused apps by itself, which can remove Smarters Pro while you are not looking, so check that the app is still installed after a long break before assuming the login broke."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial on iPhone and iPad"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months. A twelve-month plan for two devices is $159.99, for three devices $224.99, and for four devices $269.99. Basic costs $14.99 for one month, $24.99 for three, $39.99 for six and $59.99 for twelve, with two devices at $109.99, three at $159.99 and four at $199.99 for twelve months. One subscription covers the phone and the tablet together if they count as one device or two depending on the plan, and the multi-device plans are the way to cover the whole household: phone, tablet, TV and a second TV, all on one subscription."
+   },
+   {
+    "type": "p",
+    "text": "Before paying anything, try it free for 24 hours. Message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial. and we send the login details for the trial. The trial is the full Premium service, so test the channels you actually watch, test AirPlay to the TV, and test it on mobile data as well as Wi-Fi, because that is where a weak setup shows up. If it works well in the trial, it works well after you pay, because the trial and the paid service run on the same servers."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on iPhone and iPad"
+   },
+   {
+    "type": "p",
+    "text": "The iPhone is the quickest way to try Xtreme IPTV, and the iPad is the best portable screen for it. Ten minutes in the App Store, three login details, and you are watching. Smarters Pro is the app to start with, GSE is the app to move to if you want more control, and AirPlay closes the gap to the TV without any extra hardware. The same login that powers xtreme iptv on iphone also powers the iPad and the Apple TV, so the setup you do once works everywhere. The limits are the ones that come with a phone: battery life on long sessions, data use on a mobile plan, and a small screen for a long film. None of those are deal-breakers, and all of them have a fix on this page. For the living room, the TV setup is still better. For everywhere else, the phone in your pocket is already the remote, the screen and the player in one."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I watch Xtreme IPTV on iPhone without jailbreaking?",
+    "a": "Yes. IPTV Smarters Pro, GSE Smart IPTV and Smarters Player Lite are all in the App Store, and none of them need a jailbreak, sideloading or a computer. You install the app, log in with the Xtream Codes details, and watch. Jailbreaking is not needed and would only put the phone at risk, so do not do it for IPTV."
+   },
+   {
+    "q": "Why does my Xtreme IPTV login fail on iPhone?",
+    "a": "The usual causes are a server URL missing its http:// or port number, a capital letter added by autocorrect in the password, or a space pasted at the end of a field. Check the URL first, then turn off autocorrect and retype the password slowly. If it still fails, check that the account is active, because an expired trial fails with the same message as a wrong password."
+   },
+   {
+    "q": "Can I AirPlay Xtreme IPTV from iPhone to Apple TV?",
+    "a": "Yes. Start a channel in Smarters Pro or GSE, tap the AirPlay icon in the player, and choose your Apple TV. The phone and the Apple TV must be on the same Wi-Fi network. Once AirPlay starts, the Apple TV takes over the stream and you can lock the phone. If the icon does not appear, wake the Apple TV first and make sure both devices are on the same Wi-Fi band."
+   },
+   {
+    "q": "Does Xtreme IPTV work on iPad as well as iPhone?",
+    "a": "Yes, with the same apps and the same login details. The iPad shows more channels and more guide hours at once, and picture-in-picture is more useful on the bigger screen. Some people install the app on both devices, and the subscription covers them according to the plan: one device on the basic plans, more on the multi-device plans."
+   },
+   {
+    "q": "How much mobile data does Xtreme IPTV use on iPhone?",
+    "a": "Roughly 1 GB per hour in standard definition, 2 to 3 GB per hour in HD, and about 7 GB per hour in 4K. A two-hour HD film on mobile data is 4 to 6 GB. Drop the quality to SD in the player settings if your plan is tight, and use Wi-Fi for long sessions. Roaming abroad can be charged per megabyte outside the EU, so use hotel Wi-Fi when travelling."
+   }
+  ]
+ },
+ {
+  "slug": "xtreme-iptv-on-mac",
+  "title": "Xtreme IPTV on Mac: Setup with IPTV Smarters, VLC and Web Player",
+  "keyword": "xtreme iptv on mac",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV on Mac (2026)",
+  "metaDescription": "Set up Xtreme IPTV on Mac: install IPTV Smarters Pro, play the M3U in VLC, use the web player in Safari, fix the EPG and record shows and send it to your TV.",
+  "image": "/blog-xtreme-guide-26.jpg",
+  "full": true,
+  "date": "2026-12-03",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "To run xtreme iptv on mac, install IPTV Smarters Pro for Mac from the developer site, log in with the Xtream Codes details we send on WhatsApp, and you are watching in about ten minutes. VLC with the M3U link and the web player in Safari or Chrome are the other two ways in, and all three use the same subscription. The Mac is a strong IPTV machine, because its screen is sharp, its Wi-Fi is fast, and recording to the local drive is simple.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "The Mac sits in an odd spot for IPTV. It is the computer people already own, it has the best screen in the house after the TV, and it is the easiest machine to record on, because it has a big hard drive sitting right there. But the App Store on the Mac does not carry the same players as the App Store on the iPhone, and the guides written for Windows do not match the Mac menus. That leaves people searching for a Mac setup that actually works, and finding half-finished answers. The truth is simpler than the search results suggest: there are three ways to watch on a Mac, all of them work, and the best one depends on whether you want a proper app, a quick player, or nothing installed at all."
+   },
+   {
+    "type": "p",
+    "text": "The three ways are IPTV Smarters Pro for Mac, which is a real app with channels, films, series and a guide; VLC with the M3U playlist, which is the fastest way to a single channel and the most reliable player ever made; and the web player, which runs in Safari or Chrome with no install and suits a borrowed machine or a quick check. All three use the same subscription and the same login details, which arrive on WhatsApp after you order or start the free trial: a server URL, a username and a password, plus an M3U link for VLC. Keep those details open in a note or in the WhatsApp chat while you set up, because copying them is far quicker than typing them, and one wrong character in the server address is the most common reason a first login fails."
+   },
+   {
+    "type": "p",
+    "text": "This guide covers each of the three setups in turn, then the programme guide, recording to the Mac drive, sending the picture to the TV, and the fixes for the problems that show up most often on macOS. The steps work on both Intel Macs and Apple silicon Macs, and the differences between the two are called out where they matter. The MacBook Air, the MacBook Pro, the iMac and the Mac mini all run these players the same way, so the guide fits whichever Mac you have on the desk."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV on Mac: which of the three ways to pick"
+   },
+   {
+    "type": "p",
+    "text": "Pick IPTV Smarters Pro if you want the full experience: the channel list grouped by country, the films and series in their own sections, the programme guide, catch-up, and a player that remembers where you stopped a film. It is the closest thing to a TV app on a computer, and it is the best choice for regular watching. Pick VLC if you want to watch one channel right now, or if you already use VLC for everything else and do not want another app. VLC has no guide, no films section and no pretty layout, but it plays any channel you give it, and it almost never crashes. Pick the web player if you are on a Mac that is not yours, if you cannot install software on it, or if you just want to check that the service works before you set up the app. It needs nothing but a browser."
+   },
+   {
+    "type": "p",
+    "text": "Most people end up with two of the three: Smarters Pro for daily watching and VLC as the backup for the odd channel that will not play in Smarters. That is a sensible setup, because the two players use different decoding engines, and a channel that stutters in one often plays cleanly in the other. The web player is the spare for travel, when the Mac you are using belongs to a hotel or an office and you cannot install anything. Whichever you choose, xtreme iptv on mac uses the same three login details, so switching between the three ways takes seconds. All three are free to use with the subscription, and none of them needs a separate payment to the app developer, except for the optional extras in VLC, which has none, and Smarters Pro, which is free on Mac."
+   },
+   {
+    "type": "p",
+    "text": "One warning before you start: do not download players from random websites. The Mac has no shortage of IPTV apps advertised in search results, and many of them are copycats, out-of-date versions, or installers bundled with things you do not want. Download Smarters Pro only from the developer's own site, VLC only from videolan.org, and use the web player link we send you rather than one found in a forum. A player downloaded from the wrong place can steal the login details you type into it, and those details are your subscription."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Way in",
+      "Install",
+      "Guide",
+      "Recording",
+      "Best for"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Download .dmg",
+      "Yes",
+      "Yes",
+      "Daily watching"
+     ],
+     [
+      "VLC with M3U",
+      "Download from videolan.org",
+      "No",
+      "Yes, manual",
+      "Single channels and testing"
+     ],
+     [
+      "Web player",
+      "None, browser only",
+      "Yes",
+      "No",
+      "Borrowed Macs and quick checks"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Install IPTV Smarters Pro for Mac"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro for Mac is not in the Mac App Store, so you download it from the developer's website. Open Safari, go to the IPTV Smarters site, and find the macOS download. The file is a .dmg disk image, around 80 MB. Open it when it finishes downloading, and drag the Smarters Pro icon into the Applications folder, the way you install any Mac app from a disk image. Eject the disk image afterwards, and open the app from Applications or from Launchpad. The first time it opens, macOS shows a warning that the app was downloaded from the internet, because it did not come from the App Store. Click Open, and the warning never appears again."
+   },
+   {
+    "type": "p",
+    "text": "On an Apple silicon Mac, the M1, M2, M3 or M4 chip, the app runs through Rosetta or natively depending on the version you downloaded, and either way it plays smoothly. You do not need to do anything special, and the performance is the same on both chip types for watching video. On an older Intel Mac, the app runs natively and uses a little more processor, but a MacBook from 2018 onward handles it without trouble. If the Mac is very old, running macOS 10.13 or earlier, the current Smarters version may refuse to install, and the web player or VLC is the better choice on that machine."
+   },
+   {
+    "type": "p",
+    "text": "Once the app opens, the login screen offers the same choices as the phone version. Choose Login with Xtream Codes API, type a playlist name such as Xtreme IPTV, then the server URL, the username and the password. The server URL needs the full address, including the http:// or https:// at the front and the port number at the end. The Mac makes this easy, because you can copy the details from WhatsApp on the same machine and paste them straight into the fields. Click Add User, and the app downloads the channels, the films, the series and the guide, which takes one to three minutes on a full list. Leave the app in the foreground until it finishes, because macOS can pause background downloads when the laptop is on battery."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Download Smarters Pro from the developer site and drag it to Applications.",
+     "Open it, click Open on the first-run warning, and choose Xtream Codes login.",
+     "Paste the server URL, username and password from WhatsApp.",
+     "Give the playlist a name and click Add User.",
+     "Wait for the channels, films and guide to download, then open Live TV."
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Smarters Pro layout on Mac: channels, films and the guide"
+   },
+   {
+    "type": "p",
+    "text": "The Mac layout is wider than the phone version, and it uses the space well. The left sidebar holds the sections: Live TV, Movies, Series, and the EPG guide, plus a search box at the top that searches across all of them. The main area shows the channel groups or the film posters, depending on the section. Double-click a channel to play it, and the player opens in the same window, with the channel list still visible down the side, so changing channel is a single click rather than a trip back through menus. That sidebar is the feature that makes the Mac version faster to use than the phone version, and it is worth learning: click a group in the sidebar, scan the channels, double-click the one you want."
+   },
+   {
+    "type": "p",
+    "text": "The search box is the fastest way to find anything. Type the first few letters of a channel name and the list filters as you type, which beats scrolling through thousands of channels. The same box searches films and series too, so typing a film title shows whether it is in the library before you browse for it. The favourites feature is worth using on the Mac: right-click a channel and choose Add to Favourites, and it appears under the Favourites group at the top of the sidebar. Put the five or ten channels you watch every day there, and the long list stops mattering."
+   },
+   {
+    "type": "p",
+    "text": "The settings worth changing are under the gear icon. Set the player to the built-in player, turn on hardware decoding, and set the EPG time offset to your local time. Hardware decoding matters more on a MacBook on battery, because it uses the graphics chip and sips power, while software decoding uses the processor and drains the battery faster. The EPG time offset should normally sit at zero once the Mac clock is right, and the Mac clock is almost always right, because macOS syncs it automatically. If the guide is an hour out, check the time zone in System Settings, then General, then Date and Time, before touching the offset."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "VLC on Mac: the M3U playlist setup"
+   },
+   {
+    "type": "p",
+    "text": "VLC is the player that has been on every computer for twenty years, and it is still the most reliable way to play a single IPTV channel. Download it from videolan.org if it is not already installed, open it, and go to Media, then Open Network Stream. Paste the M3U link we sent you into the URL field and click Play. VLC downloads the playlist and starts playing the first channel in the list. That is the whole setup, and it takes about a minute. The channel list appears under View, then Playlist, and you can click any channel in the list to switch to it."
+   },
+   {
+    "type": "p",
+    "text": "The M3U link is long, and it contains your username and password inside it, so treat it like a password. Never share a screenshot of it, never paste it into a public forum, and never email it to an address you do not control. Anyone with the link can watch on your account. If the link stops working, it may have expired or been reset, and we can send a fresh one on WhatsApp. The link also has a use-by date in some cases, so if it worked last month and fails today, ask for a new one before assuming the subscription is gone. Our [xtreme iptv m3u playlist setup](/blog/xtreme-iptv-m3u-playlist-setup) guide explains the M3U and EPG pair in full, and how to check whether a link has expired."
+   },
+   {
+    "type": "p",
+    "text": "VLC has no programme guide built in, and that is its main weakness for IPTV. You get the channels and nothing else: no titles, no descriptions, no films section, no series section. There are ways to add a guide by loading a separate EPG file, but they are fiddly and most people do not bother, because the guide is the reason to use Smarters Pro instead. What VLC does give you is rock-solid playback, keyboard shortcuts that work everywhere, and the ability to play almost any format. The spacebar pauses, the arrow keys skip forward and back, F goes full screen, and M mutes. On a MacBook, those shortcuts make VLC the fastest player to drive from the keyboard, and that matters when you are working and watching at the same time."
+   },
+   {
+    "type": "p",
+    "text": "VLC is also the best player for a channel that will not play elsewhere. If Smarters Pro shows a black screen on a channel and VLC plays it, the problem is the decoder in Smarters, not the channel. If VLC also fails on it, the channel feed itself is down. That test saves a lot of guessing, and it is the first thing to try when a single channel misbehaves. VLC can also record a channel with one click, under Playback, then Record, which is covered in the recording section below."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The web player in Safari and Chrome"
+   },
+   {
+    "type": "p",
+    "text": "The web player is the setup with nothing to install. Open Safari or Chrome, go to the web player address we send you, and log in with the same username and password. The channels load in the browser, the guide shows beside them, and the video plays in the browser window. It works on any Mac with a modern browser, including a Mac you do not own and cannot install software on. It is also the quickest way to check whether the service is working when the app misbehaves: if the web player plays and the app does not, the app is the problem, and reinstalling it usually fixes it."
+   },
+   {
+    "type": "p",
+    "text": "Safari and Chrome both play the web player well, but they differ in small ways. Safari is lighter on battery and integrates with the Mac better, including picture-in-picture from the address bar, which lets the video float over other windows. Chrome uses more memory and more battery, but it handles more stream formats without help, and its picture-in-picture works the same way. Firefox also works, though some versions need a manual step to allow the player. If one browser shows a black screen while another plays the same channel, the browser is the problem, not the subscription, and switching browsers is the fix. Keep the browser updated, because an old browser is the most common cause of a web player that worked last month and fails today."
+   },
+   {
+    "type": "p",
+    "text": "The web player has one habit that catches people out: it stops playing when the Mac sleeps, and it can also stop when the browser tab is hidden for a long time, because the browser throttles background tabs to save power. Keep the tab visible, or use picture-in-picture, which keeps the video playing in its own window even when the tab is in the background. If you watch for hours, the app version is better than the browser, because it does not get throttled. The web player is for quick sessions and for machines you do not own, not for a whole evening of sport."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The EPG guide on Mac: setup and time zones"
+   },
+   {
+    "type": "p",
+    "text": "The programme guide arrives automatically in Smarters Pro once you log in with Xtream Codes, and it fills in over the first few minutes. If it is empty after ten minutes, open the settings and look for the EPG refresh option, then run it by hand. A guide that stays empty after a manual refresh usually means the EPG source on the server is down that day, not that your setup is wrong, and it normally comes back on its own. The guide in VLC does not exist unless you load a separate EPG file, and the web player shows the same guide as Smarters Pro, because it reads the same source."
+   },
+   {
+    "type": "p",
+    "text": "The time zone is the setting that trips people up, though the Mac makes it easy. Open System Settings, then General, then Date and Time, and make sure Set time zone automatically is on. The Mac then sets the zone from the network location, and the guide lines up. If you travel with a MacBook, the time zone changes with you, and the guide shifts too, which is correct behaviour, though it can look wrong for a day if the Mac has not picked up the new zone yet. Restarting the app after a time zone change forces it to reload the guide with the new times. In Smarters Pro, the EPG time offset should normally sit at zero, and touching it is only needed if the Mac clock is deliberately set to another zone."
+   },
+   {
+    "type": "p",
+    "text": "The guide is also where catch-up lives. Channels that support catch-up show past programmes with a play icon, and clicking one starts the programme from its beginning rather than from the live point. Not every channel offers it, and the ones that do usually keep a few days of programmes. Catch-up is a server feature, not an app feature, so it works the same in Smarters Pro and in the web player, and it does not work at all in VLC. If you record a lot, catch-up can replace recording for the channels that offer it, because it needs no storage and no setup."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Recording Xtreme IPTV to Mac storage"
+   },
+   {
+    "type": "p",
+    "text": "Recording is where the Mac beats every other device, because the storage is already there and it is big. A MacBook Air with 256 GB of storage can hold dozens of hours of recorded TV, and an iMac or a Mac mini with a 1 TB drive can hold hundreds. In Smarters Pro, recording is built in: while a channel is playing, click the record button in the player controls, and the app saves the stream to a file on the drive. The file lands in the folder set under Settings, then Recording, and the default is usually a folder inside the user library or the Movies folder. Change it to a folder you can find, such as a folder on the Desktop called Recordings, because the default folder is buried deep and hard to reach."
+   },
+   {
+    "type": "p",
+    "text": "The size of a recording depends on the channel quality. An hour in standard definition is about 1 GB, an hour in HD is 2 to 3 GB, and an hour in 4K is about 7 GB. A full football match in HD is around 5 GB, and a film in HD is 4 to 6 GB. Those numbers matter when the drive is nearly full, because a recording that runs out of space stops mid-programme and the file is often unplayable. Keep at least 20 GB free on the drive before a long recording, and delete old recordings once you have watched them. The recordings are standard video files, so they play in QuickTime or VLC, and they can be copied to an external drive or a USB stick to free space."
+   },
+   {
+    "type": "p",
+    "text": "VLC records with one click too, under Playback, then Record, and the file lands in the Movies folder by default. The recording starts when you click and stops when you click again, and the file is saved as an MP4 or a TS file depending on the stream. VLC does not schedule recordings, so it only records while you are there to click. Smarters Pro does not schedule them either on the Mac version, which is the one gap in the setup: if you want to record a programme that airs while you are out, the TV apps with a proper recorder are better. Our [xtreme iptv recording setup](/blog/xtreme-iptv-recording-setup) guide covers scheduled recording on the devices that support it, and the storage maths for each one."
+   },
+   {
+    "type": "p",
+    "text": "One rule about recording is worth stating plainly: record for yourself, to watch later, and do not share the files. The subscription covers your household, and sharing recordings outside it breaks the terms. The files are also large, and sending them around is a slow way to do something the catch-up feature already does better for the channels that offer it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "AirPlay and mirroring: get the Mac picture onto the TV"
+   },
+   {
+    "type": "p",
+    "text": "The Mac can send its picture to an Apple TV in two ways, and the right one depends on what you are doing. AirPlay from inside Smarters Pro or VLC sends just the video to the Apple TV, and the Mac screen stays free for other work. In VLC, the AirPlay option sits under the Audio menu, then Audio Device, and the Apple TV appears there when it is on the same Wi-Fi network. In Smarters Pro, the AirPlay button is in the player controls. Once the video is on the TV, the Mac is just the remote, and you can keep working while the match plays in the living room."
+   },
+   {
+    "type": "p",
+    "text": "Screen mirroring sends the whole Mac screen to the TV, and it is the fallback when an app has no AirPlay button. Click the Control Centre icon in the menu bar, then Screen Mirroring, and choose the Apple TV. Everything on the Mac screen appears on the TV, including notifications, so turn on Do Not Disturb before you mirror if you do not want messages popping up during a film. Mirroring is also a little softer than direct AirPlay, because the Mac is encoding its own screen and sending it over, rather than handing the stream to the TV. For a long film, direct AirPlay from the player is the better picture. For a quick look, mirroring is fine."
+   },
+   {
+    "type": "p",
+    "text": "A wired option exists too, and it is the most reliable of all. A USB-C to HDMI adapter, or a Thunderbolt dock with an HDMI port, connects the Mac straight to the TV with a cable, and the TV becomes a second display. Set the TV as a mirrored display in System Settings, then Displays, and the Mac screen appears on the TV at full quality with no Wi-Fi involved. This is the setup to use for a big match, because it cannot buffer, it cannot drop, and it does not depend on the network at all. The only cost is the adapter, which is a one-time buy, and the cable. Our [xtreme iptv on windows pc](/blog/xtreme-iptv-on-windows-pc) guide covers the same trick on Windows, including the display settings that make a TV behave as a second monitor."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the common Mac problems"
+   },
+   {
+    "type": "p",
+    "text": "A login that fails on the Mac has the same short list of causes as anywhere else. First, check the server URL for a missing http://, a missing port number, or a space at the end that the paste added. Second, check the username and password for capital letters. Third, check the network by opening a web page in Safari, because if that fails, the app never had a chance. Fourth, check whether the account is active, because an expired trial fails with exactly the same message as a wrong password. The Mac advantage is that you can copy and paste the details straight from WhatsApp, which removes the typing errors that cause most first-time failures on a TV remote."
+   },
+   {
+    "type": "p",
+    "text": "A channel that buffers on the Mac is a network problem in most cases, and the test is simple: open YouTube in the browser and play a 4K video. If YouTube buffers too, the Wi-Fi is the problem. Move closer to the router, switch to the 5 GHz network, or plug the Mac into Ethernet with a USB-C adapter. If YouTube plays fine and only IPTV buffers, the fix is in the player: in Smarters Pro, switch the decoder from hardware to software and back again, or raise the buffer size in the settings. In VLC, go to Preferences, then Input and Codecs, and raise the network caching value from 1000 ms to 3000 ms, which gives the player more room to ride out a Wi-Fi dip."
+   },
+   {
+    "type": "p",
+    "text": "An app that will not open, or that crashes on launch, is usually fixed by deleting it and installing it again. Drag Smarters Pro to the Bin from Applications, empty the Bin, and download a fresh copy from the developer site. You will need to log in again afterwards, so keep the three details handy. A Mac that is slow in every app, not just IPTV, usually needs a restart, and a MacBook that has not been restarted in weeks can surprise you with how much faster it feels after one. Also check the storage: a Mac with less than 10 GB free slows down across the board, and the IPTV apps feel it first, because they cache the guide and the logos."
+   },
+   {
+    "type": "p",
+    "text": "Sound with no picture, or picture with no sound, points at the audio format. Some channels use audio formats that the built-in player cannot decode, and the player then plays one and drops the other. In Smarters Pro, switching the decoder to software fixes most of these. In VLC, the same channel usually plays fine, because VLC handles more formats than any other player. If the problem affects only one or two channels and everything else plays, it is the channel feed itself, and it is worth reporting so the source can be checked. If the sound comes through the wrong speakers, check the Sound settings in System Settings, or the speaker icon in the menu bar, because the Mac sometimes sends audio to a Bluetooth headphone that is still connected from earlier."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and the free trial on Mac"
+   },
+   {
+    "type": "p",
+    "text": "Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months. A twelve-month plan for two devices is $159.99, for three devices $224.99, and for four devices $269.99. Basic costs $14.99 for one month, $24.99 for three, $39.99 for six and $59.99 for twelve, with two devices at $109.99, three at $159.99 and four at $199.99 for twelve months. The Mac counts as one device, so a single-device plan covers the Mac alone, and a two-device plan covers the Mac plus the TV, or the Mac plus a phone. Premium is the one to pick for the Mac, because it includes the 4K channels and the full sports list, while Basic is HD only."
+   },
+   {
+    "type": "p",
+    "text": "Before paying anything, try it free for 24 hours. Message us on WhatsApp at +212 604 034 330 with the words hello xtreme-iptv-guide.com, I want to start my 24-hour free trial. and we send the login details for the trial. The trial is the full Premium service, so test the channels you actually watch, test the recording, and test the web player as well as the app, because they behave differently on some networks. If it works well in the trial, it works well after you pay, because the trial and the paid service run on the same servers."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The verdict on Mac"
+   },
+   {
+    "type": "p",
+    "text": "The Mac is a strong IPTV machine, and Smarters Pro is the app that makes it feel like one. Ten minutes to install, three details to paste in, and the whole channel list, the films, the series and the guide are sitting in a window beside your work. VLC is the backup that plays anything and never lets you down, and the web player is the spare for a machine that is not yours. The recording is the feature that sets the Mac apart from the phone and the tablet, because the storage is there and it is yours, and a match recorded on the Mac is a match you can watch whenever you like. For the desk, for the kitchen, for the train, the Mac earns its place. That is the short version of xtreme iptv on mac: one login, three ways in, and a recording button the phone cannot match. For the living room, send it to the TV with AirPlay or a cable, and the Mac becomes the best box you already own."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is there an IPTV Smarters Pro app for Mac?",
+    "a": "Yes. IPTV Smarters Pro for Mac is downloaded from the developer website as a .dmg file, because it is not in the Mac App Store. Drag it to Applications, open it, and log in with the Xtream Codes details. It works on both Intel Macs and Apple silicon Macs, and the setup takes about ten minutes."
+   },
+   {
+    "q": "Can I watch Xtreme IPTV on Mac with VLC?",
+    "a": "Yes. Open VLC, go to Media, then Open Network Stream, paste the M3U link we send you, and click Play. VLC starts with the first channel in the list, and the full list is under View, then Playlist. VLC has no programme guide, so it suits single-channel watching and testing, while Smarters Pro is better for daily use with a guide, films and series."
+   },
+   {
+    "q": "Can I watch Xtreme IPTV on Mac without installing anything?",
+    "a": "Yes, with the web player. Open Safari or Chrome, go to the web player address we send you, and log in with the same username and password. It works on any Mac, including one you do not own. Keep the tab visible or use picture-in-picture, because browsers throttle hidden tabs and the stream can stop."
+   },
+   {
+    "q": "Can I record Xtreme IPTV on a Mac?",
+    "a": "Yes, and the Mac is the best device for it. In Smarters Pro, click the record button while a channel plays, and the file saves to the folder set in the recording settings. In VLC, use Playback, then Record. An hour of HD is 2 to 3 GB, so keep at least 20 GB free before a long recording. The Mac version of Smarters Pro does not schedule recordings, so it records only while you are there."
+   },
+   {
+    "q": "How do I put Xtreme IPTV from my Mac onto the TV?",
+    "a": "Use AirPlay from inside the player to send just the video to an Apple TV, use Screen Mirroring from Control Centre to send the whole Mac screen, or plug the Mac into the TV with a USB-C to HDMI adapter for the most reliable picture. AirPlay and mirroring need the Mac and the Apple TV on the same Wi-Fi network. The wired HDMI option cannot buffer and is the best choice for a big match."
+   }
+  ]
  }
 ]
