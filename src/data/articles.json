@@ -5944,5 +5944,580 @@
     "text": "Work through that list from the top and stop at the step that fixes it. Most buffering is gone by step four, and almost all of it is gone by step eight. The steps are in order of cost and effort for a reason: the free checks come first, and the ones that need new hardware or a call to your provider come last. Keep your notes from the speed tests and the channel tests, because if the problem ever comes back, those notes tell you in a minute whether anything has changed. A stream that played cleanly last week and freezes this week has a cause, and the cause is almost always one of the ten steps above."
    }
   ]
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "Xtreme IPTV on Formuler Z11: the short version",
+    "type": "h"
+   },
+   {
+    "text": "Getting xtreme iptv on formuler z11 running takes about ten minutes, and most of that is waiting for the first channel list to download. The box ships with MyTVOnline 3 already installed, so there is nothing to download from a store and nothing to sideload. You open the app, add your provider's login details once, and the box does the rest: channels appear in groups, the programme guide fills in, and catch-up shows up on the channels that support it. If you have used an IPTV app on a Firestick or an Android box before, the Formuler feels familiar, only faster and tidier, because the software and the remote were made for each other.",
+    "type": "p"
+   },
+   {
+    "text": "There are two ways in. The first is the Xtream Codes API login, which most providers send as three lines: a server URL, a username and a password. The second is a portal login, where the provider activates your box by its MAC address and hands you a portal address to type in. Both routes land in the same app and show the same channels. The Xtream Codes route gives you more control, since you can edit the details yourself, while the portal route is simpler to type in because it is one address and no password. Pick whichever your provider sent you. If they sent both, start with Xtream Codes.",
+    "type": "p"
+   },
+   {
+    "text": "One thing to settle before you start: have the login details on your phone or on a piece of paper next to you. The server URL is long, the username and password are case-sensitive, and typing them with the on-screen keyboard on a TV remote is slow and error-prone. A cheap USB keyboard plugged into the back of the box turns a five-minute typing job into thirty seconds, and it is the single best accessory you can buy for a Formuler. Ethernet helps too. Wi-Fi works, but a cable gives you the steadiest picture, and on a box that sits next to the router there is no reason not to use one.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Which Formuler Z11 should you buy?",
+    "type": "h"
+   },
+   {
+    "text": "Formuler sells the Z11 in three versions, and the differences are real but easy to overthink. All three run the same Android 11 software and the same MyTVOnline 3 app, so the channels, the guide and the picture look identical on each one. What changes is speed, storage and the network connection. If you only watch a few dozen channels and you keep the box near the router, the cheapest Z11 does the job. If you scroll through a guide with thousands of channels, record programmes, or you want the box to stay fast for years, the Pro Max earns its price.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Z11 vs Z11 Pro vs Z11 Pro Max",
+    "type": "h"
+   },
+   {
+    "rows": [
+     [
+      "Model",
+      "Chip",
+      "RAM / Storage",
+      "Network",
+      "Best for"
+     ],
+     [
+      "Formuler Z11",
+      "Amlogic S905X4",
+      "2 GB / 16 GB",
+      "Fast Ethernet, Wi-Fi 5",
+      "One TV, a modest channel list"
+     ],
+     [
+      "Formuler Z11 Pro",
+      "Amlogic S905X4",
+      "4 GB / 32 GB",
+      "Gigabit Ethernet, Wi-Fi 5",
+      "Big channel lists, smooth scrolling"
+     ],
+     [
+      "Formuler Z11 Pro Max",
+      "Amlogic S905X4",
+      "4 GB / 32 GB",
+      "Gigabit Ethernet, Wi-Fi 6",
+      "The fastest menus, future-proofing"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "The chip is the same Amlogic S905X4 across all three, which tells you something honest about the range: Formuler did not make the cheap one slow on purpose, it just gave it less memory and a slower network port. Two gigabytes of RAM is enough for MyTVOnline 3 and a normal channel list, but the box starts to hesitate when the guide holds thousands of programmes and you jump between groups quickly. Four gigabytes removes that hesitation. The Pro Max adds Wi-Fi 6 on top, which matters if the box lives far from the router and you cannot run a cable. If you can run a cable, the Pro and the Pro Max feel the same in daily use, and the Pro is the sensible pick.",
+    "type": "p"
+   },
+   {
+    "text": "Storage matters less than people think. Sixteen gigabytes holds the app, the guide data and a few recordings, and that is plenty if you watch live TV and use catch-up instead of recording. Thirty-two gigabytes helps if you record a lot of sport or you install other apps from the Play Store. Either way, a USB stick or a small external drive covers recording if you run short. Buy the box for the RAM and the network port, not the storage number on the box.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "MyTVOnline 3: what it is and why it matters",
+    "type": "h"
+   },
+   {
+    "text": "MyTVOnline 3 is Formuler's own IPTV player, and it is the reason people buy these boxes instead of a generic Android box. It is pre-installed, it opens fast, and it is built around the Formuler remote, with a TV guide that looks like a proper set-top box rather than a phone app stretched across a television. Live TV, catch-up, recording, the programme guide and the channel groups all live in one place. There is no separate app to open for the guide and another one for recordings, which is the small daily friction that makes other setups feel clumsy after a week.",
+    "type": "p"
+   },
+   {
+    "text": "The app supports three kinds of connection: Xtream Codes API, portal with a MAC address, and an M3U playlist link. Your provider decides which ones they hand out. Most Xtreme IPTV providers send Xtream Codes details, some send a portal, and a few send an M3U link as a backup. MyTVOnline 3 handles all three, and you can keep more than one source on the box and switch between them. That last point is handy if you ever change provider: add the new source, check it works, then delete the old one, with no gap in service.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Xtreme IPTV on Formuler Z11 with Xtream Codes API",
+    "type": "h"
+   },
+   {
+    "text": "The Xtream Codes route is the one to use first. It is the most complete login MyTVOnline 3 offers, because the same connection carries the channels, the programme guide and the catch-up data. When the login works, everything appears on its own. When something goes wrong, the cause is almost always a typing slip in one of the three fields, which is why this section spells out each step and each field in full.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Before you start: what you need from your provider",
+    "type": "h"
+   },
+   {
+    "text": "Your provider should have sent you three things: a server URL, a username and a password. The server URL looks like http://example.com:8080 or https://example.com:25461, with a port number after the colon. The username and password are usually a mix of letters and numbers. All three are case-sensitive, so a capital letter typed as a small one breaks the login. If your provider sent only a portal address and a MAC activation instead, skip ahead to the portal section. If they sent an M3U link, that works too, but read the M3U section first, because the guide needs a separate link with that route.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Adding the Xtream Codes source, step by step",
+    "type": "h"
+   },
+   {
+    "items": [
+     "Open MyTVOnline 3 from the home screen and press the Menu button on the remote.",
+     "Go to Content Manager, then Content Sources, and choose Add Source.",
+     "Select XC, which stands for Xtream Codes API, as the source type.",
+     "Type the server URL exactly as your provider sent it, including http:// or https:// and the port number.",
+     "Type the username and password exactly as sent, watching capital letters.",
+     "Choose Connect and wait while the box downloads the channel list and the guide. The first load takes a few minutes."
+    ],
+    "type": "list"
+   },
+   {
+    "text": "Once the download finishes, the channels appear in groups on the left of the screen: sport, movies, news, entertainment, international, and whatever else your line carries. The guide fills in next to them. Press the guide button on the remote to see what is on now and next on any channel. The first load is the slow one. After that, the box updates the list in the background, and opening the app the next day takes seconds.",
+    "type": "p"
+   },
+   {
+    "text": "A word on the server URL, because it causes more failed logins than anything else. It must start with http:// or https://, and it must include the port number at the end. Leaving off the port is the classic mistake: the address looks right, the username and password are right, and the login still fails. Copy the URL exactly as your provider wrote it, character for character. If they sent it as a message on WhatsApp, open it on your phone and compare it letter by letter as you type. The provider's message is the truth; your memory of it is not.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Portal login with your Formuler MAC address",
+    "type": "h"
+   },
+   {
+    "text": "The portal route works differently. Instead of a username and password, the provider ties your subscription to the box itself, using its MAC address. Formuler MAC addresses start with 00:1A:78, and you can find yours on the sticker under the box or on the portal screen inside MyTVOnline 3. Send that address to your provider, and they activate it on their server and send you a portal URL in return. Until they activate it, the portal shows nothing, so if you have just sent the MAC, give the provider a little time before you test it.",
+    "type": "p"
+   },
+   {
+    "text": "In MyTVOnline 3, open the Menu, go to Content Manager and Content Sources, and choose Add Portal. Give the portal a name you will recognise, type in the portal URL your provider sent, and choose Connect. The channels and the guide load the same way as with Xtream Codes. On older boxes running MyTVOnline 2, the menu is called Connections instead of Content Sources, and the portal option sits there, but the steps are the same: name it, type the URL, connect.",
+    "type": "p"
+   },
+   {
+    "text": "The portal route has one trade-off worth knowing before you commit to it. The subscription belongs to that box and that MAC address. If the box breaks, or you buy a newer Formuler and want to move the subscription across, the provider has to change the MAC on their side first. That is a quick job for them, but it means a message and a wait instead of just typing a login into the new box. With an Xtream Codes login you can move in a minute, because the login is yours and the box is just where you type it. For that reason, if your provider offers both, take the Xtream Codes details even if the portal looks simpler. The setup guide for a [MAG box portal setup](/blog/xtreme-iptv-on-mag-box) covers the same portal idea on a different box, and the thinking there applies here too.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "M3U playlist as a third route",
+    "type": "h"
+   },
+   {
+    "text": "Some providers send an M3U playlist link instead of, or alongside, the Xtream Codes details. An M3U link is a web address that points to a text file listing every channel and its stream address. MyTVOnline 3 accepts it as a source, and the channels load the same way. The catch is the programme guide: an M3U link carries no guide data on its own, so the provider has to send a second link, an EPG link, and you have to add that separately in the portal settings. Skip that step and you get channels with a blank guide, which is the most common complaint from people who set up with M3U and think the box is broken. It is not broken; the guide link is just missing.",
+    "type": "p"
+   },
+   {
+    "text": "M3U is the weakest of the three routes on a Formuler, and there is no reason to choose it when Xtream Codes details are available. It exists for apps and devices that do not speak Xtream Codes, and it is handy as a backup if your main login ever stops working. If M3U is all your provider sent, ask them for the EPG link in the same message, add both, and you will have a working setup. The full walkthrough for the playlist route is in the [xtreme iptv m3u playlist setup](/blog/xtreme-iptv-m3u-playlist-setup) guide on this site, including where the EPG link goes.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "The programme guide, catch-up and recording",
+    "type": "h"
+   },
+   {
+    "text": "The programme guide is where MyTVOnline 3 earns its keep. With an Xtream Codes login, the guide fills itself in from the provider's data, and you get a proper grid: channels down the left, hours across the top, programme names in the boxes. Press the guide button, move around with the arrows, and press OK on a programme to watch it if it is on now, or to see its details if it starts later. The guide goes several days ahead on most lines, which makes planning a Saturday of football far easier than scrolling through a plain channel list.",
+    "type": "p"
+   },
+   {
+    "text": "Catch-up is the feature most new Formuler owners discover by accident and then use every day. Channels that support catch-up show a small clock or archive symbol next to them in the guide. To watch something you missed, open the guide, move left into the past on that channel, and press OK on the programme. It starts playing from the beginning, as if you had recorded it. How far back you can go depends on the provider and the channel, but a few days is normal on supported channels. Not every channel offers it, and that is a provider limit, not a box limit, so a missing catch-up symbol on one channel and a working one on the next is normal.",
+    "type": "p"
+   },
+   {
+    "text": "Recording is simple too. Press the record button while watching a programme, or set a recording from the guide by pressing OK on a future programme and choosing record. The box saves it to its internal storage or to a USB drive if you have one plugged in. A USB 3.0 stick is fast enough for recording one channel while you watch another, and it keeps the box's own storage free. One honest limit: recording uses the same tuner path as the live stream, so recording two channels at once while watching a third is not something these boxes are built for. Record one thing, watch one thing, and the box stays happy.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Setting up the guide if it stays blank",
+    "type": "h"
+   },
+   {
+    "text": "A blank guide after a fresh login is common and usually fixes itself. The box downloads the channel list first and the guide data second, so the channels can be working while the guide is still empty. Give it a few minutes, then open the guide again. If it is still blank, go into the portal settings inside MyTVOnline 3 and choose Reload EPG, then wait again. That forces a fresh pull of the guide data. If the guide is still empty after a reload and a restart, the problem is almost certainly on the provider's side: either the EPG link for your line is down, or the line itself has an issue. The [xtreme iptv epg setup](/blog/xtreme-iptv-epg-setup) guide walks through the same fix in more detail, including how to check whether the guide data is reaching the box at all.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Settings worth changing on day one",
+    "type": "h"
+   },
+   {
+    "text": "MyTVOnline 3 works well out of the box, and most of its defaults are sensible. Three changes are worth making on the first evening, though, because they fix the small annoyances that new owners notice first. The first is auto frame rate. Turn it on in the playback settings and the box matches its output to the frame rate of what you are watching, which makes sport look smoother, with less judder on fast camera pans. The screen may blink black for a second when a channel starts while the TV switches rates. That blink is normal, and it is a fair trade for the smoother picture.",
+    "type": "p"
+   },
+   {
+    "text": "The second change is the decoder. MyTVOnline 3 picks a hardware decoder by default, and you should leave it there. The software decoder exists as a fallback for streams the hardware path cannot handle, but it makes the box work harder and run hotter, and it can stutter on high-bitrate 4K channels. If a particular channel plays badly, try the software decoder for that one channel only, then switch back. Changing it globally because one channel misbehaves is fixing the wrong thing.",
+    "type": "p"
+   },
+   {
+    "text": "The third change is the channel list itself. Most lines carry thousands of channels, and nobody watches all of them. Go into the channel groups and hide the groups you never open: the shopping channels, the radio stations, the language groups you do not speak. Fewer groups means faster scrolling, a shorter guide, and a box that feels like it was set up for you rather than for everyone. It takes ten minutes the first time and it pays off every evening after that. While you are in the settings, check that the box is set to update its apps automatically, so MyTVOnline 3 stays current without you thinking about it.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Does Xtreme IPTV work on the older Formuler Z8 and Z10?",
+    "type": "h"
+   },
+   {
+    "text": "Yes, and this matters because a lot of Z8 and Z10 boxes are still in daily use. Both run MyTVOnline 2 rather than MyTVOnline 3, and the menus look older, but the setup is the same idea with slightly different names. In MyTVOnline 2, the sources live under Menu, then Connections, instead of Content Manager and Content Sources. Add an XC source or a portal there, type in the same details, and connect. The channels, the guide and catch-up all work the same way once the login succeeds.",
+    "type": "p"
+   },
+   {
+    "text": "The Z10 is the better of the two older boxes. Its chip is newer, its menus move faster, and it handles big channel lists without the pauses the Z8 shows. The Z8 still works, but it is showing its age: the guide takes longer to load, and scrolling through a thousand channels feels sluggish. If you own a Z8 and it still does what you need, there is no urgent reason to replace it. If you are buying second-hand, pay the small extra for a Z10, or step up to a Z11 and get MyTVOnline 3 with it. One caution with second-hand boxes: check that the previous owner removed their own portal or login from the box before you hand over money, and factory reset it yourself before you add your own details.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Formuler Z11 vs a Firestick or Android box",
+    "type": "h"
+   },
+   {
+    "text": "The honest comparison is not about picture quality, because a Firestick 4K Max and a Z11 Pro Max show the same stream at the same quality. The difference is the experience around the stream. The Formuler boots straight into a television interface with a proper guide, a remote with numbered buttons and a guide button, and an app that was written for that remote. A Firestick runs a phone-style app store on a television, and the IPTV app on it is one app among many, with a remote that was designed for streaming services rather than live TV. If you mostly watch Netflix and sometimes watch live channels, the Firestick is fine. If live TV is the main thing the box is for, the Formuler is the better tool.",
+    "type": "p"
+   },
+   {
+    "text": "Price is the other side of the argument. A Z11 Pro Max costs several times what a Firestick costs, and that is real money for a box that does one job. The case for spending it is that the job is the one you do every evening, and the Formuler does it with less friction: faster guide, catch-up built in, recording without extra apps, and a remote you can use without looking at it after a week. The case against is that a Firestick with TiviMate gets you most of the way there for much less. There is no wrong answer here, only a trade between money and daily convenience. If you already own a Formuler, though, there is no reason to go back: MyTVOnline 3 is the best IPTV player on any box at this price, and it is the reason the Z11 range keeps selling.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Fixing the three problems everyone hits",
+    "type": "h"
+   },
+   {
+    "level": 3,
+    "text": "Login fails or says the details are wrong",
+    "type": "h"
+   },
+   {
+    "text": "A failed login is a typing problem nine times out of ten. Retype the server URL, the username and the password exactly as your provider sent them, and check three things in particular: the http:// or https:// at the start, the port number at the end of the URL, and capital letters in the username and password. The on-screen keyboard makes it easy to miss a capital, and the password field hides what you typed, so a wrong character can sit there invisible. Delete each field fully and type it again rather than editing one character in the middle. If the login still fails after a careful retype, check the subscription itself: ask the provider whether the line is active and whether the server address has changed. Providers do change servers, and an old URL stops working overnight without any warning on the box.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Channels play but the guide is empty",
+    "type": "h"
+   },
+   {
+    "text": "This is the second classic, and the fix is short. Open the portal settings in MyTVOnline 3, choose Reload EPG, and wait a few minutes while the box pulls the guide data in. Do not keep pressing reload every thirty seconds; each press restarts the download. If the guide is still empty after one patient reload and a box restart, open a channel and leave it playing for a few minutes, then check the guide again, because some lines only send guide data while a stream is active. If nothing works, the EPG source on the provider's side is the likely cause, and a message to the provider is the next step, not more button pressing on the box.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Menus are slow and the box feels sluggish",
+    "type": "h"
+   },
+   {
+    "text": "Slow menus on a Z11 usually mean a full cache or a guide database that has grown too large, not a dying box. Go into the MyTVOnline 3 settings and clear the app cache, then restart the box from the power menu rather than just putting it to sleep. A proper restart clears the memory properly and the box comes back noticeably faster. If the slowness returns within days, the channel list itself may be the cause: hide the groups you never watch, as described above, and the guide database shrinks with them. On the plain Z11 with 2 GB of RAM, a trimmed channel list is the difference between a box that feels quick and one that feels tired. If the box is still slow after a cache clear, a restart and a trimmed list, check the connection: a weak Wi-Fi signal makes the guide load slowly and looks exactly like a slow box. Plug in an Ethernet cable for a day and see if the problem goes away before you blame the hardware.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Prices: what Xtreme IPTV costs on a Formuler Z11",
+    "type": "h"
+   },
+   {
+    "text": "The subscription is the same whichever box you use, and the Formuler adds nothing to the price. Premium costs $19.99 a month, $49.99 for 3 months, $79.99 for 6 months, or $99.99 for 12 months. Multi-device Premium plans cost $159.99 for 2 devices, $224.99 for 3 devices, and $269.99 for 4 devices on a 12-month plan. Basic costs $14.99 a month, $24.99 for 3 months, $39.99 for 6 months, or $59.99 for 12 months, with multi-device plans at $109.99 for 2 devices, $159.99 for 3 devices, and $199.99 for 4 devices. Premium is the one most people pick for a main television, because it carries the larger channel list and the higher picture quality. Basic suits a second television or a lighter viewer who watches a small set of channels.",
+    "type": "p"
+   },
+   {
+    "text": "If you are not sure which plan fits, the free trial settles it. You get a full 24 hours to try the service on the Formuler before paying anything, with the same channels and the same guide you would get as a paying customer. Set it up with the Xtream Codes details from the trial, watch what you normally watch in an evening, check the channels you actually care about, and try catch-up on one programme you missed. If it all works, pick the plan that matches how many televisions you want to cover. To start a trial, send a WhatsApp message to +212 604 034 330 saying: hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "TiviMate on a Formuler: worth it or not?",
+    "type": "h"
+   },
+   {
+    "text": "TiviMate installs from the Google Play Store on any Z11, and it accepts the same Xtream Codes login, so trying it costs nothing but a few minutes. Its fans like the layout, the way it handles favourites, and the fact that the same app can run on a phone or a tablet with the same login. It is a good app, and on a generic Android box it is often the best choice available. On a Formuler, though, it is a guest in someone else's house. MyTVOnline 3 is built for the box, the remote is built for MyTVOnline 3, and the guide, catch-up and recording all sit in one place without extra setup. Most Formuler owners who try TiviMate come back to MyTVOnline 3 within a week, not because TiviMate is bad, but because the built-in app fits the hardware better. Try it if you are curious, keep it if you genuinely prefer it, and do not feel you are missing something if you never install it.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Setting up a second Formuler in the house",
+    "type": "h"
+   },
+   {
+    "text": "A second box in a bedroom or a kitchen follows the same steps, and the only decision is the plan. A single-device plan covers one box, so a second box needs either its own plan or a multi-device plan that covers both. The multi-device plans exist for exactly this: 2 devices for $159.99, 3 devices for $224.99, and 4 devices for $269.99 on Premium for 12 months, or $109.99, $159.99 and $199.99 on Basic. One login covers all the boxes on the plan, and each box gets its own Xtream Codes login or its own portal MAC, depending on how the provider sets it up. Do not try to run two boxes on one single-device login at the same time; the provider's server will kick one of them off, and it usually kicks off the one you are watching.",
+    "type": "p"
+   },
+   {
+    "text": "When the second box arrives, set it up the same way as the first, and use the same settings changes: auto frame rate on, hardware decoder left alone, and the channel groups trimmed to what that room actually watches. A bedroom box probably does not need the full sports groups, and a kitchen box probably does not need the movie groups. Each box keeps its own favourites and its own hidden groups, so tailoring each one takes a few minutes and makes each room feel right. If the second box is a Z11 Pro Max and the first was a plain Z11, you will notice the speed difference the first time you open the guide. That is the RAM doing its job, and it is the clearest argument for buying the stronger box the second time round.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "The bottom line",
+    "type": "h"
+   },
+   {
+    "text": "The Formuler Z11 is the easiest way to run Xtreme IPTV on a television, and the reason is simple: the player is already on the box, the remote is made for it, and the setup is one login typed in once. Use the Xtream Codes details if your provider sent them, fall back to the portal if they sent a MAC activation instead, and keep the M3U link as a backup. Turn on auto frame rate, hide the channel groups you never watch, plug in a cable if you can, and keep a USB keyboard nearby for the next time you have to type a long URL. The rest is just watching television. If you want to try it before paying, the 24-hour free trial is the way to do it: send a WhatsApp message to +212 604 034 330 saying hello xtreme-iptv-guide.com, I want to start my 24-hour free trial, and set it up on the Formuler the same evening.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-06",
+  "faq": [
+   {
+    "a": "The Z11 Pro Max is the strongest of the three, with 4 GB of RAM, 32 GB of storage, gigabit Ethernet and Wi-Fi 6, so it handles big channel lists and the programme guide without stuttering. The Z11 Pro sits in the middle and suits most living rooms. The plain Z11, with 2 GB of RAM and 16 GB of storage, still runs Xtreme IPTV fine through MyTVOnline 3, but it slows down sooner when the channel list grows into the thousands.",
+    "q": "Which Formuler box is best for Xtreme IPTV?"
+   },
+   {
+    "a": "Xtream Codes is the better choice for most people. It fills the programme guide automatically, gives you catch-up on supported channels, and lets you edit the login details yourself if the provider changes the server. A portal login works well too and some providers prefer it, but it ties the subscription to the box MAC address, so moving to a different box means asking the provider to change the MAC on their side.",
+    "q": "Should I use Xtream Codes or a portal login on a Formuler Z11?"
+   },
+   {
+    "a": "Yes. The Z8 and Z10 run MyTVOnline 2 instead of MyTVOnline 3, and the menus look a little different, but the setup is the same idea: add an XC source or a portal, type in the details, and connect. The Z10 is noticeably faster than the Z8 thanks to its newer chip, and both boxes still get the full channel list, the guide and catch-up on supported channels.",
+    "q": "Does Xtreme IPTV work on the older Formuler Z8 and Z10?"
+   },
+   {
+    "a": "An empty guide usually means the EPG data has not finished downloading yet, or the guide source is wrong. Open the portal settings in MyTVOnline 3, choose Reload EPG, and give it a few minutes while the box pulls the data in. If the guide stays blank after that, check that the Xtream Codes login is still working by opening a channel, and ask your provider whether the EPG link for your line is active.",
+    "q": "Why is the programme guide empty on my Formuler Z11?"
+   },
+   {
+    "a": "You can install TiviMate from the Google Play Store on a Z11, and it works with the same Xtream Codes login. Most Formuler owners stick with MyTVOnline 3, though, because it is built for the box, it is already installed, and the Formuler remote is designed around it. TiviMate is worth trying if you prefer its layout or you want the same app on a second device that is not a Formuler.",
+    "q": "Can I use TiviMate on a Formuler Z11 instead of MyTVOnline 3?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-xtreme-guide-31.jpg",
+  "intent": "informational",
+  "keyword": "xtreme iptv on formuler z11",
+  "metaDescription": "Set up xtreme iptv on formuler z11 with MyTVOnline 3: Xtream Codes login, portal and MAC setup, EPG, catch-up and fixes for the Z11, Z11 Pro and Z11 Pro Max.",
+  "metaTitle": "Xtreme IPTV on Formuler Z11 Setup",
+  "quick": "To run xtreme iptv on formuler z11, open MyTVOnline 3, go to Menu, Content Manager, Content Sources, add an XC source and type in the server URL, username and password your provider sent you. The guide fills itself in, catch-up works from the TV guide, and the first channel load takes a few minutes while the playlist downloads. A portal login with the box MAC address works too, and older Z8 and Z10 boxes follow the same steps in MyTVOnline 2.",
+  "slug": "xtreme-iptv-on-formuler-z11",
+  "source": "xtreme-iptv-guide.com",
+  "title": "Xtreme IPTV on Formuler Z11: MyTVOnline 3 Setup, Portal and Fixes"
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "Xtreme IPTV Catch Up TV: How Replay Actually Works",
+    "type": "h"
+   },
+   {
+    "text": "Xtreme IPTV catch up TV is the feature that saves you when life gets in the way of the schedule. The match kicks off at 8pm, you walk in at 9:15, and instead of hunting for a replay on another app you open the TV guide, scroll back an hour, and press play on the programme that already started. That is the whole idea. Catch-up TV, also called timeshift or TV archive or simply replay, lets you go back in the guide and watch something that already aired, as long as the provider kept a copy of it. You did not have to set anything up in advance. You did not have to remember to record it. The archive was already running in the background, and your job is just to find the programme and press play.",
+    "type": "p"
+   },
+   {
+    "text": "The mechanics are simple once you see them. A normal live channel is a stream happening right now. A catch-up channel is the same stream, plus a recording of it that the provider stores on its own servers for a set period. When you pick a past programme in the guide, the player asks the provider for that slice of the recording instead of the live feed, and it plays back like any on-demand video. You can pause it, rewind a few minutes, and skip forward through the parts you do not care about, at least on most players. The guide is the key to the whole thing. Without a listing of what aired and when, the archive is a pile of video with no labels, and no player can show you a list of programmes to pick from. That is why catch-up and the electronic programme guide live or die together, and why a broken or empty guide usually means catch-up stops working too.",
+    "type": "p"
+   },
+   {
+    "text": "One honest point up front: catch-up is not on every channel, and it never will be. Providers archive the channels people actually watch — the big sports channels, the main entertainment networks, the news channels — and leave the long tail alone. If your favourite channel is a small regional feed or a niche interest channel, there is a real chance it has no archive, and no amount of fiddling with your Firestick will change that. The players mark archived channels with a small clock, archive or rewind icon in the guide, so you can tell at a glance which channels support replay and which ones are live-only. Learning to spot that icon saves a lot of frustration, because it tells you in two seconds whether the programme you want is even available to go back to.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Catch-up is not the same as recording",
+    "type": "h"
+   },
+   {
+    "text": "People mix these two up constantly, and the confusion causes real disappointment, so it is worth drawing the line clearly. A recording is yours. You schedule it or press record, the player saves the programme as a file on your device, a USB stick or a network drive, and it stays there until you delete it or run out of space. You can keep a World Cup final for a year. You can watch it with no internet connection, if the file is local. Catch-up is the provider's. The provider recorded the channel, the provider stores it, and the provider decides how long it stays. You get convenience — nothing to schedule, nothing to store — and you give up control. When the archive window closes, the programme is gone, and there is no way to get it back. If a show matters enough that you would be annoyed to lose it, record it yourself as well. Catch-up is a safety net, not a library, and treating it like one is how people lose the one episode they really wanted to keep. The recording setup on this site walks through the storage and scheduling side in detail: [Recording setup guide](/blog/xtreme-iptv-recording-setup).",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How Far Back Can You Go?",
+    "type": "h"
+   },
+   {
+    "text": "The question everyone asks first has no single answer, and anyone who gives you one number is guessing. The provider sets the archive length per channel, and different channels on the same subscription can have very different windows. In practice the common range runs from about one day to about a week. A channel that keeps a single day lets you catch the evening news after dinner or a match you missed by a few hours. A channel that keeps seven days lets you watch last Tuesday's episode on Sunday night. Some providers sit in the middle at three or four days. The exact number is a business decision for the provider — longer archives cost more storage — so it varies, and it can change without notice. What matters for you is checking the window on the channels you actually watch, rather than assuming the whole service behaves the same way.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Archive length",
+      "What you can do with it",
+      "Typical channels"
+     ],
+     [
+      "About 1 day",
+      "Catch a show from earlier today or last night",
+      "Sports channels, some news channels"
+     ],
+     [
+      "About 3 days",
+      "Catch up on the last couple of evenings",
+      "Popular entertainment and movie channels"
+     ],
+     [
+      "About 7 days",
+      "Watch anything from the past week",
+      "Major networks and flagship channels"
+     ],
+     [
+      "No archive",
+      "Live only — replay is not available",
+      "Small niche, regional and 24-hour music channels"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "There is a practical trick worth knowing. If you are not sure how far back a channel goes, open the guide and scroll backwards until the programmes stop being selectable. That edge is the archive limit, and it tells you more than any support page will. Do this on two or three of your regular channels and you will have a realistic picture of the service in about a minute. And remember the window is measured from when the programme aired, not from when you open the guide. A show that aired six days ago on a seven-day channel is fine on day six and gone on day eight. If you keep a short list of shows you follow each week, checking them inside the window becomes a habit fast, and you stop losing episodes to the calendar.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Use Xtreme IPTV Catch Up TV on Each Player",
+    "type": "h"
+   },
+   {
+    "text": "The steps look slightly different in every player, but the shape is always the same: open the guide, move backwards in time, pick a past programme on a channel that has an archive, press play. Once you have done it twice it becomes automatic. The differences are mostly about which button opens the guide and how the player shows you that a programme is available to replay. Below are the steps for the players most Xtreme IPTV users actually run, with the small details that trip people up on the first try.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "TiviMate",
+    "type": "h"
+   },
+   {
+    "text": "TiviMate is the player where catch-up feels most natural, and it is the one I would point a new user at first. Open the EPG, which is the full-screen TV guide, then scroll left or backwards in time using the remote. Past programmes on archived channels show as selectable, and pressing OK on one starts playback from the archive. The current time is marked with a line in the guide, so you can see exactly where live ends and the past begins. One detail that catches people out: TiviMate only shows the guide for the channels in your current group or favourites list, so if the channel you want is not in the group you are browsing, switch groups first. Another is that the guide needs time to load after you open the app — give it thirty seconds on first launch before deciding the archive is empty. TiviMate also lets you jump back a full day at a time in some views, which is much faster than scrolling hour by hour when you are hunting for something from three days ago.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "IPTV Smarters Pro",
+    "type": "h"
+   },
+   {
+    "text": "In IPTV Smarters Pro, catch-up lives in the guide view too. Open the guide from the live TV section, move back to an earlier time slot, and past programmes on archived channels are selectable with a tap or a click on OK. The player marks catch-up-enabled channels in the guide, though the marking is subtler than TiviMate's, so look for the small archive or clock symbol next to the channel name. Smarters Pro has one quirk worth knowing: it loads the guide in chunks, so scrolling back quickly through several days can show blank slots for a second or two before the listings fill in. Wait for them. If you press on a blank slot, nothing happens, and it is easy to conclude the archive is broken when it was only still loading. On a Firestick the guide is smoother if you keep the app updated, because older builds of Smarters Pro had a habit of dropping the guide data after a few days without a refresh.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "MyTVOnline on Formuler boxes",
+    "type": "h"
+   },
+   {
+    "text": "Formuler's MyTVOnline handles catch-up cleanly, and it is one of the reasons the boxes have a loyal following. Channels with an archive carry a clock or archive symbol in the channel list and in the guide. Open the guide, move left into the past with the remote, pick the programme, press OK, and it plays. The timeline view is the part people miss: while a channel is playing, you can pull up its timeline and slide backwards through what aired earlier, which is faster than going through the full guide when you only want the last hour or two. MyTVOnline also shows the archive window clearly — programmes outside it are greyed out rather than selectable — so you are not left guessing why a press does nothing. If you use a Formuler box as your main device, the guide is the single best place to learn the feature, because everything about catch-up is visible there without digging through settings.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Android TV and Fire TV: the timeline shortcut",
+    "type": "h"
+   },
+   {
+    "text": "On Android TV and Fire TV, several players offer a shortcut that skips the guide entirely. While a channel is playing, hold Right on the remote and the player opens that channel's timeline, letting you slide backwards to an earlier programme on the same channel. It is the fastest way to catch the start of something you joined late — a match that kicked off twenty minutes ago, a news bulletin you missed the top of — because you never leave the channel you are watching. Not every player supports it, and the exact button can vary, so if holding Right does nothing, your player simply does not have the shortcut and the guide route is the way in. The full Android TV setup, including which players support this kind of navigation, is covered here: [Xtreme IPTV on Android TV](/blog/xtreme-iptv-on-android-tv).",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Xtream Codes Login vs M3U Playlist: Which One Gets You Catch-Up?",
+    "type": "h"
+   },
+   {
+    "text": "This is the part that decides whether catch-up works at all, and it is the part most setup guides skip. An Xtream Codes login — the server address, username and password you enter in the player — carries everything catch-up needs in one package. Each channel's stream data includes fields called tv_archive and tv_archive_duration, which tell the player directly whether that channel has an archive and how long it lasts. The guide comes from the same login, so the listings and the archive always agree with each other. You enter three fields, the player pulls the channels, the guide and the archive information together, and catch-up either works or it does not, channel by channel, with no extra configuration from you.",
+    "type": "p"
+   },
+   {
+    "text": "A plain M3U playlist is a different story. An M3U file is just a list of channel names and stream addresses. On its own it carries no programme listings and no archive information. Catch-up with M3U only works if each channel line in the file declares catch-up attributes — catchup, catchup-days and catchup-source — and only if the player you use actually reads those attributes, which not all of them do. You also need a separate XMLTV or EPG link for the guide, because without listings there is nothing to scroll back through. That is three moving parts that all have to agree: the playlist, the EPG link, and a player that supports the attributes. Any one of them can be the reason catch-up is missing, and working out which one takes real digging. The honest advice is simple. If you want catch-up, use the Xtream Codes login. Keep the M3U file as a backup for players that only accept playlists, and expect catch-up to be weaker or absent there. The EPG side of this — getting the guide itself loaded and lined up with the right times — is covered in detail here: [EPG setup guide](/blog/xtreme-iptv-epg-setup).",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Log in with Xtream Codes, not a plain M3U link, so the player gets the archive fields and the guide together.",
+     "Open the guide and give it thirty seconds to load fully before judging whether catch-up is present.",
+     "Look for the clock or archive icon on a channel before assuming its past programmes should be selectable.",
+     "Check the device date, time and time zone first whenever the guide times look wrong.",
+     "Test catch-up during the 24-hour free trial by replaying something from earlier today, before paying anything."
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "Troubleshooting: When Catch-Up Does Not Work",
+    "type": "h"
+   },
+   {
+    "text": "Most catch-up problems fall into three buckets, and they are easy to tell apart once you know what to look for. Work through them in order and you will find the cause in a few minutes instead of reinstalling the player for the third time. Start with the simplest explanation, because it is usually the right one: the channel has no archive, the programme is outside the window, or the guide itself is wrong.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "The programme is there in the guide but will not play",
+    "type": "h"
+   },
+   {
+    "text": "This is the most common complaint, and it usually means one of two things. Either the channel has no archive, so the listing is just a listing with nothing behind it, or the programme aired before the archive window started. Both look identical on screen: you press OK and nothing happens, or the player flashes an error and drops back to the guide. Check the channel for the clock or archive icon first. If there is no icon, the channel is live-only and the programme was never available to replay. If there is an icon, check the date. A programme from eight days ago on a seven-day archive is gone, and no player trick brings it back. Try a programme from earlier today on the same channel. If that plays, the feature works and the older programme was simply outside the window. If nothing on the channel plays back, the archive itself may be down for that channel, and trying again later or picking another channel is the practical move.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "The guide times are wrong",
+    "type": "h"
+   },
+   {
+    "text": "When the guide says a programme starts at 9pm but it actually starts at 8pm, or the whole guide seems shifted, the cause is almost always the device clock or time zone. The guide data arrives in a standard time format and the player converts it using the device settings, so a wrong time zone shifts every listing by the same amount. A guide that is out by a round number of hours — one, two, three — is the classic sign. Go into the device settings, check the date, the time and the time zone, and set them to automatic if the option is there. Then close the player completely, not just back out to the home screen, and open it again so it reloads the guide from scratch. If the times are still wrong after that, clear the guide data in the player settings and let it download fresh. A guide that is out by a strange amount, like 37 minutes, points to a different cause — usually a bad EPG source — and that is a provider-side problem rather than a device setting.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "The guide is empty after adding the playlist as M3U",
+    "type": "h"
+   },
+   {
+    "text": "An empty guide after an M3U setup is the clearest sign that the playlist route is the problem. The M3U file has no listings in it, so unless an EPG link was added separately and correctly, the player has nothing to show, and catch-up has nothing to scroll back through. The fix that works most often is also the simplest: delete the playlist from the player and add the service again using the Xtream Codes login instead. The login brings the channels, the guide and the archive fields in one step, and the guide usually fills in within a minute. If you must stay on M3U — some older players only accept playlists — check that the EPG link is actually entered in the player's EPG settings, that it is a valid XMLTV link, and that the channel names in the playlist match the names in the guide data. A mismatch there leaves the guide blank even when the link itself is fine, and it is a fiddly problem to chase, which is another reason the Xtream login is the better default.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Prices, Plans and the Free Trial",
+    "type": "h"
+   },
+   {
+    "text": "Catch-up is included in the subscription rather than sold as an add-on, so the plan choice is really about how many devices you need and how long you want to pay for at once. Premium runs $19.99 a month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, with multi-device 12-month options at $159.99 for 2 devices, $224.99 for 3 devices and $269.99 for 4 devices. Basic runs $14.99 a month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, with 2 devices at $109.99, 3 devices at $159.99 and 4 devices at $199.99 for the year. The sensible way to choose is to count the screens in the house first. A single Firestick in the living room needs one device. A house with a TV, a bedroom TV and a tablet needs the multi-device plan, and buying the devices separately costs more than the bundle every time. The longer terms bring the monthly cost down, but only commit to a year once you have actually used the service for a few days and know the channels you watch have the archive you need.",
+    "type": "p"
+   },
+   {
+    "text": "That is exactly what the 24-hour free trial is for, and it is worth using it properly instead of just checking that channels load. On the trial, open the guide, find a programme from earlier today on a channel you watch, and play it. If it plays, catch-up works on your device, with your player, on the channels you care about, and you have your answer before spending anything. If it does not play, try another channel and check the clock icon before concluding anything. The trial message on WhatsApp is: hello xtreme-iptv-guide.com, I want to start my 24-hour free trial. Send it to +212 604 034 330 and the team sets the trial up. Test the trial in the evening, when you would actually watch, rather than at midday when the guide is quiet — an evening test shows you the guide, the archive and the stream quality all at once, under the same conditions as a normal night of viewing.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Is Catch-Up Worth Building Your Viewing Around?",
+    "type": "h"
+   },
+   {
+    "text": "For most people, yes, with one reservation. Catch-up changes how you watch television in a way that is hard to give up once you have it. The schedule stops being a deadline. A late meeting, a delayed train, a phone call that runs long — none of them cost you the programme anymore, because the archive is already there. Sports fans get the most from it, because a match has a fixed start time and a fixed end, and missing the first twenty minutes used to mean missing the goals. News viewers get nearly as much, because the morning bulletin is still there at lunchtime. The reservation is the archive window. A seven-day window is generous. A one-day window is a safety net for the same evening and not much more. Know your channels, know their windows, and record the few programmes that truly matter. Used that way, catch-up is the single most useful feature an IPTV service offers after the channel list itself, and it is the first thing I check when judging whether a service is set up properly.",
+    "type": "p"
+   },
+   {
+    "text": "The setup to get it right is short. Use the Xtream Codes login. Give the guide time to load. Learn the clock icon. Fix the device clock before blaming the service. Test it on the trial with a real programme from earlier today. Five steps, ten minutes, and you will know exactly where you stand. And once it works, it just works — you open the guide, you scroll back, you press play, and the programme you missed is simply there. That is the whole point of the feature, and when it is set up properly it feels less like a piece of technology and more like television finally behaving the way it should have all along.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-06",
+  "faq": [
+   {
+    "a": "There is no single standard. The provider sets the archive length per channel, and the common range runs from about one day to about a week. A sports channel might keep only a day or two, while a big entertainment channel might keep a full week. Once a programme falls outside that window it is gone from the archive, so the guide simply will not let you select it.",
+    "q": "How far back does catch-up TV go on Xtreme IPTV?"
+   },
+   {
+    "a": "A recording is a file you make yourself. You tell the player to record a programme, it saves the file to your device or storage, and you keep it until you delete it. Catch-up is the provider's archive. You did nothing in advance, and the programme is only there while the provider keeps it. Recording gives you control and permanence; catch-up gives you convenience and no storage worries.",
+    "q": "What is the difference between catch-up TV and recording?"
+   },
+   {
+    "a": "Catch-up only exists where the provider stores an archive for that channel. Keeping an archive costs storage and bandwidth, so providers archive the popular channels and skip the rest. Small niche channels, some regional feeds and many 24-hour music or shopping channels often have no archive at all. If a channel has no archive, no player setting can create one.",
+    "q": "Why is catch-up missing on some channels?"
+   },
+   {
+    "a": "It can, but only if the playlist declares catch-up attributes on each channel line, such as catchup, catchup-days and catchup-source, and only if your player supports those attributes. You also need a separate XMLTV or EPG link, because a plain M3U file carries no programme listings on its own. An Xtream Codes login is the simpler route: each channel's stream data already includes the archive fields and the guide comes with it.",
+    "q": "Does catch-up work with an M3U playlist?"
+   },
+   {
+    "a": "The guide times come from your device clock and time zone, so a wrong device setting shifts the whole guide. If the guide is out by a round number of hours, the time zone is almost certainly wrong. Fix the date, time and time zone in the device settings, set them to automatic if the option exists, then close the player fully and open it again so it reloads the guide.",
+    "q": "Why does the TV guide show the wrong times?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-xtreme-guide-32.jpg",
+  "intent": "informational",
+  "keyword": "xtreme iptv catch up tv",
+  "metaDescription": "Learn how xtreme iptv catch up tv replays missed shows from the TV guide on Firestick, Android and smart TV, how far back it goes, and what to do when it fails.",
+  "metaTitle": "Xtreme IPTV Catch Up TV Guide",
+  "quick": "Xtreme IPTV catch up TV lets you open the TV guide, scroll back to a programme that already aired, and play it from the provider's archive, with no recording needed. It works on channels where the provider keeps an archive, usually going back about a day to a week depending on the channel. You need a guide listing what aired and a player that supports replay, and an Xtream Codes login gives you both more reliably than a plain M3U playlist.",
+  "slug": "xtreme-iptv-catch-up-tv",
+  "source": "xtreme-iptv-guide.com",
+  "title": "Xtreme IPTV Catch Up TV: Replay Missed Shows on Firestick, Android and Smart TV"
  }
 ]
