@@ -6961,5 +6961,477 @@
   "slug": "xtreme-iptv-external-player-setup",
   "source": "xtreme-iptv-guide.com",
   "title": "Xtreme IPTV External Player Setup: VLC and MX Player on Firestick and Android"
+ },
+ {
+  "slug": "xtreme-iptv-favorites-setup",
+  "keyword": "xtreme iptv favorites setup",
+  "title": "Xtreme IPTV Favorites Setup: Add, Group and Reorder Channels in TiviMate and Smarters",
+  "metaTitle": "Xtreme IPTV Favorites Setup Guide",
+  "metaDescription": "Learn xtreme iptv favorites setup for TiviMate and Smarters: add channels, make groups, reorder lists and hide unused categories on any TV at home today.",
+  "date": "2026-12-08",
+  "image": "/blog-xtreme-guide-35.jpg",
+  "source": "xtreme-iptv-guide.com",
+  "intent": "informational",
+  "full": true,
+  "quick": "A good xtreme iptv favorites setup takes ten minutes: in TiviMate, long-press OK on a channel and choose Add to favorites, then sort picks into named groups like News, Football and Kids. In IPTV Smarters Pro, tap the heart icon and your channels collect under Favorites in Live TV. Hide country groups you never open, keep the list to ten or twenty channels, and remember favorites live in the app on each device, so every TV and phone builds its own list.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A proper xtreme iptv favorites setup turns a playlist with thousands of channels into a short list you can open half asleep and still find BBC News, a football match, or the kids' cartoon channel in seconds. Without favorites, most people scroll past the same foreign-language groups every night, overshoot the channel they wanted, then give up and watch whatever happened to be on. Ten minutes spent marking the channels your household really watches fixes that for good. The steps differ a little between TiviMate, IPTV Smarters Pro, IBO Player and OTT Navigator, and one or two features sit behind a paid upgrade in TiviMate, so it pays to know exactly where each app keeps its buttons before you start pressing things at random on the remote. One point catches people out early: favorites belong to the app on that device, not to your subscription. Your provider sends the channel list, the guide data and your login details. The little heart, star or group you create afterwards lives in the player's own storage on your Firestick, Android TV box, phone or tablet. Move to a second TV in the bedroom and you build the list again there. That sounds like a nuisance, yet it has a real upside for families, because the living-room TV, a teenager's tablet and a parent's phone can each carry a completely different shortlist from the same account."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What xtreme iptv favorites setup actually does"
+   },
+   {
+    "type": "p",
+    "text": "Think of the full playlist as a supermarket and favorites as the basket you carry around it. The shelves stay where they are. Nothing gets deleted from your subscription when you mark a channel, and nothing breaks if you later remove the mark. You are simply telling the player, 'show me these first.' On a typical service the Live TV section may hold UK, USA, Canada, sport, movies, kids, news and dozens of country groups. Most households watch perhaps fifteen channels from that whole catalogue during a normal week, plus a handful more when a tournament, a film premiere or a breaking news story pulls them somewhere unusual."
+   },
+   {
+    "type": "p",
+    "text": "That gap between what is available and what gets watched is exactly why favorites matter more than channel numbers. Memorizing that Sky Sports Main Event sits somewhere after a long run of regional channels works until the provider reorders a group, adds new channels, or renames a feed. A favorites list survives that reshuffle far better because the player tracks the channel entry you picked. Pair the list with a working programme guide and the evening gets simpler still, which is why many people sort favorites straight after finishing their [xtreme iptv epg setup](/blog/xtreme-iptv-epg-setup) rather than treating the two jobs as separate projects weeks apart."
+   },
+   {
+    "type": "p",
+    "text": "There is a second, quieter benefit. A short list lowers the temptation to channel-hop through adult, shopping or foreign groups in front of children, although favorites alone are not a lock and should never be sold as one. If young children use the TV unsupervised, set a proper PIN through the player's controls as well; our walkthrough of [xtreme iptv parental controls setup](/blog/xtreme-iptv-parental-controls-setup) covers where those PINs sit in the main apps. Favorites handle convenience. Parental controls handle restriction. Confusing the two leaves a gap a curious seven-year-old will find faster than any adult expects."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "TiviMate: add a channel to favorites"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate gives you the most control, so start there if your device supports it. Open Live TV, move to the channel you want, and long-press the OK or select button on the remote until the context menu appears. Choose 'Add to favorites' and the channel joins the Favorites group at the top of the group list. On some remotes a long press registers as a fast double press, so hold the button down steadily for a full second rather than tapping it twice. If the channel starts playing fullscreen instead, press Back, highlight the channel name in the list again, and hold OK a touch longer."
+   },
+   {
+    "type": "p",
+    "text": "You can also add a channel while it is playing. Press OK to bring up the on-screen controls, look for the menu or options entry, and pick the favorites action from there. The list method is easier when you are building the whole shortlist in one sitting, because you stay in the guide and can work down a group marking BBC One, ITV1, Channel 4, Sky Sports Main Event and TNT Sports 1 without the picture changing every few seconds. Work group by group: news first, then sport, then films, then kids. A methodical pass beats hunting through the entire playlist from top to bottom."
+   },
+   {
+    "type": "p",
+    "text": "Removing a channel uses the same menu. Long-press OK on the channel inside Favorites, choose the remove option, and it disappears from the shortlist while staying in its original group. Nothing about your subscription changes. That makes experimenting safe: add a channel for a cup final or a one-off documentary, then take it out on Monday morning. People hesitate to tidy favorites because they fear deleting the channel itself. In TiviMate, Smarters and the other players covered here, removing a favorite only removes the shortcut."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Named favorite groups in TiviMate"
+   },
+   {
+    "type": "p",
+    "text": "A single Favorites group suits a small household. A busy one quickly outgrows it. TiviMate lets you create named favorite groups, so 'News', 'Football', 'Kids' and 'Films' can sit as separate lists instead of one long scroll. When you add a channel, TiviMate can ask which favorite group it belongs to, and you can create a new group from that same prompt or through the group management screens. Put BBC News, Sky News, CNN and Al Jazeera English in News. Keep Sky Sports Main Event, TNT Sports, beIN Sports and Premier Sports together for match days. The result feels closer to a personal TV guide than a database."
+   },
+   {
+    "type": "p",
+    "text": "Named groups, custom ordering and several related extras are TiviMate Premium features. The free version plays channels and handles the basics, yet the richer group tools sit behind the Premium upgrade, which is bought through the TiviMate Companion app on a phone or tablet and then activated on the TV device. Prices and trial terms for TiviMate Premium are set by its developer, so check the Companion app for the current figure rather than trusting an old screenshot in a forum post. If the 'Add to favorites' option or group creation is missing or greyed out, an inactive Premium account is the first thing to check."
+   },
+   {
+    "type": "p",
+    "text": "Once the groups exist, decide which one TiviMate shows first. In Settings you can choose the startup group or the group shown when the app opens, so the TV can land straight on News in the morning or Football on a Saturday. Families often pick a neutral 'Home' group with the ten channels everybody uses, then keep personal groups behind it. That small choice saves more button presses than any other tweak in the whole setup, because the first screen after switch-on is the one people actually use instead of digging through menus."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Hide the groups you never open"
+   },
+   {
+    "type": "p",
+    "text": "Favorites get you to your channels quickly. Hiding groups stops the clutter from slowing you down on the way. In TiviMate, open Settings, then Playlists, select your playlist, and open Manage groups. From there you can hide whole groups you never watch: countries whose language nobody in the house speaks, radio groups if you never listen, or duplicate regional sections. Hidden groups are not deleted. Return to the same screen, unhide a group, and it comes back exactly as it was. Hiding is reversible, which makes it safe to be ruthless on the first pass."
+   },
+   {
+    "type": "p",
+    "text": "Be careful with one thing: do not hide the group that contains a channel you still need for occasional viewing unless that channel already sits in favorites. A channel in favorites remains reachable even when its home group is hidden, yet a channel you forgot to mark becomes awkward to find until you unhide the group again. A sensible order of work is favorites first, hiding second. Mark everything you watch monthly, then hide the rest. If a big event later appears on a channel outside your list, unhide its group for the evening, add the channel, and hide the group again afterwards. The same idea helps on smaller screens. On a phone, scrolling past forty country groups to reach one sports channel is miserable. On a TV it is merely slow. Either way, a trimmed group list makes the player feel faster even though the stream itself has not changed. People sometimes blame buffering or a weak box for a sluggish evening when the real problem is navigation: too many groups, no favorites, and a remote with a sticky down button. Fix the navigation first. It costs nothing and takes one sitting."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "IPTV Smarters Pro: the heart icon method"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro keeps things simpler. Open Live TV, find the channel, and tap or click the heart icon beside it, or long-press the channel entry until the favorite option appears, depending on whether you are using the phone, tablet or TV version. Marked channels collect under a Favorites category inside Live TV, so you open Live TV, choose Favorites, and see only your shortlist. There are no named groups in Smarters the way TiviMate offers them: one Favorites category holds everything, which suits viewers who want a single list and no extra decisions."
+   },
+   {
+    "type": "p",
+    "text": "That simplicity shapes how you should build the list. Because everything lands in one place, keep it tight. Twenty channels in one Smarters list is manageable; sixty becomes the same scroll you were trying to escape. Put the daily channels in and leave the occasional ones in their home groups. If two people share the device and want very different lists, Smarters gives you fewer tools to separate them, so one of you may prefer TiviMate on that TV while the other keeps Smarters on a phone. Using different apps on different devices under one subscription is normal, provided your plan covers the number of devices in use at the same time."
+   },
+   {
+    "type": "p",
+    "text": "Removing a favorite in Smarters mirrors adding one: open the Favorites category, tap the heart again or long-press and remove it. The channel stays in its original category. After a playlist refresh, check the Favorites category once to confirm your picks still point at working feeds. Providers occasionally replace a channel entry rather than updating it, and a favorite tied to the old entry can stop playing even though the same channel works fine from its home group. Deleting the stale favorite and re-adding the fresh entry fixes that in under a minute."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "IBO Player and OTT Navigator in brief"
+   },
+   {
+    "type": "p",
+    "text": "IBO Player, common on Samsung and LG smart TVs, offers a favorites option through the channel options menu, usually reached with a long press or the info/options key on the TV remote, after which favorites appear as their own section in the channel list. The exact wording shifts between versions, so look for a star, heart or 'Add to favourites' entry in the options panel rather than expecting TiviMate's menu layout. Smart TV remotes vary wildly, and the button that opens options on one model opens the guide on another, which explains half the confused forum posts about this app."
+   },
+   {
+    "type": "p",
+    "text": "OTT Navigator, popular on Android TV and Firestick devices, supports favorites and custom categories with more flexibility than Smarters and a different feel from TiviMate. Long-press a channel to reach its menu, add it to favorites or a category you create, and arrange categories from the settings screens. Viewers who like sorting everything into labelled shelves often prefer it. Whichever player you choose, the underlying lesson stays the same: the subscription supplies channels, the player supplies organization, and learning one player's menus properly beats installing five players and mastering none of them. New viewers still choosing an app should read [xtreme iptv for beginners](/blog/xtreme-iptv-for-beginners) before committing to a setup."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "How to add a favorite",
+      "Named groups",
+      "Best for"
+     ],
+     [
+      "TiviMate",
+      "Long-press OK, then Add to favorites",
+      "Yes, with TiviMate Premium",
+      "Families who want separate News, Sport and Kids lists"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Heart icon or long-press in Live TV",
+      "No, one Favorites category",
+      "A single short list with zero fuss"
+     ],
+     [
+      "IBO Player",
+      "Options menu on the channel, then add to favourites",
+      "Limited, version dependent",
+      "Samsung and LG smart TVs"
+     ],
+     [
+      "OTT Navigator",
+      "Long-press channel menu, add to favorites or category",
+      "Yes, custom categories",
+      "Viewers who like labelled shelves for everything"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Build a list you will actually use"
+   },
+   {
+    "type": "p",
+    "text": "Start with ten to twenty channels, not fifty. A realistic household list might hold BBC One, BBC News, Sky News, CNN, ITV1, Channel 4, Sky Sports Main Event, TNT Sports 1, beIN Sports 1, a film channel such as Sky Cinema Premiere, a documentary channel, and two or three kids' channels like CBBC, Cartoon Network and Nickelodeon. That covers breakfast news, evening drama, weekend football and the after-school hour. Channels watched twice a year do not earn a place; they are still one search away in their home group when the occasion comes."
+   },
+   {
+    "type": "p",
+    "text": "Order the list by habit, not alphabet. Put the channel you open first thing in the morning at the top, the evening news next, then sport, films and kids in the order your household reaches for them. In TiviMate you can reorder favorites from the group management or channel options screens, moving entries up and down until the list matches your routine. Smarters gives you less ordering control, so the sequence you add channels in matters more there. Either way, a list sorted by real life beats a tidy alphabetical list nobody can scan quickly."
+   },
+   {
+    "type": "p",
+    "text": "Separate lists per family member prevent most arguments. On TiviMate, named groups do the job on one TV: 'Mum', 'Dad', 'Kids' and a shared 'Home' group. On separate devices, each person builds their own favorites in their own app, and nobody has to scroll past somebody else's shopping channels or late-night film picks. Children get a short, safe list of their channels on the tablet. A sports fan keeps every beIN Sports and Sky Sports feed together for a tournament month, then trims the list back when the final is over."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Common mistakes that waste an evening"
+   },
+   {
+    "type": "p",
+    "text": "Most favorites problems come from a short set of avoidable errors. People add sixty channels on day one and recreate the scroll they hated. They hide groups before marking favorites, then cannot find a channel they need. They assume favorites sync to every device and feel cheated when the bedroom TV shows an empty list. Or they reinstall the app to fix a minor glitch and wipe months of careful sorting in one tap. None of these mistakes damages the subscription, yet each one costs time and patience that a slower first setup would have saved."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Adding fifty or more channels so the favorites list becomes another long scroll",
+     "Hiding country and language groups before marking the channels you still need",
+     "Expecting favorites to sync between the TV, phone and tablet automatically",
+     "Reinstalling the player app without noting that favorites are stored locally",
+     "Blaming the subscription when a stale favorite points at a replaced channel entry",
+     "Using favorites as a child lock instead of setting a proper parental PIN",
+     "Forgetting that named groups in TiviMate need an active Premium upgrade"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Reordering, updates and reinstalls"
+   },
+   {
+    "type": "p",
+    "text": "Revisit the list every month or two. Channels drift in and out of favour: a drama ends, a football season finishes, a news channel annoys you once too often. Five minutes of pruning keeps the list honest. Move the channels you now open daily towards the top, drop the ones untouched since last season, and add anything new the provider has launched that your household genuinely watches. A favorites list is a living thing. The viewers who complain that favorites 'stopped helping' usually built theirs once, a year ago, for viewing habits they no longer have. Playlist updates deserve a quick check afterwards. When a provider refreshes the channel list, most favorites carry over untouched because the underlying entries stay the same. Occasionally a channel is replaced with a new feed under the same name, and the old favorite then shows a black screen or an error while the channel works from its home group. The fix is boring and reliable: remove the dead favorite, open the channel from its group, confirm it plays, and add it again. Do the same after changing your login details or moving to a new playlist URL, since favorites tied to the old playlist may not follow you."
+   },
+   {
+    "type": "p",
+    "text": "Reinstalling the app is the harshest reset. Because favorites and groups are stored per device and per app, deleting TiviMate, Smarters or OTT Navigator usually deletes your lists with it, unless that player offers a backup or export option you used beforehand. TiviMate Premium includes backup features worth switching on once your groups look right. Before any reinstall, factory reset or box upgrade, take a photo of your favorites list with your phone. Rebuilding twenty channels from a photo takes ten minutes. Rebuilding them from memory, with the family shouting channel names from the sofa, takes considerably longer."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices, trial and getting started"
+   },
+   {
+    "type": "p",
+    "text": "Favorites cost nothing beyond the player you choose, so the subscription decision stays about channels, quality and devices. Current plans run as follows: Premium $19.99 (1 month), $49.99 (3 months), $79.99 (6 months), $99.99 (12 months), 2-device $159.99, 3-device $224.99, 4-device $269.99; Basic $14.99 (1 month), $24.99 (3 months), $39.99 (6 months), $59.99 (12 months), 2-device $109.99, 3-device $159.99, 4-device $199.99. A multi-device plan suits households where the living-room TV, bedroom TV and a tablet all carry their own favorites lists, since each device organizes its own shortlist from the same channel catalogue."
+   },
+   {
+    "type": "p",
+    "text": "Test before committing. A 24-hour free trial lets you install your chosen player, load the playlist, build a real favorites list and check that BBC News, the sports channels and the kids' channels your family watches all play well on your connection and your TV. Message WhatsApp +212 604 034 330 with 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' and set the trial up on the device you use most. Build the list during the trial exactly as you would after paying, because a tidy favorites setup is part of judging whether the service fits your evenings."
+   },
+   {
+    "type": "p",
+    "text": "By the end of one sitting you should have a shortlist you trust, hidden groups you never missed, and a startup screen that opens on channels somebody in the house actually watches. That is the whole point. The catalogue stays huge, the scrolling shrinks to almost nothing, and the remote spends more time on the arm of the sofa than in somebody's hand. Keep the list short, prune it now and then, and let the player do the organizing work it was built for."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why can't I add favorites in TiviMate?",
+    "a": "The usual causes are an inactive TiviMate Premium account, because named favorite groups and related group tools are Premium features, or a long press that registered as a tap. Hold OK steadily for a full second on the highlighted channel until the menu appears, then choose Add to favorites. If group options are missing or greyed out, open the TiviMate Companion app, confirm Premium is active, and reactivate it on the TV device before trying again."
+   },
+   {
+    "q": "Do favorites sync between my TV and phone?",
+    "a": "No. Favorites and groups are stored inside the player app on each device, so the list on your living-room TV does not appear on your phone, tablet or bedroom TV automatically. Each device builds its own list from the same subscription, which lets family members keep different shortlists. Take a photo of a finished list if you want to copy it to another device quickly, and check whether your player offers a backup or export option before reinstalling."
+   },
+   {
+    "q": "How do I remove a channel from favorites?",
+    "a": "In TiviMate, long-press OK on the channel inside Favorites and choose the remove option. In IPTV Smarters Pro, open the Favorites category and tap the heart icon again or long-press and remove it. IBO Player and OTT Navigator use their channel options menus the same way. Removing a favorite only deletes the shortcut. The channel remains in its original group and can be added back at any time."
+   },
+   {
+    "q": "What happens to favorites after a playlist update?",
+    "a": "Most favorites survive a playlist refresh untouched because the channel entries stay the same. Occasionally a provider replaces a channel with a new feed under the same name, and the old favorite then fails while the channel works from its home group. Remove the dead favorite, play the channel from its group to confirm it works, and add it again. Repeat the check after changing login details or moving to a new playlist URL."
+   },
+   {
+    "q": "How many channels should be in a favorites list?",
+    "a": "Ten to twenty channels suits most households: a few news channels such as BBC News and CNN, the main sports channels, two or three kids' channels, a film channel and the general entertainment channels watched every evening. Beyond thirty, the list becomes another long scroll and stops saving time. Keep occasional channels in their home groups, prune the list every month or two, and use named groups in TiviMate if different family members need separate lists."
+   }
+  ]
+ },
+ {
+  "blocks": [
+   {
+    "text": "The match is on screen, the crowd is jumping, the commentator is clearly shouting into his microphone, and your living room is completely silent. That strange split, perfect picture with no audio at all, is one of the most common IPTV complaints, and the right xtreme iptv no sound fix depends on one early observation. Before touching any deep setting, spend thirty seconds finding out whether the silence follows a single channel or every channel you open. That answer cuts the fault list in half and stops you changing settings that were never broken in the first place.",
+    "type": "p"
+   },
+   {
+    "text": "Try three channels from different groups, for example a UK sports channel, a US news channel such as CNN or Fox News, and a movie channel. If two of them speak and one stays silent, the problem sits with that stream, its audio track, or the way your player handles that particular codec. If all three are silent while Netflix or YouTube plays normally, look at the player settings, the audio output format, or a Bluetooth device quietly stealing the sound. If every app on the television is silent, forget IPTV for a moment and check the TV, soundbar, and HDMI chain first.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Xtreme IPTV No Sound Fix: Start With the Simple Checks",
+    "type": "h"
+   },
+   {
+    "text": "Start with the two remotes sitting on the sofa, because this catches more people than anyone likes to admit. A Firestick remote controls the stick volume only when HDMI CEC volume control is working, while the TV remote controls the television or soundbar separately. Press volume up several times on the TV remote, then do the same on the Firestick, Android TV, or set-top box remote, and check that neither device shows a mute icon. On Samsung and LG televisions, also open the sound output menu and confirm the selected output is TV Speaker, HDMI ARC, or your soundbar, not an optical output with nothing connected to it.",
+    "type": "p"
+   },
+   {
+    "text": "Next, restart playback properly rather than pausing and resuming a broken stream. Press Back to leave the channel completely, wait a few seconds on the channel list, then select the same channel again so the player requests a fresh stream and renegotiates the audio track. A paused stream can keep a dead audio session alive for a long time. If the channel returns with sound, you had a one-off playback glitch. If it returns silent, move one step deeper and close the player app entirely from the recent apps screen, then reopen it and test the same three channels again.",
+    "type": "p"
+   },
+   {
+    "text": "A full reboot sounds basic, yet it clears stuck audio services that a simple app restart leaves behind. On a Firestick, hold the Play/Pause and Select buttons together for about five seconds, or go to Settings, My Fire TV, Restart. On Android TV and Google TV, hold the power button on the remote and choose Restart, rather than tapping power once, which only puts the set to sleep. Smart TVs benefit from the same treatment: switch the television off at the wall for thirty seconds, then power it back on and test before opening anything else. Many silent evenings end right here.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "One Silent Channel or Every Channel?",
+    "type": "h"
+   },
+   {
+    "text": "One silent channel usually points to the stream itself or to an audio format your setup dislikes. Sports feeds are frequent offenders because some carry Dolby Digital Plus commentary while entertainment channels use plain stereo AAC. You might find Sky Sports Main Event silent while Sky Sports Premier League speaks normally, or an HBO movie channel silent while a news channel works. Note the exact channel name and the time, then test a neighbouring channel in the same group. That small detail matters later if you need to report the fault, because a provider can check a named channel far faster than a vague complaint about sound.",
+    "type": "p"
+   },
+   {
+    "text": "Every channel silent inside the IPTV app, while other apps sound fine, points at the player rather than the television. The usual suspects are a wrong audio track selected by default, audio passthrough sending Dolby to a TV that cannot decode it, or a hardware decoder struggling with a particular codec. Every app silent across the whole television points the other way, toward the TV sound output, the soundbar input, a Bluetooth headset in another room, or an HDMI handshake that failed after the set woke from sleep. Sorting the fault into one of those three buckets saves a lot of random menu diving.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Switch the Audio Track Before Changing Settings",
+    "type": "h"
+   },
+   {
+    "text": "Many streams carry more than one audio track: the main commentary, a second language, a stadium-only feed, or a descriptive audio track that may be empty on some broadcasts. If your player picked the wrong one, the picture looks perfect and the room stays quiet. In TiviMate, while the channel is playing, press OK or the menu button to open the on-screen panel, move to the audio track icon, and select a different track, usually labelled with a language code such as eng. Give it a few seconds after switching, because the player needs a moment to buffer the new track before voices appear.",
+    "type": "p"
+   },
+   {
+    "text": "IPTV Smarters Pro puts the same control behind the audio or speaker icon on the playback screen; tap it and choose another track from the list that appears. In VLC, open the Audio menu and choose Audio Track, then pick the main track rather than a commentary or alternate feed. MX Player shows an audio track button on the playback bar when more than one track exists. If switching tracks restores the voices, leave that track selected and test a few more channels, since the player may remember the choice for the group or may need the same nudge on the next silent channel.",
+    "type": "p"
+   },
+   {
+    "text": "Pay attention to track labels while you are in there. A track marked AC3 or EAC3 is Dolby audio, and that is exactly the format that causes trouble on older televisions and some soundbars. A track marked AAC or MP3 is plain stereo and almost always plays. If a channel offers both and only the AAC track speaks, you have found your answer: your TV or soundbar is not decoding the Dolby track the player is passing through. The next section fixes that properly so you do not have to hunt for a stereo track on every channel.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Dolby, AC3 and Passthrough: The Usual Culprit on Firestick",
+    "type": "h"
+   },
+   {
+    "text": "Audio passthrough means the player sends the raw Dolby signal to the television or soundbar and lets that device decode it. When the receiving device cannot handle AC3 or EAC3, it often produces silence instead of an error message, which is why the picture carries on as if nothing is wrong. This is the classic Firestick pattern: the home screen clicks sound fine, a stereo channel speaks, and a Dolby sports or movie channel says nothing. The cure is to make the stick decode the audio itself and send plain stereo PCM, which every television understands.",
+    "type": "p"
+   },
+   {
+    "text": "On a Firestick, go to Settings, then Display and Sounds, then Audio, then Surround Sound, and choose Stereo, or PCM where that option is shown, instead of Best Available or Dolby Digital Plus. Back out, restart playback on the silent channel, and listen. Best Available sounds like the sensible choice, yet it is the setting that hands Dolby to televisions that quietly fail to decode it. If you own a proper AV receiver that handles Dolby well, passthrough is worth keeping, but for a TV speaker or a basic soundbar, Stereo or PCM is the setting that simply works every evening.",
+    "type": "p"
+   },
+   {
+    "text": "TiviMate has its own passthrough switch, and it can override what you expect from the device settings. Open Settings, then Playback, and find Audio passthrough; toggle it off if your TV or soundbar is the weak link, then restart the channel. If you have a capable receiver and sound was working before an update, toggling it on and testing again is also a fair experiment, because updates occasionally flip defaults. Change one switch at a time and test the same channel after each change, otherwise you will never know which setting actually restored the voices.",
+    "type": "p"
+   },
+   {
+    "text": "Smart TVs have the same choice buried in their sound menus. On Samsung sets, open Settings, Sound, Expert Settings, and set Digital Output Audio Format to PCM instead of Auto or Pass-Through. On LG televisions, open Settings, Sound, Advanced Settings, and set Digital Sound Output to PCM. Sony and TCL Android TVs hide a similar option under Display and Sound or Audio Output, where PCM or Stereo is the safe pick. After changing it, leave the channel and reselect it, because a stream already playing may keep sending the old format until playback restarts.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Symptom",
+      "Likely cause",
+      "Fix to try first"
+     ],
+     [
+      "One channel silent, others fine",
+      "Stream fault or Dolby track on that channel",
+      "Switch audio track, then report channel name and time"
+     ],
+     [
+      "All IPTV channels silent, other apps fine",
+      "Passthrough or player decoder setting",
+      "Set Firestick or TV output to Stereo or PCM"
+     ],
+     [
+      "Sports and movies silent, news fine",
+      "AC3 or EAC3 Dolby not decoded by TV",
+      "Turn off audio passthrough in TiviMate Playback settings"
+     ],
+     [
+      "Everything silent on the TV",
+      "Wrong sound output, soundbar input, or Bluetooth",
+      "Check output device, disconnect Bluetooth headphones"
+     ],
+     [
+      "Sound worked yesterday, silent today",
+      "Update flipped a default or cache problem",
+      "Reboot device, clear app cache, recheck PCM setting"
+     ],
+     [
+      "Voices drift away from lips",
+      "Audio delay offset or stream timing",
+      "Adjust audio delay in player settings in small steps"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "level": 2,
+    "text": "Hardware Decoder, Software Decoder and External Players",
+    "type": "h"
+   },
+   {
+    "text": "Players decode video and audio with either the hardware decoder built into the device chip or a software decoder running in the app. Hardware decoding is efficient and usually right, but certain codec combinations produce a picture with no sound, especially after a player update. In TiviMate, look under Settings and Playback for decoder options; in IPTV Smarters, the player settings offer hardware and software decoding choices. Switch to the other option, restart the channel, and compare. Software decoding can raise CPU use and may stutter on weaker sticks, so treat it as a test first and keep it only if it clearly fixes the silence.",
+    "type": "p"
+   },
+   {
+    "text": "An external player makes an excellent second opinion. Set VLC or MX Player as the external player for live TV, then open the silent channel; our walkthrough of [setting up an external player for Xtreme IPTV](/blog/xtreme-iptv-external-player-setup) covers the menu steps for the common apps. VLC is particularly good at handling odd audio tracks because it decodes almost everything itself and lets you pick the track from the Audio menu. If the channel speaks in VLC and stays silent in your main player, the stream is healthy and the fault lives in the main player settings, decoder, or passthrough choice.",
+    "type": "p"
+   },
+   {
+    "text": "Read the test result carefully before changing anything else. Sound in VLC plus silence in TiviMate means you should revisit passthrough and decoder settings in TiviMate, not your television. Silence in both players on one channel, with other channels fine, points back to that stream. Silence everywhere in every player, including a known stereo news channel, points at the device audio output, Bluetooth, or the HDMI chain. That one experiment, which takes two minutes, separates stream faults from player faults from television faults more cleanly than an hour of guessing in menus.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "HDMI, ARC, Soundbars and Bluetooth Headphones",
+    "type": "h"
+   },
+   {
+    "text": "HDMI carries picture and sound together, and the two devices negotiate formats every time they wake up. That handshake sometimes fails after a power cut, a firmware update, or a night in standby, leaving you with a sharp picture and no audio. Unplug the HDMI cable at both ends, wait thirty seconds, then reconnect it firmly, ideally into the ARC or eARC port if a soundbar is involved. Restart the TV and the streaming device afterwards so they renegotiate from scratch. If the problem returns on the same port, try a different HDMI input and a different cable before blaming the IPTV service.",
+    "type": "p"
+   },
+   {
+    "text": "Bluetooth headphones are silent thieves. A headset paired last week can reconnect the moment it is switched on in a bedroom or charged near the television, and the TV happily sends all audio there while the room hears nothing. Check the Bluetooth menu on the Firestick, Android TV, or television and disconnect any headset, earbuds, or speaker you are not actively using. On a Firestick that is Settings, Controllers and Bluetooth Devices. Families lose whole evenings to this one, usually right before a match, so it belongs high on the checklist even though it sounds too simple to be true.",
+    "type": "p"
+   },
+   {
+    "text": "Soundbars add their own traps. Confirm the soundbar is on the correct input, usually HDMI ARC or TV, and that its volume is up independently of the television. A soundbar left on Bluetooth or Optical input will sit there glowing while the TV sends audio to a port nobody is listening to. If voices return when you switch the TV output back to TV Speaker, the IPTV side is innocent and the fault sits between the television and the soundbar. Test that way whenever you are unsure, because splitting the chain in half is faster than reading manuals.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Volume up on both the TV remote and the streaming device remote, mute off",
+     "Leave the channel with Back, then reselect it for a fresh stream",
+     "Test three channels from different groups to see if silence is everywhere",
+     "Switch the audio track in TiviMate, Smarters, or VLC",
+     "Set Firestick Surround Sound or TV digital output to Stereo or PCM",
+     "Toggle audio passthrough off in TiviMate Settings, Playback",
+     "Disconnect Bluetooth headphones and check the soundbar input",
+     "Reboot the device fully, then reseat the HDMI cable if still silent"
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "Cache, Updates and Audio Out of Sync",
+    "type": "h"
+   },
+   {
+    "text": "Silence that starts right after an app or firmware update often lives in cached data or a reset default. On a Firestick, go to Settings, Applications, Manage Installed Applications, choose your player, and select Clear Cache, not Clear Data, so your playlist and login stay intact. Android TV follows a similar path under Settings, Apps. After clearing the cache, reopen the player and recheck the PCM and passthrough settings, because updates have a habit of returning audio options to Best Available or Auto. A two-minute cache clear beats reinstalling the app and typing a long playlist URL with a television remote.",
+    "type": "p"
+   },
+   {
+    "text": "Sound that arrives but drifts away from the lips is a different fault with a smaller fix. TiviMate and several other players include an audio delay or offset control in the playback panel or settings; adjust it in small steps, around 100 to 200 milliseconds at a time, and watch a news presenter, whose mouth movements make drift easy to judge. If the delay grows worse the longer a channel plays, restart playback instead, since a stream that slowly loses sync usually needs a fresh start rather than a bigger offset. Permanent large offsets on every channel suggest the soundbar or receiver is adding processing delay.",
+    "type": "p"
+   },
+   {
+    "text": "Choppy, robotic, or cutting-out audio usually belongs to the network rather than the audio settings. If voices stutter at the same moment the picture freezes or drops to a blur, treat it as a buffering problem and work through [the Xtreme IPTV buffering fix steps](/blog/xtreme-iptv-buffering-fix) before changing decoders. A wired Ethernet connection, or moving the stick away from the back of a metal TV panel with an HDMI extender, often steadies both picture and sound together. Pure silence with a smooth picture, though, is almost never a bandwidth problem, so keep your attention on tracks, formats, and outputs.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When the Stream Itself Is Silent",
+    "type": "h"
+   },
+   {
+    "text": "Sometimes every test points the same way: other channels speak, VLC stays silent on that one channel, the track list offers nothing that works, and a second device in the house hears the same silence. At that point the stream itself is missing its audio, and no setting at your end will invent voices that were never sent. Note the exact channel name, the group it sits in, and the time you tested, then report those details. If several unrelated channels fail at once, compare against [the Xtreme IPTV not working fix checklist](/blog/xtreme-iptv-not-working-fix) to rule out a wider service or login problem before reporting.",
+    "type": "p"
+   },
+   {
+    "text": "If you are comparing services or setting up a fresh device, the current plans are straightforward: Premium costs $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months, and $99.99 for 12 months, with 12-month multi-device options at $159.99 for 2 devices, $224.99 for 3 devices, and $269.99 for 4 devices. Basic costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months, and $59.99 for 12 months, with 12-month options at $109.99 for 2 devices, $159.99 for 3 devices, and $199.99 for 4 devices. Test everything first with the 24-hour free trial on WhatsApp +212 604 034 330 using the message 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' and check your favourite channels with sound on your own television before paying.",
+    "type": "p"
+   },
+   {
+    "text": "Keep the working setup simple once the voices return. Leave the Firestick or TV output on Stereo or PCM unless you own a receiver that genuinely handles Dolby, keep passthrough off for TV speakers and basic soundbars, and remember the audio track button the next time a single channel goes quiet. Most silent-picture evenings end with one of those three moves, and the order in this checklist gets you there without factory resets or reinstalling apps. Test with a news channel and a sports channel after any change, and you will know within a minute whether the fix has really stuck.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-08",
+  "faq": [
+   {
+    "a": "The picture and audio travel as separate tracks, so one can fail while the other plays. The common causes are a wrong audio track selected in the player, Dolby AC3 or EAC3 audio being passed through to a TV that cannot decode it, a muted output, or Bluetooth headphones taking the sound. Test three channels, switch the audio track, and set the device output to Stereo or PCM.",
+    "q": "Why does my IPTV have picture but no sound?"
+   },
+   {
+    "a": "Different channels use different audio formats. News channels often carry plain stereo AAC that every TV plays, while sports and movie channels may carry Dolby Digital Plus. If only those channels are silent, your television or soundbar is probably failing to decode the Dolby track. Turn off audio passthrough in your player and set the Firestick or TV digital output to PCM, then restart the channel.",
+    "q": "Why are only some channels silent while others have sound?"
+   },
+   {
+    "a": "A VPN does not change audio formats, so it rarely causes pure silence with a smooth picture. It can slow the connection, which shows up as freezing, buffering, or choppy sound rather than no sound at all. If audio cuts in and out with the picture, test once with the VPN off to compare. If the picture is smooth and silent, check audio tracks and PCM settings instead.",
+    "q": "Does a VPN affect IPTV audio?"
+   },
+   {
+    "a": "Go to Settings, Display and Sounds, Audio, Surround Sound, and choose Stereo or PCM instead of Best Available. Then leave the silent channel and reselect it. Also check Settings, Controllers and Bluetooth Devices for headphones that may have reconnected, and clear the player cache under Settings, Applications, Manage Installed Applications if the silence started after an update.",
+    "q": "How do I fix no sound on a Firestick specifically?"
+   },
+   {
+    "a": "Report the exact channel name, the group it belongs to, the date and time you tested, and your device and player app. Mention that other channels have sound and that you already switched audio tracks and tested PCM output. That detail lets support check the specific stream quickly instead of asking you to repeat basic steps you have already done.",
+    "q": "What should I report if one channel stays silent after every fix?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-xtreme-guide-36.jpg",
+  "intent": "informational",
+  "keyword": "xtreme iptv no sound fix",
+  "metaDescription": "Xtreme iptv no sound fix steps for Firestick, Smart TV and Android: audio tracks, PCM settings, passthrough, HDMI checks and decoder changes that work.",
+  "metaTitle": "Xtreme IPTV No Sound Fix Guide",
+  "quick": "The fastest xtreme iptv no sound fix is to check whether one channel or every channel is silent, then work in order: raise the volume on both remotes, restart playback, switch the audio track in your player, and set your Firestick or TV audio output to Stereo or PCM instead of Dolby passthrough. Most silent-picture cases come from an AC3 or EAC3 track the TV cannot decode, a muted Bluetooth headset, or an HDMI handshake with a soundbar.",
+  "slug": "xtreme-iptv-no-sound-fix",
+  "source": "xtreme-iptv-guide.com",
+  "title": "Xtreme IPTV No Sound Fix: Restore Audio on Firestick, Smart TV and Android"
  }
 ]
