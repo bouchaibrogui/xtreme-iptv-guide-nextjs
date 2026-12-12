@@ -8909,5 +8909,418 @@
         "q": "My restore worked but the channels or guide are empty. What now?"
       }
     ]
+  },
+  {
+    "blocks": [
+      {
+        "text": "Saturday, 3pm, and the problem is familiar. Your team is on one channel, the title rival is on another, and somebody in the room keeps asking for the score from the second game. Flicking back and forth means missing the exact moment everyone wanted to see. A proper xtreme iptv multiview setup solves that argument by putting two live matches side by side on one television, with the sound coming from whichever panel you select. It sounds simple, and on the right hardware it is. The catch sits underneath: the TV is not playing one clever combined feed. It is pulling two separate streams at the same time, decoding both, and your subscription has to allow both connections at once. Get those three parts right and match day feels very different. Get one of them wrong and you end up with a black rectangle, a spinning circle, or a login that gets kicked off the other screen in the house.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Xtreme IPTV Multiview Setup: What You Actually Need First",
+        "type": "h"
+      },
+      {
+        "text": "Start with the player, because that decides almost everything. TiviMate is the app most people end up using for this, and its multi-screen feature sits behind TiviMate Premium rather than the free version. You log in with your Xtreme Codes details — the server address, username and password from your subscription — and the channel list loads with groups, logos and guide data as normal. From there, multi-screen lets you add extra live channels as panels beside the one already playing. Recent versions let you build a layout of two, three or four panels, depending on the device and how far you want to push it. That last part matters. The menu may happily offer four boxes on a modest stick, but offering the option and playing four high-bitrate sports channels smoothly for ninety minutes are two different things. Treat two panels as the sensible starting point, test three on a quieter evening, and only chase four if the box, the broadband and the plan all prove they can handle it.",
+        "type": "p"
+      },
+      {
+        "text": "This is also a different job from spreading one subscription around the house. Our [multi-room setup guide](/blog/xtreme-iptv-multi-room-setup) covers separate TVs in separate rooms, each with its own remote and its own viewer. Multiview is the opposite idea: one screen, one sofa, several matches competing for your attention. The connection maths overlaps, though, which is why people confuse the two. A panel in the corner of your living-room TV uses a connection in much the same way as the bedroom TV does. So if the kids are watching a film upstairs while you run two football panels downstairs, that can be three simultaneous streams from one account, even though only two televisions are switched on. Count streams, not screens, and a lot of mysterious playback errors suddenly make sense.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Count Your Connections Before You Touch the Remote",
+        "type": "h"
+      },
+      {
+        "text": "Every panel is a separate connection to the server. There is no discount for the second match being smaller on screen, and the server does not care that both panels sit inside one app on one device. If your allowance is one simultaneous connection, the second panel may refuse to load, freeze the first one, or knock another device offline. If your allowance is two, a two-panel layout fits, but only while nothing else in the home is streaming from the same account. Three panels need three free connections. Four panels need four. That sounds obvious written down, yet it is the single most common reason a first multiview attempt fails five minutes before kick-off, with the first match playing perfectly and the second panel stuck black. Ask your provider to confirm the simultaneous connection allowance on your exact plan before a big match, and do not assume a multi-device plan automatically guarantees the same number of multiview panels — the wording of the plan and the account settings decide that, so get a straight answer first.",
+        "type": "p"
+      },
+      {
+        "rows": [
+          [
+            "Layout",
+            "Streams used",
+            "Sensible use",
+            "Watch out for"
+          ],
+          [
+            "2 panels side by side",
+            "2 connections",
+            "Two matches, or a match plus a news channel",
+            "Any other TV or phone on the same account takes a third connection"
+          ],
+          [
+            "3 panels",
+            "3 connections",
+            "A main match with two smaller score-check panels",
+            "Hardware strain and uneven picture quality between panels"
+          ],
+          [
+            "4 panels in a grid",
+            "4 connections",
+            "Final-day fixtures or a sports-bar style wall",
+            "Broadband load, heat in small sticks, and account limits"
+          ],
+          [
+            "1 panel plus phone",
+            "2 connections",
+            "Main match on TV, second match on a phone or tablet",
+            "Often the easiest fallback if the TV box struggles"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Bandwidth is the second bill that comes due. A single HD sports channel might pull roughly 8 to 15 Mbps depending on the feed, and a 4K channel can demand far more. Two HD panels can therefore want something in the region of 20 to 30 Mbps of steady, real throughput — not the headline number on your broadband contract, and not a speed test you ran standing next to the router at midnight. Wi-Fi in a busy house at 8pm, with phones, laptops and a games console all awake, behaves very differently. Wiring the TV box to the router with an ethernet cable removes a whole category of problems in one move. If ethernet is impossible, put the box on the 5 GHz band, keep it out of a closed cabinet where heat builds up, and test the exact two channels you plan to watch at the same time of day as the real match. A test on a Tuesday morning tells you very little about a Saturday afternoon.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Setting Up Two Panels in TiviMate, Step by Step",
+        "type": "h"
+      },
+      {
+        "text": "The routine itself takes under a minute once you know where the option hides. The wording varies slightly between TiviMate versions, so look for Multi-Screen or Add to Multi-Screen rather than expecting one exact label on every build. Work through it in this order, ideally an hour before the match rather than during the national anthems.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Open TiviMate and start the first channel playing full screen, for example the main match on a Sky Sports or beIN Sports feed, and let it settle for a few seconds so you know that stream is healthy on its own.",
+          "Press and hold the OK or select button on the remote while the channel plays, then choose the Multi-Screen option from the menu that appears. On some versions you add the current channel to multi-screen first, then pick the next one.",
+          "Choose the second channel from the list — the other match, perhaps an ESPN feed or a second beIN channel — and select Add to Multi-Screen so it opens as a panel beside the first instead of replacing it.",
+          "Pick the layout you want, such as two panels side by side, and give both streams ten to twenty seconds to buffer and sync before judging the result. The second panel often starts a few seconds behind the first.",
+          "Move the focus between panels with the remote to choose which match carries the sound. The selected tile is the one you hear; the other panel keeps playing silently.",
+          "To swap a channel, focus that panel and change its channel, or remove the panel and add a different one. To leave multiview, close the extra panels and return to a single full-screen channel."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Audio catches people out first time. You do not get both commentaries mixed together — a mercy, since two commentators shouting over each other would be unbearable. Sound follows the selected panel, so moving focus gives you that match's commentary while the other runs muted. Picture quality can differ too: an HD feed beside a lower-bitrate backup shows the gap clearly, so try an HD or FHD variant of the second channel before blaming the layout.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "Swapping Matches Without Losing the Main One",
+        "type": "h"
+      },
+      {
+        "text": "Half-time is when multiview earns its keep and also when people break it. The temptation is to go channel-hopping in the main panel and lose the match you cared about. A calmer habit works better: keep your main match in the panel you treat as home, and do all the exploring in the second panel. Check the other scores, glance at a news channel, then bring the second match back. Because each change asks the server for a fresh stream, rapid swapping can also trip connection limits or leave a panel buffering while the old stream closes. Give each change a few seconds. If a panel does get stuck after a swap, removing that one panel and adding the channel again is usually cleaner than force-closing the whole app and rebuilding the layout from scratch with both matches already under way.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What Smarters and Other Players Can and Cannot Do",
+        "type": "h"
+      },
+      {
+        "text": "Plenty of households run IPTV Smarters Pro or a similar player as their everyday app, and it is fair to ask whether multiview lives there too. The honest answer is that multi-panel viewing is not a standard, reliable feature across those players in the way it is in TiviMate. Some builds and some forked versions advertise multi-screen options, and features change between releases, so check your exact version rather than trusting a screenshot from somebody else. In practice, most people who want two matches on one TV end up installing TiviMate alongside their usual player, logging in with the same Xtreme Codes details, and using TiviMate on match day. That is a perfectly sensible arrangement. Your subscription does not care which app makes the connection, but your connection allowance still applies across both apps combined, so close the other player properly instead of leaving it paused in the background holding a stream open.",
+        "type": "p"
+      },
+      {
+        "text": "Workarounds exist, and some are genuinely fine. A phone or tablet beside the TV with the second match uses one extra connection and needs no special feature, and an earbud can carry its commentary. A laptop with two player windows works on a desk, and picture-in-picture helps on some Android TV boxes. None is as tidy as two panels with one remote, but each beats missing a goal.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Hardware Realism: Firestick, Shield and Everything Between",
+        "type": "h"
+      },
+      {
+        "text": "Decoding two streams at once is real work, and small sticks feel it. A Firestick 4K Max can handle two HD panels in many homes, especially wired through an ethernet adapter, but headroom is limited. An Nvidia Shield TV Pro, with far more power and proper ethernet, is the device people buy after a season of fighting a struggling stick. Built-in smart TV apps are usually weakest, since TV processors are built for one stream at a time. If multiview matters every weekend, a capable external box is the foundation.",
+        "type": "p"
+      },
+      {
+        "text": "Heat ruins more match days than people admit. A stick tucked behind a hot TV, decoding two sports feeds, can throttle itself until both panels judder in the second half. Give the device air, use the HDMI extender so it hangs away from the television, close background apps, and restart a box that has been awake for weeks.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "When the Second Panel Stays Black",
+        "type": "h"
+      },
+      {
+        "text": "A black second panel with the first match playing happily is the classic multiview failure, and it usually points at connections before it points at anything exotic. Work the list in order. First, check nothing else is streaming on the account: a phone left playing in another room, a tablet the kids borrowed, or the other player app still open in the background can quietly eat the connection your second panel needs. Second, test the second channel on its own, full screen. If it will not play alone, the panel was never the problem. Third, drop both channels to HD versions rather than 4K and see whether the layout stabilises, which separates a bandwidth or hardware limit from an account limit. Fourth, restart the box and rebuild the layout fresh. If single channels also stutter outside multiview, our [buffering fix guide](/blog/xtreme-iptv-buffering-fix) walks through the wider causes, from Wi-Fi placement to player buffer settings, in the order worth checking them.",
+        "type": "p"
+      },
+      {
+        "text": "Preparation turns all of this from a scramble into a routine. Build a small match-day favourites group in advance so the channels you actually need sit together instead of scattered through a list of thousands — the [favourites setup guide](/blog/xtreme-iptv-favorites-setup) shows how to organise that properly. Put the two or three sports channels you rotate between at the top, keep a backup version of each in the same group, and test the pair you plan to use before the weekend. Five minutes on a Friday evening, with both panels running and the sound switching between them, tells you more than any amount of reading. If the test fails, you still have time to ask about your connection allowance, move the box, plug in an ethernet cable or fall back to the phone-beside-the-TV plan without the match already running.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What Multiview Costs: Plans and Connection Allowances",
+        "type": "h"
+      },
+      {
+        "text": "The plan question is really a connection question wearing a price tag. Current pricing runs as follows. Premium costs $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, with 12-month multi-device options at $159.99 for 2 devices, $224.99 for 3 devices and $269.99 for 4 devices. Basic costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, with 12-month multi-device options at $109.99 for 2 devices, $159.99 for 3 devices and $199.99 for 4 devices. Those multi-device tiers are the natural place to look if two panels plus the rest of the house keep colliding, but read the next part carefully: a plan described by device count does not automatically guarantee the same number of simultaneous multiview panels on one TV. Confirm the simultaneous connection allowance with the provider, in plain words, before paying for a bigger tier on the assumption that four devices means a four-panel grid. One honest answer before purchase beats a black panel after it.",
+        "type": "p"
+      },
+      {
+        "text": "The cheapest way to test all of this is to try before committing. A 24-hour free trial lets you log in, build a two-panel layout in TiviMate, run both matches at the busiest time of day and see exactly how your box, your broadband and the connection allowance behave together. Message on WhatsApp at +212 604 034 330 with 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' and set the test up on an evening when the house is using the internet the way it normally does. Test the real conditions, not the flattering ones. If two HD panels hold steady through a full half with the rest of the home online, you have your answer, and a three-panel experiment can come later with the same honesty about connections and hardware.",
+        "type": "p"
+      },
+      {
+        "text": "Done well, multiview changes how a big football weekend feels. The main match keeps the sound and the bigger share of your attention, the second panel quietly answers every score question, and nobody has to choose between the two games they cared about. Keep the formula plain: a player that supports multi-screen properly, an allowance that covers every stream you run at once, broadband with genuine headroom, and hardware that can decode two feeds without cooking itself. Start with two panels, prove it on a normal evening, and only then reach for three or four. That order — connections first, layout second, ambition last — is what separates a setup that survives the season from one that collapses five minutes into the first derby.",
+        "type": "p"
+      },
+      {
+        "text": "Photo: Mr.ちゅらさん, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:4K_EL_TV_Displays_at_Yodobashi_Umeda.jpg), cropped with keyword overlay.",
+        "type": "p"
+      }
+    ],
+    "date": "2026-12-12",
+    "faq": [
+      {
+        "a": "Yes. Every panel is its own live stream from the server, so two panels use two simultaneous connections and four panels use four, even though they sit inside one app on one TV. Anything else streaming on the same account, such as a phone or a second television, uses another connection on top. If your allowance does not cover the total, the extra panel may stay black or another device may get disconnected, so confirm your allowance before match day.",
+        "q": "Does each multiview panel count as a separate connection?"
+      },
+      {
+        "a": "Multi-panel viewing is not a standard, dependable feature across IPTV Smarters versions in the way it is in TiviMate Premium, although some builds advertise multi-screen options. Check your exact version rather than relying on screenshots. Most households install TiviMate alongside Smarters, log in with the same Xtreme Codes details, and use TiviMate when they want two matches side by side, closing the other player so it does not hold a connection open.",
+        "q": "Can I watch two matches at once in IPTV Smarters?"
+      },
+      {
+        "a": "The most common cause is the connection allowance: something else on the account is already streaming, or the plan only permits one simultaneous connection. Test the second channel full screen on its own, close other apps and devices using the account, then try HD versions of both channels instead of 4K. If both panels then load, the limit was connections, bandwidth or hardware rather than the channels themselves. Restarting the box and rebuilding the layout also clears stuck streams.",
+        "q": "Why is my second multiview panel black while the first plays fine?"
+      },
+      {
+        "a": "Two HD sports panels can together want roughly 20 to 30 Mbps of steady real throughput, and 4K feeds demand considerably more. Headline contract speed is not the same as what reaches the TV box over busy evening Wi-Fi. An ethernet cable to the box is the single biggest improvement most homes can make. Test both channels together at the same time of day as the real match, with the rest of the household online, before trusting the setup.",
+        "q": "How much broadband speed do I need for two panels?"
+      },
+      {
+        "a": "A Firestick 4K Max can run two HD panels in many homes, particularly with an ethernet adapter and good airflow, but it has limited headroom and heat behind a TV can cause judder later in a match. Three or four panels, or 4K feeds, suit a stronger device such as an Nvidia Shield TV Pro far better. Start with two HD panels, test for a full half rather than five minutes, and upgrade the hardware if the picture struggles.",
+        "q": "Will a Firestick handle multiview, or do I need a stronger box?"
+      }
+    ],
+    "full": true,
+    "image": "/blog-xtreme-guide-43-xtreme-iptv-multiview-setup.jpg",
+    "intent": "informational",
+    "keyword": "xtreme iptv multiview setup",
+    "metaDescription": "Learn the xtreme iptv multiview setup in TiviMate, check connection limits, bandwidth and hardware, and fix black panels before kick-off on match day.",
+    "metaTitle": "Xtreme IPTV Multiview Setup Guide",
+    "quick": "A working xtreme iptv multiview setup means two, three or four live channels playing in separate panels on the same TV, usually through TiviMate with an Xtreme Codes login. Each panel counts as its own stream, so your connection allowance, broadband speed and box hardware decide whether it runs cleanly. Two panels suit most homes. Four panels need a strong device and a plan that genuinely allows that many simultaneous connections.",
+    "slug": "xtreme-iptv-multiview-setup",
+    "source": "xtreme-iptv-guide.com",
+    "title": "Xtreme IPTV Multiview Setup: Watch Two Matches on One Screen"
+  },
+  {
+    "slug": "xtreme-iptv-hide-channels-setup",
+    "title": "Xtreme IPTV Hide Channels Setup: Clean Up TiviMate, Smarters Pro and Your Group List",
+    "keyword": "xtreme iptv hide channels setup",
+    "intent": "informational",
+    "metaTitle": "Xtreme IPTV Hide Channels Setup",
+    "metaDescription": "Use this xtreme iptv hide channels setup to clear clutter in TiviMate, Smarters Pro and more, hide groups you never watch, and unhide them again in seconds.",
+    "image": "/blog-xtreme-guide-44-xtreme-iptv-hide-channels-setup.jpg",
+    "full": true,
+    "date": "2026-12-12",
+    "source": "xtreme-iptv-guide.com",
+    "quick": "The xtreme iptv hide channels setup is simple: in TiviMate open Settings, Playlists, your playlist, then Manage groups, and untick every group you never watch. Smarters Pro and OTT Navigator hide categories from their category menus, though the option moves between versions. Hiding only changes your screen. Channels stay on your subscription, and re-ticking a group brings it back.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "A good xtreme iptv hide channels setup takes ten quiet minutes and saves you from scrolling past hundreds of groups you will never open. A full Xtreme IPTV playlist usually arrives with country packs from several continents, duplicate standard-definition copies of the same channels, radio groups, round-the-clock movie loops, test groups and language sections nobody in the house speaks. None of that is a fault in the service. It is the price of a big list. The fault is leaving all of it on screen, so finding BBC One, ESPN or beIN Sports means paging past groups in languages you cannot read every single evening."
+      },
+      {
+        "type": "p",
+        "text": "Hiding is the tidy answer because it changes only what your player shows you. The channels stay on your subscription, your login stays untouched, and nothing is removed from the server. You are simply telling TiviMate, Smarters Pro or whichever app you use: do not put these groups in my rail. That distinction matters more than it sounds. People who try to clean a list by deleting playlists, retyping logins or asking support to strip countries off the account usually create a bigger mess than the clutter they started with. Hide first. It is reversible in seconds, and reversible is exactly what you want from a cleanup."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Xtreme IPTV Hide Channels Setup in TiviMate"
+      },
+      {
+        "type": "p",
+        "text": "TiviMate gives you the cleanest version of this job, which is one reason Firestick and Android TV owners swear by it. Open Settings, choose Playlists, select your Xtreme IPTV playlist, then open Manage groups. You will see every group in the playlist with a tick box beside it. Untick a group and it disappears from the channel rail the moment you back out. Work down the list in one sitting rather than hiding two groups a day for a month. Countries you never watch go first, then the duplicate SD groups if you always pick the HD or FHD copy, then radio if you never listen, then the loop and test groups that only confuse guests."
+      },
+      {
+        "type": "p",
+        "text": "There is a faster route for one-off groups. In the live TV screen, move left into the group rail, long-press the group name with the centre button on your remote, and choose Hide from the small menu that appears, on versions that offer it. That is handy when a single annoying group catches your eye mid-scroll, but it is a slow way to clear forty groups. The Manage groups screen is built for bulk work: tick, untick, done. One warning from experience: if your playlist is protected with a PIN or the groups screen asks for a code, that is the parental lock doing its job, not an error. Enter the code, make your changes, and the lock stays in place afterwards."
+      },
+      {
+        "type": "p",
+        "text": "Take a photo of the Manage groups screen before you start if the list is long. It sounds old-fashioned, yet it gives you a record of exactly what was ticked before your cleanup, which makes unhiding later a thirty-second job instead of a guessing game. Families also argue less when the before picture exists. Somebody always swears a channel vanished, and the photo settles whether it was hidden by you, renamed by the provider, or never there in the first place."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Hide, Delete or PIN-Lock: Three Different Tools"
+      },
+      {
+        "type": "p",
+        "text": "These three get mixed up constantly, so here is the plain version. Hiding removes a group from view on that device and that player only. Deleting usually means removing the whole playlist or, in a few players, removing channels locally until the next playlist refresh brings them straight back. PIN-locking keeps the group visible, or visible after a code, and exists to keep children away from adult or unsuitable content. Hiding is for clutter. Locking is for protection. Deleting is for when you are replacing a login or moving to a new player, and it is almost never the right answer to a messy group rail."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Action",
+            "What happens",
+            "Who it suits",
+            "Reversible?"
+          ],
+          [
+            "Hide a group",
+            "Group leaves the rail on that player; channels stay on your subscription",
+            "Anyone decluttering countries, duplicates, radio or test groups",
+            "Yes, re-tick it in Manage groups"
+          ],
+          [
+            "PIN-lock a group",
+            "Group stays, but opening it asks for a code",
+            "Parents keeping adult or unsuitable groups away from children",
+            "Yes, remove the lock in parental settings"
+          ],
+          [
+            "Delete the playlist",
+            "Login and local settings for that playlist are removed from the player",
+            "Replacing a login, changing provider, or starting again on a new device",
+            "Only by adding the playlist back with your login details"
+          ],
+          [
+            "Build favourites",
+            "Your chosen channels sit in one short list above everything else",
+            "Daily viewing: news, sport and the handful of channels you open most",
+            "Yes, remove channels from favourites any time"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The table also shows why hiding and favourites work best as a pair. Hiding shrinks the haystack, favourites put the needles on top. If you have not built that short daily list yet, the [Xtreme IPTV favourites setup](/blog/xtreme-iptv-favorites-setup) walks through it player by player. And if your real worry is children finding adult groups rather than clutter, hiding alone is the wrong tool, because a curious teenager can unhide a group as easily as you hid it. That job belongs to the [Xtreme IPTV parental controls setup](/blog/xtreme-iptv-parental-controls-setup), where a PIN does the guarding instead of good intentions."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Hiding Categories in IPTV Smarters Pro"
+      },
+      {
+        "type": "p",
+        "text": "Smarters Pro handles the same job with less consistency, because the option moves around between versions and between the phone, tablet and TV builds. On recent versions, open the live TV section, look for the category list, and check for an eye icon, a hide option in the category menu, or a manage-categories entry in settings. Some builds let you hide a category with a long-press. Others only let you reorder categories or lock them with the parental PIN, which is not the same thing at all. If your build shows no hide option anywhere, update the app before you conclude it cannot be done, since category management has improved across releases."
+      },
+      {
+        "type": "p",
+        "text": "Be honest with yourself about which player you actually use. Plenty of households run Smarters Pro on a phone and TiviMate on the TV, then wonder why the tidy TV rail did not follow them to the phone. Hiding is stored by the player on that device. It does not travel with your login, and support cannot sync it for you, because the server never sees the change. Clean each screen you watch on, starting with the main TV, and accept that the phone takes its own five minutes. The upside is real, though: the kids' tablet can hide sport and news, while your TV hides everything except sport and news."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "OTT Navigator, XCIPTV and IBO Player"
+      },
+      {
+        "type": "p",
+        "text": "OTT Navigator treats categories as something you curate. Its provider settings let you enable or disable categories from the playlist, and disabled categories drop out of the main list while staying available to switch back on later. The wording differs by version, so look for category or group management inside the provider or playlist settings rather than in the general appearance menu. XCIPTV and similar Xtream-code players tend to offer a hide or lock option on a long-press of a category, again varying by build. IBO Player, which many Samsung and LG owners use, is more limited: category handling depends on the version and on whether the playlist was loaded by MAC address or by Xtream login, so check the settings menu for category visibility before assuming the feature is missing."
+      },
+      {
+        "type": "p",
+        "text": "A practical tip for every player that is not TiviMate: hide five groups, back out to the live screen, and confirm they actually left the rail before you hide fifty. Some players need a playlist refresh or an app restart before category changes show. Others apply the change only to the category list and still surface the channels in search. Five minutes of checking at the start beats an hour of unticking followed by the discovery that nothing changed, or that everything changed in a way you did not want."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "What to Hide First"
+      },
+      {
+        "type": "p",
+        "text": "Start with the groups that cost you scrolling every day and give you nothing back. For most households the order below clears the rail fastest, and you can stop whenever the list feels readable rather than chasing some perfect minimal setup."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Countries and languages nobody in the house watches, however good the channels might be for somebody else",
+          "Duplicate SD groups when you always choose the HD, FHD or 4K copy of the same channel",
+          "Radio groups, if your radio listening happens on a phone or a smart speaker instead",
+          "Round-the-clock loop groups and test groups, which confuse guests and rarely hold anything you planned to watch",
+          "Adult groups on shared TVs, hidden for tidiness and PIN-locked as well if children use the screen",
+          "Regional duplicates, such as the same national channels repeated under several city or provider headings",
+          "VOD-style groups inside the live list, if your player already gives movies and series their own sections",
+          "Any group you have scrolled past for a month without opening once, which is the most honest test of all"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep a little humility about sport. Tournament groups look like clutter in a quiet month and become the most important rows on the screen during a World Cup, a Champions League run or the NFL play-offs. If a group carries events you watch a few times a year, leave it visible or park its key channels in favourites. Hiding is reversible, so this is not a disaster either way, but nobody enjoys unhiding groups with kick-off five minutes away and the family already on the sofa."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Unhiding, Playlist Updates and Renamed Groups"
+      },
+      {
+        "type": "p",
+        "text": "Unhiding is the same screen in reverse. In TiviMate, return to Settings, Playlists, your playlist, Manage groups, and tick the group again. It reappears in the rail in its original position. In Smarters Pro and the other players, look in the same category menu where you hid it. If a group you hid has vanished from the manage list entirely, refresh the playlist once, because a stale local copy of the group list can hide the very switch you need. Then check again before assuming the provider removed the group."
+      },
+      {
+        "type": "p",
+        "text": "Playlist updates are where tidy rails sometimes untidy themselves. When a provider adds new groups, most players show the new arrivals by default, so a fresh country pack or a new loop group can appear uninvited after an update. Renamed groups can also slip back into view, because the player treats the new name as a new group with its default tick. Neither behaviour means your cleanup failed. It means the list is alive. A two-minute pass through Manage groups after a big update, perhaps once a month, keeps the rail the way you left it. If the same group keeps returning under slightly different names, hide it each time and stop worrying; the provider is reorganising, and your tick box still wins."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Search, the Guide and Favourites After Hiding"
+      },
+      {
+        "type": "p",
+        "text": "Expect search to behave differently from the rail. In several players, search looks across the whole playlist, so a channel inside a hidden group can still turn up when you type its name, even though its group is nowhere on the rail. That is genuinely useful when you want one channel from a country you otherwise ignore, and it is exactly why hiding is not a child-safety feature. The TV guide usually follows the visible groups, so hidden groups stop taking guide space, which makes the guide quicker to read on a big screen. Favourites are separate again: a channel you favourited stays in favourites even if you later hide its home group, on the players most people use, so your daily list survives a ruthless cleanup."
+      },
+      {
+        "type": "p",
+        "text": "That last point deserves emphasis, because fear of breaking favourites stops people cleaning up at all. Build the favourites list first, hide groups second, and your everyday viewing never depends on the rail. If a favourite does disappear after a cleanup on your player, unhide its group and check again; you have lost nothing except a minute. Nothing in this process touches your subscription, your login or the channels themselves, which is the whole beauty of it."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Older Firesticks and Low-Memory Devices"
+      },
+      {
+        "type": "p",
+        "text": "Owners of older Firestick models often ask whether hiding groups will make the device faster. The honest answer is modest. Hiding groups reduces what the player draws on screen and shortens the lists you scroll, so moving around feels calmer and the guide has less to lay out. It does not shrink the playlist the player downloads and parses, because the full list still arrives from the server, and it will not rescue a stick that is short of storage or struggling with heat. Treat hiding as a readability fix with a small comfort bonus, not as a performance upgrade. If menus still crawl after a cleanup, clear the player's cache, check the stick's free storage, and consider whether the device itself has reached the age where a newer model earns its money."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Back Up Before a Big Cleanup"
+      },
+      {
+        "type": "p",
+        "text": "Before a serious tidy on the main TV, save what you have. TiviMate can back up its settings, and a backup taken before you untick forty groups gives you a one-step route back if the family revolts. The [Xtreme IPTV backup and restore guide](/blog/xtreme-iptv-backup-and-restore) covers where those files live and how to bring them back. Even without a formal backup, the phone photo of the Manage groups screen mentioned earlier does most of the same job. Cleanup is reversible group by group, but a backup makes it reversible all at once, and all at once is how you want it on a Saturday night."
+      },
+      {
+        "type": "p",
+        "text": "None of this costs anything extra, and the subscription behind the tidy rail is the same one described across this site. Premium runs $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, with 12-month multi-device plans at $159.99 for 2 devices, $224.99 for 3 devices and $269.99 for 4 devices. Basic runs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, with 12-month multi-device plans at $109.99 for 2 devices, $159.99 for 3 devices and $199.99 for 4 devices. Hiding groups works the same on either tier, because the player does the hiding, not the plan."
+      },
+      {
+        "type": "p",
+        "text": "If you are still deciding whether Xtreme IPTV suits your house, test the whole experience before paying. Start a 24-hour free trial on WhatsApp at +212 604 034 330 with the message 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' Load the trial into the player you already use, hide the groups you know you will never open, build a short favourites list, and spend an evening with the result. A tidy rail on your own TV tells you more than any feature list, and it costs you nothing but the ten minutes this cleanup takes."
+      },
+      {
+        "type": "p",
+        "text": "Photo: Shixart1985, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Close-up_of_a_TV_remote_control.jpg), cropped with keyword overlay."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does hiding a group delete the channels from my subscription?",
+        "a": "No. Hiding only changes what your player shows on that device. The channels stay on your subscription and your login is untouched, which is why the same account still shows every group on a phone or a second TV until you clean those screens too. Re-tick the group in Manage groups, or unhide the category in Smarters Pro, and it returns to the rail in its original place. Nothing needs to be reordered or reactivated with support."
+      },
+      {
+        "q": "Why did a hidden group come back after a playlist update?",
+        "a": "Providers add and rename groups over time, and most players show new or renamed groups by default, with the tick switched on. Your earlier cleanup still stands for every group whose name stayed the same. Open Manage groups in TiviMate, or the category menu in your player, untick the returning group again, and carry on. A quick two-minute check after a big playlist update, roughly once a month, keeps the rail exactly as you arranged it."
+      },
+      {
+        "q": "Can search still find channels inside hidden groups?",
+        "a": "In several players, yes. Search often looks across the whole playlist rather than only the visible rail, so typing a channel name can surface it even when its group is hidden. That is handy for the one channel you want from a country you otherwise ignore. It also means hiding is a tidiness tool, not a safety tool. For children, use a parental PIN on the groups that matter instead of relying on them being out of sight."
+      },
+      {
+        "q": "Will hiding groups make an old Firestick run faster?",
+        "a": "Only a little, and mostly in how it feels. The player still downloads and parses the full playlist, so hiding does not shrink that work or free up storage. What improves is the screen itself: shorter rails, a guide with fewer rows, and less scrolling with the remote. If menus still crawl after a cleanup, clear the player cache, check free storage on the stick, and judge honestly whether the hardware itself is simply getting old."
+      },
+      {
+        "q": "What is the difference between hiding and PIN-locking a group?",
+        "a": "Hiding removes a group from view to cut clutter, and anyone with the remote can unhide it in seconds. PIN-locking keeps the group in place but asks for a code before it opens, which is the right tool for adult or unsuitable content in a family home. Many households use both: hide the countries, duplicates and radio they never touch, then lock the groups that need guarding. One solves scrolling, the other solves supervision."
+      }
+    ]
   }
 ]
