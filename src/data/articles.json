@@ -9749,5 +9749,473 @@
     "q": "Can I test audio languages before buying an Xtreme IPTV plan?"
    }
   ]
+ },
+ {
+  "slug": "xtreme-iptv-epg-time-offset-fix",
+  "title": "Xtreme IPTV EPG Time Offset Fix: Line the Guide Up With Live TV",
+  "keyword": "xtreme iptv epg time offset fix",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV EPG Time Offset Fix",
+  "metaDescription": "Use this xtreme iptv epg time offset fix to line the guide up with live TV: check the device clock, set the player shift sign, refresh the EPG and test it.",
+  "image": "/blog-xtreme-guide-47-xtreme-iptv-epg-time-offset-fix.jpg",
+  "full": true,
+  "date": "2026-12-14",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "The xtreme iptv epg time offset fix is mostly about order: measure how far the guide is out, correct the clock and time zone on the device itself, and only then touch the EPG time shift inside your player. If the guide shows a programme that finished an hour ago while the channel is already showing the next one, the offset is wrong by one hour, and the sign you enter matters as much as the number. Change one thing at a time, refresh the EPG, and check a live news channel before you change anything else.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A guide that sits an hour away from reality is worse than no guide at all, because it quietly ruins recordings, catch-up picks and that simple question of what is on next. The xtreme iptv epg time offset fix sounds like a player setting, and sometimes it is, but in plenty of living rooms the real culprit is a television clock that never moved for daylight saving, a Fire TV Stick set to the wrong time zone after a trip, or an Android box that lost its network time after a router swap. Start by proving the size and direction of the gap. Guesswork here is how a one-hour error becomes a two-hour error, then a three-hour error, then a late-night message asking why the football now starts yesterday."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV EPG Time Offset Fix Starts With Measuring the Gap"
+   },
+   {
+    "type": "p",
+    "text": "Pick a channel you can verify without trusting the guide. A rolling news channel is ideal: BBC News, Sky News, CNN, France 24 or Al Jazeera will show a clock, a presenter name or a headline tied to the present moment. Open the channel, look at what is actually playing, then open the guide row for that same channel and read the programme the EPG claims is on now. Write both down with the real time from your phone. If it is 20:10 on your phone, the channel is showing the evening bulletin that began at 20:00, and the guide insists the 19:00 programme is still current, the guide is running one hour behind live television. That single sentence, written down, saves a lot of fiddling later."
+   },
+   {
+    "type": "p",
+    "text": "Check a second channel from a different country group before you touch a setting. A UK channel and a US channel, or a French channel and a Spanish one, should both be out by the same amount if the problem sits in your device or your player. When every channel is shifted by exactly one hour, two hours or thirty minutes, you are dealing with a clock, a time zone or a global EPG shift. When only a handful of channels look wrong while the rest line up, the source data for those channels is the problem, and a global offset will break the channels that were correct. That distinction decides the whole repair, so do not skip it just because the first channel looked obvious."
+   },
+   {
+    "type": "p",
+    "text": "Note the gap in minutes, not in vague terms like a bit early or quite late. Sixty minutes points at daylight saving or a neighbouring time zone. One hundred and twenty minutes often means a device still set to a home country two zones away, or a shift value that was entered twice by two different people in the house. Thirty minutes suggests a half-hour time zone such as India, Iran or parts of Australia being handled as a whole hour somewhere in the chain. A gap of five or ten minutes is a different animal: programme data itself is rounded, late-running live sport pushes schedules around, and no offset setting will make a football match that overran finish on paper at the advertised minute."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fix the Device Clock and Time Zone Before the Player"
+   },
+   {
+    "type": "p",
+    "text": "Every EPG calculation starts from the clock on the device in front of you. The guide data carries start and stop times, the player compares them with local time, and if local time is wrong the guide will look wrong even when the data is perfect. On a Fire TV or Fire TV Stick, go to Settings, then Preferences, then Date & Time, and check two things: the time zone named there, and whether the clock matches your phone. Amazon devices usually pull time from the network, yet the selected time zone can still be a city you no longer live in, especially on a stick that was set up in one country and carried to another. Pick the correct zone, return to the home screen, and give the device a minute before judging the guide."
+   },
+   {
+    "type": "p",
+    "text": "On Android TV and Google TV, open Settings, then System, then Date & time. Turn on automatic date and time if it is off, and set the time zone manually to your actual city if the automatic zone has picked somewhere across a border. A Chromecast with Google TV in a border town can happily choose the neighbouring country, and the guide will then sit an hour out all evening while live channels look fine. On Samsung and LG televisions, look in the general or system settings for the clock options and set the clock mode to Auto, with the correct region selected. A television clock set by hand in March can be wrong again in October without anyone touching it, which is exactly how a guide that behaved all summer suddenly drifts."
+   },
+   {
+    "type": "p",
+    "text": "Do not forget the small boxes. Formuler, MAG-style portals, cheap Android boxes and older set-top units often keep their own time zone setting buried in a system menu, separate from the player app you open every day. If the box clock shows 19:10 while your phone says 20:10, no EPG shift inside TiviMate or Smarters should be used to paper over that, because catch-up, reminders and recording timers will still argue with each other. Correct the box first. If the clock keeps resetting after every reboot, check that the device can reach the internet at start-up, since network time needs a connection, and a box that boots before the router is ready can sit on a stale clock for hours."
+   },
+   {
+    "type": "p",
+    "text": "Once the device clock is right, restart the player and let the guide reload before you judge the result. Some apps cache the old offset calculation until the EPG is refreshed, so a correct clock can still show a wrong guide for a few minutes. Our walkthrough of [setting up the EPG from scratch](/blog/xtreme-iptv-epg-setup) covers where the guide source is attached in the first place, which is worth a look if the rows are empty as well as shifted. Empty rows and shifted rows are different faults. If the guide will not load at all, work through the [EPG not loading checks](/blog/xtreme-iptv-epg-not-loading-fix) first, because an offset cannot be measured on a guide that never arrives."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Then Set the EPG Time Shift Inside Your Player"
+   },
+   {
+    "type": "p",
+    "text": "With the device clock proven correct, a remaining uniform shift belongs to the player. In TiviMate, open Settings, then EPG, and look for the EPG time shift option. The value is entered in hours, and half-hour steps are available for regions that need them. Change it by the measured gap, leave the settings screen so the value saves, then refresh the EPG from the same EPG settings area or by restarting the app. Check your news channel again. TiviMate also lets different playlists carry different behaviour in some setups, so if you run more than one playlist, confirm you edited the shift for the playlist you actually watch rather than a test list you added months ago and forgot."
+   },
+   {
+    "type": "p",
+    "text": "In IPTV Smarters and similar Xtream Codes players, the time shift usually lives in the general settings or in the EPG section of settings, sometimes labelled as EPG time shift, time offset or time zone correction depending on the version. The wording changes between releases, which causes real confusion, but the job is identical: move the displayed guide by a set number of hours. Enter the value, save, and use the app option to refresh or reload the EPG rather than simply backing out to the channel list. Smarters can hold a cached guide in memory, and a cached guide will keep showing the old alignment with total confidence until it is forced to reload."
+   },
+   {
+    "type": "p",
+    "text": "Kodi users meet the same idea inside PVR IPTV Simple Client. Open the add-on settings, find the EPG section, and look for the time shift field, which is expressed in hours and can take negative values. Kodi adds one extra wrinkle: its own regional settings and the operating system clock both feed into the result, so a Kodi box with a correct add-on shift can still look wrong if the system time zone is set to another country. Perfect Player takes yet another naming approach, with an EPG correction or time correction value in its settings, again in hours. The labels differ, the arithmetic does not. One measured gap, one correction, one refresh, one check."
+   },
+   {
+    "type": "p",
+    "text": "Resist the temptation to stack corrections. If the television clock was an hour out and you fix it, remove any player shift that was added earlier to compensate, otherwise you have simply moved the error from one layer to another. A household classic goes like this: the guide drifts in October, someone adds plus one in the player, the device clock later corrects itself, and now the guide is an hour out in the opposite direction with nobody remembering the earlier change. When in doubt, set the player shift back to zero, confirm the device clock and zone, refresh the guide, and measure again from a clean base. Zero is a known starting point; a forgotten plus two is not."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Getting the Sign Right: Ahead, Behind and the Table"
+   },
+   {
+    "type": "p",
+    "text": "The sign is where most people lose an evening. Think of it this way: the shift moves the guide display, so you enter the opposite of the error you see. If the guide is showing programmes from an hour ago as though they are on now, the guide display needs to move forward by one hour. If the guide has jumped ahead and claims the next programme has already started, the display needs to move back by one hour. Different players phrase the field differently, and a few interpret the value as a correction to the source time rather than to the display, which is why you test with one change and look. The table below is the decision tree to follow before touching anything twice."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "What you see at 20:10",
+      "Measured gap",
+      "First move",
+      "Player shift to try"
+     ],
+     [
+      "Guide says the 19:00 show is on now, live channel shows the 20:00 show",
+      "Guide 1 hour behind",
+      "Check device clock and time zone",
+      "+1 hour if the clock is already correct"
+     ],
+     [
+      "Guide says the 21:00 show is on now, live channel shows the 20:00 show",
+      "Guide 1 hour ahead",
+      "Check device clock and time zone",
+      "-1 hour if the clock is already correct"
+     ],
+     [
+      "Every channel out by exactly 30 minutes",
+      "Half-hour zone handled as a whole hour",
+      "Confirm region on the device",
+      "+0.5 or -0.5 hour, direction by the rows above"
+     ],
+     [
+      "Only a few channels wrong, the rest line up",
+      "Source data fault on those channels",
+      "Do not touch the global shift",
+      "Leave at zero and report the channels"
+     ],
+     [
+      "Guide was right last week, wrong since the clocks changed",
+      "Daylight saving change",
+      "Set device clock to Auto, correct zone",
+      "Remove any old manual shift, then remeasure"
+     ],
+     [
+      "Guide rows empty or stuck on no information",
+      "EPG not loading, not an offset fault",
+      "Refresh or reattach the EPG source",
+      "No shift until data actually loads"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Work an example slowly and the sign stops being mysterious. It is 20:10. The news channel is showing the bulletin that started at 20:00. The guide row highlights the programme listed from 19:00 to 20:00 as current. The guide is one hour behind, so the display must move forward: plus one. Now reverse it. It is still 20:10, the channel still shows the 20:00 bulletin, but the guide highlights the 21:00 programme as though it has begun. The guide is one hour ahead, so the display must move back: minus one. If your player behaves the opposite way after a single test, flip the sign once, refresh, and check again. One controlled flip is a test; four random flips is just weather."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Daylight Saving: The One-Hour Shift That Arrives Overnight"
+   },
+   {
+    "type": "p",
+    "text": "Twice a year, in late March and late October across most of Europe, and on different weekends in North America, clocks move by an hour and a guide that was perfect on Friday looks broken on Monday. Nothing about your subscription changed. The device either failed to move its clock, moved it while the player kept an old manual shift, or the guide source and your region changed on different dates, which happens when you watch channels from a country whose clocks move a week earlier or later than yours. The repair is boring and reliable: device clock on Auto, correct time zone selected, player shift returned to zero, EPG refreshed, then measure again on a news channel."
+   },
+   {
+    "type": "p",
+    "text": "Half-hour and forty-five-minute zones deserve their own warning. India sits five and a half hours ahead of UTC, Nepal adds another quarter hour, Iran and parts of Australia use half-hour steps, and guide data built around whole-hour assumptions can land thirty minutes out for viewers in those regions. Players that allow decimal or half-hour shift values handle this cleanly; players that only accept whole hours cannot fully fix it, and the honest answer there is a different player or a guide source published for your region. Forcing a whole-hour shift onto a thirty-minute problem trades one error for another and makes catch-up picks land in the middle of programmes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When Only Some Channels Are Wrong, Leave the Shift Alone"
+   },
+   {
+    "type": "p",
+    "text": "A global offset is a blunt tool. It moves every channel by the same amount, which is correct only when every channel shares the same error. If the UK group lines up, the French group lines up, and three sports channels sit two hours out, those three channels have bad or mismatched guide data at the source. Shifting the whole guide to rescue them will push hundreds of correct channels into error, and you will be back in the settings within the hour wondering why the news is wrong now. Note the channel names, the times you checked and the size of the gap, and pass that detail to support. Specifics like that get fixed; a message saying the guide is wrong somewhere rarely does."
+   },
+   {
+    "type": "p",
+    "text": "Catch-up television is the hidden casualty of a wrong offset, because catch-up picks programmes by the same clock the guide uses. With the guide an hour behind, tapping yesterday evening's drama can start the programme before it, or clip the opening ten minutes in a way that looks like a streaming fault. Once the offset is corrected and the EPG refreshed, test catch-up on a programme you know well, ideally a news bulletin or a show with a clear start, and confirm it begins at the right place. Our notes on [using catch-up TV properly](/blog/xtreme-iptv-catch-up-tv) explain how the archive window is picked, which makes it easier to tell an offset problem from a programme that simply is not in the archive yet."
+   },
+   {
+    "type": "p",
+    "text": "Reminders and recordings follow the same logic. A reminder set from a shifted guide fires an hour early or an hour late, and a scheduled recording captures the wrong programme with perfect picture quality. After any offset change, delete and recreate reminders that were set while the guide was wrong, because some players store the absolute time at the moment you set them rather than recalculating from the corrected guide. It is a small job that prevents the particular irritation of sitting down for a match and being reminded about it during the second half, or an hour before kick-off when the screen is still showing the build-up show you never wanted."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Refresh the EPG After Every Change, Then Check One Channel"
+   },
+   {
+    "type": "p",
+    "text": "An offset change that is not followed by an EPG refresh often looks like it did nothing. The player keeps displaying the guide it already calculated, you conclude the setting is broken, and you change it again, stacking a second correction on top of the first. Break that cycle with a fixed routine: change one value, refresh the EPG from inside the player settings, wait for the refresh to finish, open a news channel, compare live picture against the guide row, and only then decide. The checklist below keeps the whole job in order, including the point where you should stop and leave the settings alone."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Compare a live news channel with its guide row and write down the gap in minutes",
+     "Check the device clock against your phone and confirm the selected time zone is your real city",
+     "Set the device clock to Auto on Fire TV, Android TV, Google TV, Samsung or LG, then restart the player",
+     "Set the player EPG time shift back to zero if an old manual value is sitting there, and refresh the EPG",
+     "Measure again; if every channel is still out by the same amount, enter the shift with the sign from the table",
+     "Refresh the EPG after the change and check the same news channel before touching anything else",
+     "Test catch-up on a known programme and recreate any reminders set while the guide was wrong",
+     "Stop if only a few channels are wrong; that is source data, and a global shift will break the correct channels"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Who Should Not Change the Offset at All"
+   },
+   {
+    "type": "p",
+    "text": "Plenty of people should leave this setting exactly where it is. If the guide lines up on news, sport and film channels, a single programme starting seven minutes late is scheduling, not an offset fault. If live sport overruns and pushes the following show back, the guide cannot know that in advance, and chasing it with a shift will misalign everything else. If only one channel group from one country looks wrong while your local channels are correct, the data for that group is the issue. And if the device clock itself is wrong, fix the clock rather than teaching the player to compensate, because every other app on the box reads that same clock. The offset setting is for a uniform, measured, repeatable gap on a device whose clock is already right. Anything else is a different repair wearing this one's clothes."
+   },
+   {
+    "type": "p",
+    "text": "There is also a point where the honest answer is that the guide source does not match your region. Viewers who watch a line-up built for another country sometimes inherit guide times published for that country, and a shift can align the display while catch-up and reminders still behave oddly around midnight boundaries. A one or two hour shift is normal territory. A shift of five, six or eight hours usually means the time zone on the device or the region of the guide source needs attention instead, and piling a huge correction into the player hides the real mismatch until the next daylight saving change exposes it again. Fix the layer that is actually wrong and the setting stops needing attention every few months."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices, the Free Trial and Getting a Hand"
+   },
+   {
+    "type": "p",
+    "text": "None of this needs a new subscription, but since people often land here while comparing plans, the current pricing is simple to state. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on one device, with twelve-month multi-device options at $159.99 for 2-device, $224.99 for 3-device and $269.99 for 4-device. Basic runs $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months, with twelve-month multi-device options at $109.99 for 2-device, $159.99 for 3-device and $199.99 for 4-device. If you want to test the guide alignment on your own television before paying, message WhatsApp on +212 604 034 330 with 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' and check the EPG on your news channels during the trial, on the device you actually watch."
+   },
+   {
+    "type": "p",
+    "text": "Finish with a calm final check rather than a victory lap through the settings. News channel live picture against guide row. One film channel. One sports channel, remembering that live events overrun. Catch-up on a programme from earlier today. A reminder set for tonight. If all five agree with your phone clock, the job is done and the settings should be left alone until the clocks change again. Write down what you changed, even if it is just a note on your phone saying device zone corrected, player shift zero, checked in December. Future you, standing in front of a guide that drifted in late March, will be grateful for that one line."
+   },
+   {
+    "type": "p",
+    "text": "Featured image: program guide screenshot by the Mythbuntu team, GPL free licence, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mythbuntu_Program_Guide.png), cropped with a title band added."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is my IPTV EPG one hour behind the live channel?",
+    "a": "The usual causes are a device clock that did not move for daylight saving, a time zone set to a neighbouring country, or an old manual EPG time shift in the player. Measure the gap on a news channel, set the device clock to Auto with the correct zone, return the player shift to zero, refresh the EPG and measure again before entering any new shift value."
+   },
+   {
+    "q": "Should the EPG time shift be plus one or minus one?",
+    "a": "If the guide shows the previous hour's programme as current, the display needs to move forward, so try plus one. If the guide claims the next hour's programme has already started, the display needs to move back, so try minus one. Change it once, refresh the EPG, and check the same channel; if your player interprets the field the other way, flip the sign once."
+   },
+   {
+    "q": "Where is the EPG time shift in TiviMate, Smarters and Kodi?",
+    "a": "In TiviMate it sits under Settings, then EPG, as EPG time shift. In IPTV Smarters it is in the general or EPG settings, labelled time shift, time offset or time zone correction depending on version. In Kodi it is inside PVR IPTV Simple Client add-on settings in the EPG section, and Perfect Player calls it an EPG or time correction value."
+   },
+   {
+    "q": "What if only some channels have the wrong guide time?",
+    "a": "Leave the global shift alone. A uniform gap on every channel points to your clock, time zone or player shift, while a few wrong channels among many correct ones points to source guide data for those channels. Shifting everything to rescue a handful of channels will misalign the rest. Note the channel names and times and report them with the size of the gap."
+   },
+   {
+    "q": "Does a wrong EPG offset affect catch-up and reminders?",
+    "a": "Yes. Catch-up picks programmes using the same clock as the guide, so an hour of error can start the wrong programme or clip the beginning. Reminders and recordings set from a shifted guide can fire an hour early or late. After correcting the offset and refreshing the EPG, test catch-up on a known programme and recreate reminders that were set while the guide was wrong."
+   }
+  ]
+ },
+ {
+  "slug": "xtreme-iptv-channel-logos-fix",
+  "title": "Xtreme IPTV Channel Logos Fix: Blank, Wrong or Missing Icons",
+  "keyword": "xtreme iptv channel logos fix",
+  "intent": "informational",
+  "metaTitle": "Xtreme IPTV Channel Logos Fix",
+  "metaDescription": "Use this xtreme iptv channel logos fix when logos are blank, wrong or missing after an update, with cache, picon and tvg-logo checks that work fast today.",
+  "image": "/blog-xtreme-guide-48-xtreme-iptv-channel-logos-fix.jpg",
+  "full": true,
+  "date": "2026-12-14",
+  "source": "xtreme-iptv-guide.com",
+  "quick": "Blank or wrong channel badges usually trace back to data, not the screen, and this xtreme iptv channel logos fix walks the chain in order: refresh the playlist and EPG, check the show-logos setting, test one tvg-logo address in a browser, pause any VPN or DNS filter, then clear cache rather than data. If the image address fails everywhere, the fault sits with the provider image host, and exact channel names plus screenshots get it fixed fastest.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A blank grey box where a channel logo should sit looks like a small cosmetic fault, yet it usually tells you something precise about your playlist data, and a proper xtreme iptv channel logos fix starts by reading that clue instead of reinstalling the app at random. The stream itself may play perfectly. Sound is fine, the picture is sharp, the guide may even show programme names, but the row of familiar badges has turned into empty squares, stretched placeholders or the wrong station entirely. That pattern matters. Logos are not baked into the video feed. They arrive as separate image links attached to each channel, or as a separate pack matched by name, and any break in that chain leaves the player with nothing honest to draw. Work through the chain in order and most cases resolve in minutes, without touching your login details or rebuilding your favourites from scratch."
+   },
+   {
+    "type": "p",
+    "text": "People often blame the television first. A Samsung or LG set gets a firmware update, a Fire TV Stick fills its storage, an Android TV box reboots after a power cut, and suddenly the logos look broken, so the screen takes the blame. Sometimes the timing really is a coincidence. A provider may have moved its image host overnight, a playlist may have been regenerated with fresh channel IDs, or a DNS filter on the router may have started blocking the domain that serves the pictures. The player still has the channel list, which is why playback survives, but every request for a small PNG file fails quietly in the background. Players rarely shout about a failed logo download. They just show a blank tile and carry on, which is why the fault feels mysterious until you test the image link directly."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtreme IPTV Channel Logos Fix: Start With Where Logos Come From"
+   },
+   {
+    "type": "p",
+    "text": "Four sources cover almost every setup. In an M3U playlist, each channel line can carry a tvg-logo attribute pointing to an image file on a web server, sitting alongside tvg-id and tvg-name in the EXTINF line above the stream address. With Xtream Codes login details, the server returns a logo field for each live channel as part of its channel data, so the player never sees an M3U file at all. An XMLTV guide can also carry channel icons, and some players prefer those EPG icons over the playlist image when both exist. Then there are picons, a separate logo pack that the player matches to channels by tvg-id or by exact channel name. Knowing which source your app uses saves a lot of guessing, because fixing a picon mismatch will not help if your logos actually come from a dead tvg-logo host, and clearing cache will not repair a channel that never had a logo assigned in the first place."
+   },
+   {
+    "type": "p",
+    "text": "That last point catches people out. Providers do not always populate a logo for every channel in a large lineup. The headline stations usually get attention first: BBC One, ITV1, Sky Sports Main Event, ESPN, beIN Sports 1, Canal+ and the other names subscribers look for on day one. Smaller regional channels, backup feeds, radio stations and newly added channels may sit in the list with an empty logo field for weeks. If the big names show crisp badges and a scatter of obscure channels stay blank, your player is probably working exactly as designed and the data itself has gaps. Compare the same channel on a second device or in a second player before you start changing settings. If it is blank everywhere, the gap is in the source data, and no amount of cache clearing on your television will invent an image the server never sent."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Read the Symptom Before You Change Anything"
+   },
+   {
+    "type": "p",
+    "text": "Blank logos everywhere point to a system problem: a switched-off display setting, a blocked image host, a full cache, or a playlist that lost its logo fields during an update. Blank logos on small channels only point to incomplete provider data. A wrong logo, such as a news channel wearing a sports badge, points to a mismatched tvg-id or a picon matched to a similar name. Logos that worked yesterday and vanished today point to something that changed, and the change is usually an app update, a playlist refresh, a new VPN location, or a router filter. Write down which pattern you have before you touch a setting. It sounds slow, but it stops the classic loop of clearing data, losing your favourites, signing in again, and landing back at the same blank tiles because the real fault was a blocked domain all along."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "What you see",
+      "Most likely cause",
+      "First test"
+     ],
+     [
+      "Blank boxes on every channel",
+      "Show-logos setting off, blocked image host, or playlist lost logo fields",
+      "Check appearance settings, then open one tvg-logo address in a browser"
+     ],
+     [
+      "Big channels fine, small channels blank",
+      "Provider never assigned logos to those channels",
+      "Check the same channel in a second player or on a phone"
+     ],
+     [
+      "Wrong logo on a channel",
+      "Mismatched tvg-id or picon matched by a similar name",
+      "Compare tvg-id and channel name against the guide data"
+     ],
+     [
+      "Logos vanished after working fine",
+      "App update, playlist refresh, VPN or DNS filter change",
+      "Update playlist and EPG, then test with VPN off briefly"
+     ],
+     [
+      "Logos load slowly or half-drawn",
+      "Full cache, low storage, or slow image host",
+      "Clear app cache and check free storage on the device"
+     ],
+     [
+      "Logos in guide but not in channel list",
+      "Player uses EPG icons in one view and playlist logos in another",
+      "Check which logo source the player is set to prefer"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Keep that table in mind while you work. The order of the checks below follows the same logic, cheapest test first. Updating data costs nothing. Toggling a setting costs nothing. Opening an image address in a browser costs nothing. Clearing cache costs a few minutes while tiles reload. Clearing app data, by contrast, can wipe logins, favourites and parental settings, so it belongs near the end of the list, and for logo problems it is rarely needed at all. If you are still setting the service up, the basics in our [xtreme iptv m3u playlist setup](/blog/xtreme-iptv-m3u-playlist-setup) walkthrough explain how tvg-id, tvg-name and tvg-logo sit together in a playlist line, which makes the rest of this repair much easier to follow."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Update the Playlist and the EPG First"
+   },
+   {
+    "type": "p",
+    "text": "Start with a manual refresh, even if your player claims to update automatically. Automatic schedules often run at an hour when the television is off, and some players only refresh the guide while leaving the channel list untouched. Open the playlist or account section, choose update or refresh for the channel list, then do the same for the EPG source. Wait for both to finish rather than backing out halfway, because an interrupted refresh can leave a half-written channel database with names but no image links. Then fully close the player and reopen it. On a Fire TV Stick, force stop from the app settings does this properly; simply pressing Home leaves the old list sitting in memory. Give the channel grid a minute on first load, since hundreds of small images may need to download again, especially on a slower connection or an older stick."
+   },
+   {
+    "type": "p",
+    "text": "A refresh also fixes the quiet case where the provider moved its logo host and your player is still holding last month's addresses. Stream addresses tend to get updated because playback failures generate complaints, while logo addresses can rot unnoticed. If the refresh brings the badges back, you are done, and it is worth checking the player's update interval so the list refreshes daily rather than never. If channels themselves are missing, duplicated or showing stale names after the refresh, that is a different fault with its own routine, covered in our [xtreme iptv playlist update fix](/blog/xtreme-iptv-playlist-update-fix) notes. Logos ride along with that same data, so a playlist that will not update cleanly will keep breaking logos no matter what else you try."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Check the Appearance Setting Everyone Forgets"
+   },
+   {
+    "type": "p",
+    "text": "Search the player's appearance, interface or channel list settings for a show logos or display channel icons switch. App updates have a habit of resetting display preferences, and some players hide logos automatically in a compact list view while showing them in grid view, which makes the fault look random as you move between screens. Look for related options too: logo size, rounded corners, background behind logos, and a choice between playlist logos and EPG icons where the player offers both. If there is a source preference, try the other source and reload the list. A player set to prefer XMLTV icons will show blanks if the guide file carries no icons, even though perfectly good tvg-logo images sit unused in the playlist. That single toggle explains a surprising share of cases where the guide looks rich and the channel list looks bare, or the other way round."
+   },
+   {
+    "type": "p",
+    "text": "While you are in settings, check the view itself. A text-only list mode, a high-contrast accessibility theme, or a child profile with simplified tiles can all suppress images by design. Switch back to the standard grid, open a category you know well, such as UK entertainment or US sports, and look at channels whose logos you recognise on sight. Judging the fix on an obscure channel is a trap, because that channel may never have had a logo. Judging it on BBC News, CNN or Sky Sports gives you a clear yes or no. Once the familiar badges are back, scroll deeper into the list before declaring victory, since a partial recovery often means the cache is still rebuilding or one category is pulling from a different source."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Test One tvg-logo Address in a Browser"
+   },
+   {
+    "type": "p",
+    "text": "This is the most honest test in the whole process. If you use an M3U playlist, open the file in a text editor, find a channel whose logo is blank, and copy the address inside its tvg-logo attribute. Paste that address into a browser on the same network as the television. A working logo loads as a single image, often a transparent PNG. A dead host returns an error page, a timeout, or a blank response. A hotlink-protected host may show a forbidden message, because the image server refuses requests that do not come from approved pages or apps. Each result tells you where the fault lives. If the image loads in the browser but not in the player, the problem sits in the player, its cache, or its settings. If the image fails in the browser too, the problem sits with the host, the network, or the address itself, and reinstalling the player will change nothing."
+   },
+   {
+    "type": "p",
+    "text": "Run the same test with a VPN switched off, then on, if you use one. Logo hosts sometimes sit behind content delivery rules that dislike certain VPN exit locations, and a VPN that improves playback can quietly break image loading. DNS filtering causes a similar split: a router or app blocking advertising and tracking domains can catch an image host that shares a domain with other services, so streams play while every logo request dies. If logos return the moment the VPN or filter is paused, you have found the culprit, and the answer is an exception for the image domain or a different VPN location, not a new playlist. Note the exact domain from the tvg-logo address before you change anything, because support teams and router settings both need that precise name rather than a vague report that pictures stopped loading."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "What the Browser Result Actually Proves"
+   },
+   {
+    "type": "p",
+    "text": "A browser test separates data faults from device faults in one step, which is why it beats guessing. Image loads, player blank: look at settings, cache and storage. Image fails everywhere: look at the host, the network filters and the provider data. Image loads on your phone using mobile data but fails on home Wi-Fi: look at the router, its DNS settings and any filtering service attached to it. Image loads for big channels and fails for small ones: the provider data has gaps. Keep those four branches in mind and you will rarely waste an evening. One caution: some logo addresses contain long token strings that expire, so an old playlist file saved on a laptop may fail the test even though the live playlist works. Always copy the address from a freshly downloaded playlist or from the player's current channel information where it shows one."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Clear Cache, Not Data, on Fire TV and Android TV"
+   },
+   {
+    "type": "p",
+    "text": "Cache is where downloaded logos live, and a corrupted or bloated cache produces exactly the half-drawn, stale or missing tiles people describe. Clearing cache is safe: it removes temporary files and forces fresh downloads, while your login, favourites and settings stay put. Clearing data is the nuclear option that returns the app to first-run state, and it should not be your first move for a picture problem. On Fire TV, go to Settings, then Applications, then Manage Installed Applications, choose your player, and select Clear cache. Note the storage figure while you are there, because a stick with almost no free space cannot hold a fresh set of images and will keep failing in odd ways. On Android TV and Google TV, open Settings, then Apps, then See all apps, choose the player, open Storage and cache, and select Clear cache. Menu wording varies slightly by brand, but the path is the same idea."
+   },
+   {
+    "type": "p",
+    "text": "After clearing, reopen the player and give it time. The first scroll through a large category can look patchy while images download in batches, and judging it in the first ten seconds leads people to clear data unnecessarily. Let it sit on the channel grid for a minute, then scroll slowly. If logos return and stay, the cache was the fault. If they return and vanish again within a day, suspect low storage, an app that cannot write its cache properly, or an image host that keeps changing addresses. Freeing space helps more than people expect on a 8 GB Fire TV Stick loaded with apps. Remove something you no longer use, then test again before you consider reinstalling the player, because a reinstall on a full device often fails or recreates the same cramped conditions."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picon Packs and the Name-Matching Trap"
+   },
+   {
+    "type": "p",
+    "text": "If your player uses a picon pack, logos are matched, not attached. The pack contains image files, and the player pairs each file to a channel using the tvg-id first or the exact channel name where no ID match exists. That matching is brittle. A channel renamed from Sky Sports Main Event to Sky Sports Main Event HD, a trailing space, a country prefix such as UK: added by the provider, or a tvg-id that changed during a playlist rebuild can break the pairing for dozens of channels at once. The images are still on the device. The player simply no longer knows which picture belongs to which row. Check whether the picon source itself needs updating, since packs are maintained separately from playlists, and a pack built for last year's channel names will drift further from reality every month. Where the player lets you choose the match method, ID matching survives renames better than name matching, provided the IDs themselves stay stable."
+   },
+   {
+    "type": "p",
+    "text": "Wrong logos usually come from this same matching layer or from a mismatched tvg-id in the playlist. Two channels with similar names, such as beIN Sports 1 and beIN Sports 1 HD, or regional variants of the same station, can swap badges if their IDs are crossed. A guide that shows the right programme on the wrong badge is a strong hint: the EPG matched one identity while the logo matched another. Some players allow manual assignment, letting you pick an image file for a specific channel and pin it there. That is worth doing for the handful of channels you watch daily, and your favourites list is the natural place to check the result, since those are the tiles you actually see; our [xtreme iptv favorites setup](/blog/xtreme-iptv-favorites-setup) notes cover keeping that list tidy. Manual assignment for hundreds of channels, though, is a sign the underlying IDs need fixing at the source rather than one tile at a time."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When the Fault Belongs to the Provider"
+   },
+   {
+    "type": "p",
+    "text": "There is a point where honest troubleshooting ends and the data itself is wrong. Logos blank on every device, tvg-logo addresses returning errors in a browser, wrong badges that survive a refresh and a cache clear, or whole categories with no images at all: those belong to the provider's channel data or image host. A player cannot invent a logo it was never given, and it should not guess, because a guessed badge on the wrong channel is worse than a blank tile. Before you contact support, gather evidence that saves three rounds of questions. List the exact channel names as they appear in your list, note the category, take screenshots showing the blank or wrong tiles, and say which player and device you use. Mention what you already tried: playlist and EPG refresh, appearance setting checked, cache cleared, one logo address tested in a browser with its result. That short report lets support check the channel record and image host directly instead of sending you back to restart the router."
+   },
+   {
+    "type": "p",
+    "text": "Set expectations fairly. A dead image host can be fixed centrally and your logos return after the next refresh, with no action on your side. Missing logos for obscure channels may take longer, because someone has to source and assign each image. Wrong-logo mismatches sit in between: easy to correct once the crossed IDs are identified, but only if your report names the exact channels involved. While you wait, a text list view or the guide view often remains perfectly usable, since channel names and programme data are unaffected. If you are weighing up whether the service itself is right for you, the current plans are straightforward: Premium $19.99/$49.99/$79.99/$99.99 for 1, 3, 6 and 12 months, with 2-device $159.99, 3-device $224.99 and 4-device $269.99 on the 12-month term, while Basic $14.99/$24.99/$39.99/$59.99 with 2-device $109.99, 3-device $159.99 and 4-device $199.99. Trying before paying settles most doubts, so message WhatsApp +212 604 034 330 with 'hello xtreme-iptv-guide.com, I want to start my 24-hour free trial.' and check the channel list, logos included, on your own screen."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "A Short Checklist to Work Through in Order"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Note the pattern first: blank everywhere, blank on small channels only, wrong badges, or logos that vanished after working",
+     "Refresh the playlist and the EPG manually, wait for both to finish, then force stop and reopen the player",
+     "Check appearance settings for a show-logos switch, list view mode, and the choice between playlist logos and EPG icons",
+     "Copy one tvg-logo address from a fresh playlist and open it in a browser on the same network",
+     "Repeat that browser test with any VPN or DNS filter paused, and note the exact image domain",
+     "Clear the player cache, never data first, using Settings then Applications on Fire TV or Settings then Apps on Android TV",
+     "Check free storage on the device, especially on an 8 GB Fire TV Stick, and remove an unused app if space is tight",
+     "If you use picons, update the pack and prefer tvg-id matching over exact name matching where the player allows it",
+     "Compare the same channel on a second device or player to separate provider data gaps from device faults",
+     "Send support exact channel names, category, screenshots, device and player details, plus the checks you already ran"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Work down that list once, in order, and resist skipping to the dramatic steps. Most logo faults surrender at the refresh, the appearance toggle, or the cache clear. The browser test then splits whatever remains into network causes and provider causes, which is the decision that matters, because it tells you whether the next move is yours or support's. Keep your favourites and login intact throughout; a repair that costs you your setup was probably aimed at the wrong layer. And when the badges come back, take ten seconds to note what fixed it. The next time a tile goes blank after an update, and there usually is a next time, you will start from knowledge instead of from frustration, and the fix will take minutes rather than an evening."
+   },
+   {
+    "type": "p",
+    "text": "Featured image: living-room television photo by Casey Fleser, CC BY licence, via Wikimedia Commons (commons.wikimedia.org/wiki/File:In_Context_(4522859217).jpg), cropped with a title band added."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why are all my IPTV channel logos blank while the streams still play?",
+    "a": "Streams and logos travel separately. The video comes from the stream address, while each logo is a small image linked through a tvg-logo attribute, an Xtream Codes logo field, an XMLTV guide icon or a picon pack. If the image host is down, a VPN or DNS filter blocks its domain, the show-logos setting got switched off, or the cache is corrupted, playback continues while every tile stays blank. Refresh the playlist and EPG, check appearance settings, test one logo address in a browser, and clear the player cache before touching app data."
+   },
+   {
+    "q": "Why do big channels have logos but smaller channels stay blank?",
+    "a": "That pattern usually means the provider never assigned logos to those smaller channels. Headline stations such as BBC One, ESPN and Sky Sports get populated first, while regional, backup and newly added channels can sit with an empty logo field. Check the same channel in a second player or on your phone. If it is blank everywhere, the gap is in the provider data and your player cannot invent an image it was never given. Send support the exact channel names and screenshots so the records can be completed."
+   },
+   {
+    "q": "How do I test whether a tvg-logo link is dead?",
+    "a": "Open a freshly downloaded M3U playlist in a text editor, find a channel with a blank logo, and copy the address inside its tvg-logo attribute. Paste it into a browser on the same network as your television. A working logo loads as a single image. An error page, timeout or forbidden message points to a dead or hotlink-protected host, or to a VPN or DNS filter blocking the domain. Repeat with the VPN paused to separate network filtering from a genuinely dead host."
+   },
+   {
+    "q": "Should I clear cache or clear data to fix missing logos?",
+    "a": "Clear cache first, always. Cache holds the downloaded logo images, so clearing it forces fresh downloads while keeping your login, favourites and settings. On Fire TV use Settings, Applications, Manage Installed Applications, then Clear cache for your player. On Android TV use Settings, Apps, See all apps, then Storage and cache. Clearing data returns the app to first-run state and wipes your setup, which is rarely needed for a logo problem and should stay a last resort."
+   },
+   {
+    "q": "Why does a channel show the wrong logo?",
+    "a": "Wrong badges come from mismatched identity data. A tvg-id crossed with another channel, or a picon pack matched by a similar name such as beIN Sports 1 versus beIN Sports 1 HD, pairs the wrong image with the row. Refresh the playlist and EPG, update the picon pack, and prefer tvg-id matching over name matching where the player allows it. Some players let you assign a logo manually for favourite channels. If the wrong badge survives every check, report the exact channel names to support so the IDs can be corrected at the source."
+   }
+  ]
  }
 ]
